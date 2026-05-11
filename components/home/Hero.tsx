@@ -9,7 +9,7 @@ export default function Hero() {
         {/* Badge */}
         <div className="inline-flex items-center gap-2 bg-indigo-50 text-primary rounded-full px-4 py-1.5 text-sm font-medium mb-6">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          The #1 SiteGPT Alternative in 2026
+          The AI Chatbot Builder Built for Every Business
         </div>
 
         {/* H1 — primary keyword */}
