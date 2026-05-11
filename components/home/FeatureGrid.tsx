@@ -1,4 +1,6 @@
+'use client';
 import Link from 'next/link';
+import { motion } from 'framer-motion';
 
 const features = [
   {
@@ -43,23 +45,38 @@ export default function FeatureGrid() {
   return (
     <section className="section bg-gray-50">
       <div className="container-lg">
-        <div className="text-center mb-14">
+        <motion.div
+          className="text-center mb-14"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+        >
           <span className="badge bg-indigo-50 text-primary mb-3">Everything you need</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             One platform. Every chatbot feature.
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
-            NexaGPT packs everything SiteGPT charges extra for into a single, affordable plan.
+            Multi-source training, lead capture, CRM sync, and analytics — all in one affordable plan.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {features.map((f) => (
-            <Link key={f.title} href={f.href} className="card group">
-              <div className="text-3xl mb-4">{f.icon}</div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-primary transition">{f.title}</h3>
-              <p className="text-gray-500 text-sm leading-relaxed">{f.desc}</p>
-            </Link>
+          {features.map((f, i) => (
+            <motion.div
+              key={f.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-40px' }}
+              transition={{ duration: 0.45, delay: i * 0.08 }}
+              whileHover={{ y: -4, transition: { duration: 0.2 } }}
+            >
+              <Link href={f.href} className="card group block h-full">
+                <div className="text-3xl mb-4">{f.icon}</div>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-primary transition">{f.title}</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">{f.desc}</p>
+              </Link>
+            </motion.div>
           ))}
         </div>
       </div>
