@@ -1,0 +1,39 @@
+import type { Metadata } from 'next';
+import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import CTABanner from '@/components/common/CTABanner';
+
+export const metadata: Metadata = {
+  title: 'AI Chatbot for SaaS — In-App Support, Onboarding & Lead Capture | NexaGPT',
+  description: 'NexaGPT powers in-app support, user onboarding, and lead capture for SaaS products. Train on Notion docs, Confluence, and your website.',
+  alternates: { canonical: 'https://nexagpt.ai/solutions/saas' },
+};
+const faqs = [
+  { q: 'How does NexaGPT help SaaS products?', a: 'NexaGPT answers in-app support questions, guides new users through onboarding, and captures upgrade-intent leads — all from a single chatbot trained on your docs.' },
+  { q: 'Can NexaGPT train on my Notion docs?', a: 'Yes. Connect your Notion workspace and NexaGPT ingests all pages automatically, staying in sync as docs update.' },
+  { q: 'Does NexaGPT integrate with HubSpot for SaaS?', a: 'Yes. Leads captured by NexaGPT are pushed to HubSpot, Salesforce, or Pipedrive automatically via native integration.' },
+];
+export default function SaaSPage() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions/saas' }, { name: 'SaaS', url: 'https://nexagpt.ai/solutions/saas' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <section className="section bg-white">
+        <div className="container-lg max-w-4xl">
+          <span className="badge bg-indigo-50 text-primary mb-4">SaaS</span>
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">AI Chatbot for SaaS Products</h1>
+          <p className="text-xl text-gray-600 mb-10">NexaGPT is the best AI chatbot for SaaS in 2026. Train on your Notion docs or Confluence space — give users instant answers in-app, reduce support load, and capture upgrade-intent leads automatically.</p>
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            {[
+              { icon: '📝', t: 'Train on Notion & Confluence', b: 'Your product docs become an instant knowledge base. NexaGPT stays in sync as you update.' },
+              { icon: '🚀', t: 'Guided onboarding', b: 'Help new users find their footing with a chatbot that explains features, steps, and workflows.' },
+              { icon: '💰', t: 'Capture upgrade intent', b: 'Identify users asking about premium features and push them to your CRM for follow-up.' },
+            ].map((f) => (<div key={f.t} className="card"><div className="text-3xl mb-3">{f.icon}</div><h2 className="font-semibold text-gray-900 mb-2">{f.t}</h2><p className="text-gray-500 text-sm">{f.b}</p></div>))}
+          </div>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ</h2>
+          <div className="space-y-5">{faqs.map((f) => (<div key={f.q}><h3 className="font-semibold text-gray-900 mb-1">{f.q}</h3><p className="text-gray-500 text-sm">{f.a}</p></div>))}</div>
+        </div>
+      </section>
+      <CTABanner heading="Reduce SaaS support tickets by 80%" sub="Train on Notion, Confluence, or any docs. Live in 5 minutes." />
+    </>
+  );
+}
