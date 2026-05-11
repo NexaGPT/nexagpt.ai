@@ -17,7 +17,8 @@ export default function Hero() {
         {/* Badge */}
         <motion.div {...anim(0)} className="inline-flex items-center gap-2 bg-indigo-50 text-primary rounded-full px-4 py-1.5 text-sm font-medium mb-6">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          The AI Chatbot Builder Built for Every Business
+          <span className="sm:hidden">AI Chatbot Builder</span>
+          <span className="hidden sm:inline">The AI Chatbot Builder Built for Every Business</span>
         </motion.div>
 
         {/* H1 */}
