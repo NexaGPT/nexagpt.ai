@@ -1,5 +1,23 @@
 import Link from 'next/link';
 
+function RobotLogo({ size = 24 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="40" height="40" rx="9" fill="#4F46E5" />
+      <rect x="19" y="5" width="2.5" height="7" rx="1.25" fill="white" />
+      <circle cx="20" cy="4.5" r="2" fill="white" />
+      <rect x="9" y="13" width="22" height="18" rx="5" fill="white" />
+      <rect x="5.5" y="20" width="4" height="4.5" rx="2" fill="white" />
+      <rect x="30.5" y="20" width="4" height="4.5" rx="2" fill="white" />
+      <rect x="11" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
+      <rect x="22.5" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
+      <rect x="12" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
+      <rect x="23.5" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
+      <rect x="14.5" y="26.5" width="11" height="2" rx="1" fill="#4F46E5" fillOpacity="0.3" />
+    </svg>
+  );
+}
+
 const cols = [
   {
     heading: 'Product',
@@ -56,11 +74,8 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 font-bold text-lg text-primary mb-3">
-              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                <rect width="28" height="28" rx="8" fill="#4F46E5" />
-                <path d="M7 14h14M14 7l7 7-7 7" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
+            <Link href="/" className="flex items-center gap-2 font-bold text-lg text-gray-900 mb-3">
+              <RobotLogo size={28} />
               NexaGPT
             </Link>
             <p className="text-sm text-gray-500 mb-4">

@@ -30,23 +30,36 @@ const nav = [
   { label: 'Pricing', href: '/pricing' },
 ];
 
+function RobotLogo({ size = 28 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="40" height="40" rx="9" fill="#4F46E5" />
+      <rect x="19" y="5" width="2.5" height="7" rx="1.25" fill="white" />
+      <circle cx="20" cy="4.5" r="2" fill="white" />
+      <rect x="9" y="13" width="22" height="18" rx="5" fill="white" />
+      <rect x="5.5" y="20" width="4" height="4.5" rx="2" fill="white" />
+      <rect x="30.5" y="20" width="4" height="4.5" rx="2" fill="white" />
+      <rect x="11" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
+      <rect x="22.5" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
+      <rect x="12" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
+      <rect x="23.5" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
+      <rect x="14.5" y="26.5" width="11" height="2" rx="1" fill="#4F46E5" fillOpacity="0.3" />
+    </svg>
+  );
+}
+
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [dropdown, setDropdown] = useState<string | null>(null);
 
   return (
-    <header className="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
       <div className="container-lg flex items-center justify-between h-16">
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 font-bold text-xl text-primary">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-            <rect width="28" height="28" rx="8" fill="#4F46E5" />
-            <path d="M7 14h14M14 7l7 7-7 7" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
+        <Link href="/" className="flex items-center gap-2 font-bold text-xl text-gray-900">
+          <RobotLogo size={32} />
           NexaGPT
         </Link>
 
-        {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-1">
           {nav.map((item) => (
             <div
@@ -57,22 +70,22 @@ export default function Header() {
             >
               <Link
                 href={item.href}
-                className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-gray-700 rounded-lg hover:bg-gray-50 hover:text-primary transition"
+                className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-gray-600 rounded-lg hover:bg-gray-50 hover:text-primary transition"
               >
                 {item.label}
                 {item.children && (
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                   </svg>
                 )}
               </Link>
               {item.children && dropdown === item.label && (
-                <div className="absolute top-full left-0 w-52 bg-white rounded-xl shadow-lg border border-gray-200 py-2 mt-1">
+                <div className="absolute top-full left-0 w-52 bg-white rounded-xl shadow-xl border border-gray-100 py-2 mt-1">
                   {item.children.map((child) => (
                     <Link
                       key={child.href}
                       href={child.href}
-                      className="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-primary transition"
+                      className="block px-4 py-2 text-sm text-gray-600 hover:bg-indigo-50 hover:text-primary transition"
                     >
                       {child.label}
                     </Link>
@@ -83,28 +96,24 @@ export default function Header() {
           ))}
         </nav>
 
-        {/* CTA */}
         <div className="hidden md:flex items-center gap-3">
-          <Link href="/sign-up" className="text-sm font-medium text-gray-700 hover:text-primary transition">Log in</Link>
+          <Link href="/sign-up" className="text-sm font-medium text-gray-600 hover:text-primary transition px-3 py-2">Log in</Link>
           <Link href="/sign-up" className="btn-primary text-sm px-4 py-2">Start free trial</Link>
         </div>
 
-        {/* Mobile toggle */}
         <button
-          className="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100"
+          className="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open
               ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-            }
+              : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />}
           </svg>
         </button>
       </div>
 
-      {/* Mobile menu */}
       {open && (
         <div className="md:hidden border-t border-gray-200 bg-white px-4 py-4 space-y-1">
           {nav.map((item) => (
@@ -113,7 +122,7 @@ export default function Header() {
                 {item.label}
               </Link>
               {item.children?.map((child) => (
-                <Link key={child.href} href={child.href} className="block pl-6 py-2 text-sm text-gray-600 hover:text-primary" onClick={() => setOpen(false)}>
+                <Link key={child.href} href={child.href} className="block pl-6 py-2 text-sm text-gray-500 hover:text-primary" onClick={() => setOpen(false)}>
                   {child.label}
                 </Link>
               ))}

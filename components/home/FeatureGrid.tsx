@@ -1,81 +1,118 @@
 'use client';
-import Link from 'next/link';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 const features = [
   {
-    icon: '🌐',
-    title: 'Train on Any Source',
-    desc: 'Website, PDF, Notion, YouTube, Confluence, Zendesk — NexaGPT ingests them all and keeps the chatbot up to date automatically.',
-    href: '/features/train-on-website',
+    badge: 'Lead Generation',
+    title: 'Capture & Qualify Leads Inside the Chat',
+    desc: 'Collect name, email, and phone directly in the conversation flow. Every lead is scored, tagged, and ready to push to your CRM — no manual data entry.',
+    bullets: ['Custom lead capture forms', 'Lead scoring & tagging', 'Instant CRM sync', 'Real-time notifications'],
+    img: '/images/screenshots/leads.png',
+    alt: 'NexaGPT leads dashboard',
+    badgeColor: 'bg-orange-50 text-orange-600',
   },
   {
-    icon: '🎯',
-    title: 'Built-in Lead Capture',
-    desc: 'Collect name, email, and phone from visitors inside the chat window. Qualify leads before they reach your sales team.',
-    href: '/features/lead-generation',
+    badge: 'Analytics',
+    title: 'Know Exactly What Visitors Are Asking',
+    desc: 'Deep analytics on every conversation — top questions, drop-off points, message volume, satisfaction scores, and which pages drive the most chatbot engagement.',
+    bullets: ['Message & session analytics', 'Top questions report', 'Satisfaction tracking', 'Traffic source breakdown'],
+    img: '/images/screenshots/analytics.png',
+    alt: 'NexaGPT analytics dashboard',
+    badgeColor: 'bg-blue-50 text-blue-600',
   },
   {
-    icon: '🔗',
-    title: 'CRM Integrations',
-    desc: 'Sync leads directly to HubSpot, Salesforce, Pipedrive, and 20+ CRMs. No manual export, no lost contacts.',
-    href: '/features/crm-integrations',
+    badge: 'Inbox',
+    title: 'Review Every Conversation in One Place',
+    desc: 'A full conversation inbox so your team can review AI responses, escalate to a human when needed, and respond directly to visitors — all from one unified view.',
+    bullets: ['Unified conversation inbox', 'Handoff to human agents', 'Filter by status & date', 'Full message history'],
+    img: '/images/screenshots/inbox.png',
+    alt: 'NexaGPT conversation inbox',
+    badgeColor: 'bg-purple-50 text-purple-600',
   },
   {
-    icon: '📊',
-    title: 'Analytics Dashboard',
-    desc: 'See what questions visitors ask, where conversations drop off, and which pages drive the most chatbot engagement.',
-    href: '/features/analytics',
+    badge: 'Real-time Monitoring',
+    title: 'Watch Live Sessions as They Happen',
+    desc: 'See exactly who is on your website right now, what they are asking, and how long they have been chatting. Jump in live when a high-value prospect needs a human touch.',
+    bullets: ['Live visitor sessions', 'Real-time message feed', 'Country & browser data', 'Active session count'],
+    img: '/images/screenshots/monitoring.png',
+    alt: 'NexaGPT real-time monitoring',
+    badgeColor: 'bg-green-50 text-green-600',
   },
   {
-    icon: '⚡',
-    title: 'Embed Anywhere',
-    desc: 'One line of code. Works on any website, Webflow, Shopify, WordPress, Framer, or custom app.',
-    href: '/features',
-  },
-  {
-    icon: '🌍',
-    title: 'Multi-language',
-    desc: 'NexaGPT automatically detects the visitor\'s language and responds in kind — no extra setup required.',
-    href: '/features',
+    badge: 'Integrations',
+    title: 'Connect Every Tool Your Team Already Uses',
+    desc: 'One-click integrations with HubSpot, Salesforce, Slack, Zapier, and 30+ tools. Leads and conversations flow into your existing stack automatically.',
+    bullets: ['HubSpot & Salesforce', 'Slack notifications', 'Zapier & webhooks', '30+ CRM & marketing tools'],
+    img: '/images/screenshots/integrations.png',
+    alt: 'NexaGPT integrations page',
+    badgeColor: 'bg-cyan-50 text-cyan-600',
   },
 ];
 
+function ScreenshotFrame({ src, alt }: { src: string; alt: string }) {
+  return (
+    <div className="rounded-xl overflow-hidden shadow-xl border border-gray-200 ring-1 ring-black/5">
+      <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
+        <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+        <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+        <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+        <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai</div>
+      </div>
+      <Image src={src} alt={alt} width={1440} height={900} className="w-full h-auto" />
+    </div>
+  );
+}
+
 export default function FeatureGrid() {
   return (
-    <section className="section bg-gray-50">
+    <section className="section bg-white">
       <div className="container-lg">
         <motion.div
-          className="text-center mb-14"
+          className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
         >
-          <span className="badge bg-indigo-50 text-primary mb-3">Everything you need</span>
+          <span className="badge bg-indigo-50 text-primary mb-3">Features</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            One platform. Every chatbot feature.
+            Every feature your chatbot needs
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
-            Multi-source training, lead capture, CRM sync, and analytics — all in one affordable plan.
+            Lead capture, analytics, inbox, real-time monitoring, and 30+ integrations — all in one platform.
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="space-y-24">
           {features.map((f, i) => (
             <motion.div
               key={f.title}
-              initial={{ opacity: 0, y: 30 }}
+              className={`grid lg:grid-cols-2 gap-12 items-center ${i % 2 === 1 ? 'lg:[&>*:first-child]:order-2' : ''}`}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.45, delay: i * 0.08 }}
-              whileHover={{ y: -4, transition: { duration: 0.2 } }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.55 }}
             >
-              <Link href={f.href} className="card group block h-full">
-                <div className="text-3xl mb-4">{f.icon}</div>
-                <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-primary transition">{f.title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">{f.desc}</p>
-              </Link>
+              {/* Text */}
+              <div>
+                <span className={`badge mb-4 ${f.badgeColor}`}>{f.badge}</span>
+                <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 leading-tight">{f.title}</h3>
+                <p className="text-gray-500 text-base leading-relaxed mb-6">{f.desc}</p>
+                <ul className="space-y-2.5">
+                  {f.bullets.map((b) => (
+                    <li key={b} className="flex items-center gap-3 text-sm text-gray-700">
+                      <svg className="w-5 h-5 text-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
+                      </svg>
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Screenshot */}
+              <ScreenshotFrame src={f.img} alt={f.alt} />
             </motion.div>
           ))}
         </div>
