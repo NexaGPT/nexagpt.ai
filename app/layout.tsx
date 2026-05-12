@@ -22,6 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image', site: '@nexagpt', creator: '@nexagpt' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+  icons: {
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
+    shortcut: '/favicon.svg',
+    apple: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

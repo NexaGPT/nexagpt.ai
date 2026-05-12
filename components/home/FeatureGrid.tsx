@@ -1,8 +1,18 @@
 'use client';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
+import AnimatedCursor, { Waypoint } from '@/components/common/AnimatedCursor';
 
-const features = [
+const features: {
+  badge: string;
+  title: string;
+  desc: string;
+  bullets: string[];
+  img: string;
+  alt: string;
+  badgeColor: string;
+  waypoints: Waypoint[];
+}[] = [
   {
     badge: 'Lead Generation',
     title: 'Capture & Qualify Leads Inside the Chat',
@@ -11,6 +21,14 @@ const features = [
     img: '/images/screenshots/leads.png',
     alt: 'NexaGPT leads dashboard',
     badgeColor: 'bg-orange-50 text-orange-600',
+    waypoints: [
+      { x: 58, y: 32, click: true  },
+      { x: 28, y: 55, click: false },
+      { x: 72, y: 45, click: true  },
+      { x: 40, y: 22, click: false },
+      { x: 65, y: 68, click: true  },
+      { x: 20, y: 38, click: false },
+    ],
   },
   {
     badge: 'Analytics',
@@ -20,6 +38,14 @@ const features = [
     img: '/images/screenshots/analytics.png',
     alt: 'NexaGPT analytics dashboard',
     badgeColor: 'bg-blue-50 text-blue-600',
+    waypoints: [
+      { x: 42, y: 25, click: true  },
+      { x: 70, y: 50, click: false },
+      { x: 25, y: 60, click: true  },
+      { x: 60, y: 35, click: false },
+      { x: 78, y: 65, click: true  },
+      { x: 35, y: 42, click: false },
+    ],
   },
   {
     badge: 'Inbox',
@@ -29,6 +55,14 @@ const features = [
     img: '/images/screenshots/inbox.png',
     alt: 'NexaGPT conversation inbox',
     badgeColor: 'bg-purple-50 text-purple-600',
+    waypoints: [
+      { x: 22, y: 35, click: true  },
+      { x: 65, y: 28, click: false },
+      { x: 18, y: 58, click: true  },
+      { x: 70, y: 55, click: false },
+      { x: 30, y: 72, click: true  },
+      { x: 55, y: 42, click: false },
+    ],
   },
   {
     badge: 'Real-time Monitoring',
@@ -38,6 +72,14 @@ const features = [
     img: '/images/screenshots/monitoring.png',
     alt: 'NexaGPT real-time monitoring',
     badgeColor: 'bg-green-50 text-green-600',
+    waypoints: [
+      { x: 65, y: 30, click: true  },
+      { x: 30, y: 48, click: false },
+      { x: 72, y: 58, click: true  },
+      { x: 22, y: 30, click: false },
+      { x: 50, y: 68, click: true  },
+      { x: 78, y: 42, click: false },
+    ],
   },
   {
     badge: 'Integrations',
@@ -47,10 +89,18 @@ const features = [
     img: '/images/screenshots/integrations.png',
     alt: 'NexaGPT integrations page',
     badgeColor: 'bg-cyan-50 text-cyan-600',
+    waypoints: [
+      { x: 30, y: 40, click: true  },
+      { x: 62, y: 35, click: false },
+      { x: 48, y: 58, click: true  },
+      { x: 75, y: 48, click: false },
+      { x: 20, y: 62, click: true  },
+      { x: 55, y: 25, click: false },
+    ],
   },
 ];
 
-function ScreenshotFrame({ src, alt }: { src: string; alt: string }) {
+function ScreenshotFrame({ src, alt, waypoints, delay }: { src: string; alt: string; waypoints: Waypoint[]; delay: number }) {
   return (
     <div className="rounded-xl overflow-hidden shadow-xl border border-gray-200 ring-1 ring-black/5">
       <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
@@ -59,7 +109,10 @@ function ScreenshotFrame({ src, alt }: { src: string; alt: string }) {
         <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
         <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai</div>
       </div>
-      <Image src={src} alt={alt} width={1440} height={900} className="w-full h-auto" />
+      <div className="relative">
+        <Image src={src} alt={alt} width={1440} height={900} className="w-full h-auto" />
+        <AnimatedCursor waypoints={waypoints} startDelay={delay} />
+      </div>
     </div>
   );
 }
@@ -94,7 +147,6 @@ export default function FeatureGrid() {
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.55 }}
             >
-              {/* Text */}
               <div>
                 <span className={`badge mb-4 ${f.badgeColor}`}>{f.badge}</span>
                 <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 leading-tight">{f.title}</h3>
@@ -111,8 +163,12 @@ export default function FeatureGrid() {
                 </ul>
               </div>
 
-              {/* Screenshot */}
-              <ScreenshotFrame src={f.img} alt={f.alt} />
+              <ScreenshotFrame
+                src={f.img}
+                alt={f.alt}
+                waypoints={f.waypoints}
+                delay={800 + i * 200}
+              />
             </motion.div>
           ))}
         </div>
