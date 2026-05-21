@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
@@ -12,11 +12,25 @@ const faqs = [
   { q: 'Does NexaGPT re-crawl when my website changes?', a: 'Yes. You can schedule automatic re-crawls or trigger a manual refresh anytime from your dashboard.' },
   { q: 'How many pages can NexaGPT crawl?', a: 'Starter plan crawls up to 500 pages. Pro crawls up to 5,000 pages. Business is unlimited.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Train an AI Chatbot on Your Website with NexaGPT',
+  description: 'Step-by-step guide to creating an AI chatbot trained on your website in under 5 minutes.',
+  steps: [
+    { name: 'Create a free NexaGPT account', text: 'Sign up at nexagpt.ai. No credit card required. Free 14-day trial with full Pro access.' },
+    { name: 'Add your website URL', text: 'Paste your website URL into the Sources section. NexaGPT automatically crawls and indexes every page.' },
+    { name: 'Customize your chatbot', text: 'Set your chatbot name, colors, and persona to match your brand identity.' },
+    { name: 'Copy and paste the embed code', text: 'Copy the single-line embed snippet from your dashboard and paste it before the closing </body> tag on your site.' },
+    { name: 'Go live', text: 'Your chatbot is now live on your website, answering visitor questions 24/7 from your content.' },
+  ],
+});
+
 export default function TrainOnWebsitePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Your Website', description: 'Learn how to train an AI chatbot on your website with NexaGPT — full-site crawl, auto re-sync, live in 5 minutes.', url: 'https://nexagpt.ai/features/train-on-website' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Website', url: 'https://nexagpt.ai/features/train-on-website' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Train on Website</span>

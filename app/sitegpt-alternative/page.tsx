@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 import Link from 'next/link';
 
@@ -30,6 +30,7 @@ const faqs = [
 export default function SiteGPTAlternativePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best SiteGPT Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best SiteGPT alternative: more sources, lead gen, CRM sync, and a lower starting price.', url: 'https://nexagpt.ai/sitegpt-alternative' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'SiteGPT Alternative', url: 'https://nexagpt.ai/sitegpt-alternative' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

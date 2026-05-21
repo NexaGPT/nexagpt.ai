@@ -6,7 +6,14 @@ module.exports = {
   exclude: ['/api/*'],
   robotsTxtOptions: {
     policies: [
-      { userAgent: '*', allow: '/' },
+      { userAgent: '*', allow: '/', disallow: '/api/' },
+      { userAgent: 'GPTBot', allow: '/' },
+      { userAgent: 'ChatGPT-User', allow: '/' },
+      { userAgent: 'ClaudeBot', allow: '/' },
+      { userAgent: 'anthropic-ai', allow: '/' },
+      { userAgent: 'PerplexityBot', allow: '/' },
+      { userAgent: 'Applebot', allow: '/' },
+      { userAgent: 'cohere-ai', allow: '/' },
     ],
   },
   transform: async (config, path) => {

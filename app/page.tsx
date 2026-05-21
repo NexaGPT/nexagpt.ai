@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { faqSchema, softwareSchema } from '@/lib/schemas';
+import { faqSchema } from '@/lib/schemas';
 import Hero from '@/components/home/Hero';
 import LogoCloud from '@/components/home/LogoCloud';
 import HowItWorks from '@/components/home/HowItWorks';
@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: 'NexaGPT — AI Chatbot Builder for Your Website',
   description: 'Build a custom AI chatbot trained on your website, PDFs, Notion, and YouTube in 5 minutes. Lead generation, CRM integrations, analytics. Free trial — no credit card.',
   alternates: { canonical: 'https://nexagpt.ai' },
+  openGraph: {
+    images: [{ url: '/images/screenshots/overview.png', width: 2880, height: 1800, alt: 'NexaGPT AI Chatbot Builder Dashboard' }],
+  },
 };
 
 const homeFaqs = [
@@ -27,6 +30,7 @@ export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(homeFaqs)) }} />
+
       <Hero />
       <LogoCloud />
       <HowItWorks />

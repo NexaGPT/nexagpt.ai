@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema, softwareSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ const faqs = [
 export default function BestAIChatbotBuilderPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot Builder in 2026', description: 'Compare the top 6 AI chatbot builders in 2026. NexaGPT is the only one with multi-source training, lead capture, CRM sync, and a $29/mo starting price.', url: 'https://nexagpt.ai/best-ai-chatbot-builder' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Best AI Chatbot Builder', url: 'https://nexagpt.ai/best-ai-chatbot-builder' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
@@ -16,6 +16,7 @@ const faqs = [
 export default function FreeAIChatbotPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Free AI Chatbot for Your Website — 14-Day Trial', description: 'NexaGPT offers a free AI chatbot trial with full Pro access. No credit card required. Live in 5 minutes.', url: 'https://nexagpt.ai/free-ai-chatbot' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Free AI Chatbot', url: 'https://nexagpt.ai/free-ai-chatbot' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">

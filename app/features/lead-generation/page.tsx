@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
@@ -12,11 +12,25 @@ const faqs = [
   { q: 'Where do captured leads go?', a: 'Leads are stored in your NexaGPT dashboard and pushed to connected CRMs (HubSpot, Salesforce, Pipedrive) automatically.' },
   { q: 'Can I qualify leads before they reach sales?', a: 'Yes. Configure qualifying questions inside the chatbot to score and segment leads before routing them to your team.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Set Up AI Chatbot Lead Generation with NexaGPT',
+  description: 'Step-by-step guide to capturing leads inside your AI chatbot using NexaGPT.',
+  steps: [
+    { name: 'Enable lead capture in your chatbot settings', text: 'Go to your NexaGPT chatbot settings and enable the lead capture form in the Leads tab.' },
+    { name: 'Configure the form fields', text: 'Choose which fields to collect — name, email, phone. Set when to show the form (before or during the chat).' },
+    { name: 'Add qualifying questions', text: 'Optionally add qualifying questions to score leads before they reach your sales team.' },
+    { name: 'Connect your CRM', text: 'Go to Integrations and connect HubSpot, Salesforce, or Pipedrive. Leads will sync automatically.' },
+    { name: 'Review leads in the dashboard', text: 'All captured leads appear in the Leads section of your NexaGPT dashboard with full conversation context.' },
+  ],
+});
+
 export default function LeadGenerationPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot Lead Generation', description: 'Capture visitor leads inside the chat widget. Qualify automatically and sync to HubSpot, Salesforce, or Pipedrive.', url: 'https://nexagpt.ai/features/lead-generation' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Lead Generation', url: 'https://nexagpt.ai/features/lead-generation' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Lead Generation</span>
