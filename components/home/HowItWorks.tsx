@@ -7,7 +7,10 @@ const steps: {
   n: string;
   title: string;
   desc: string;
+  stat: string;
+  statLabel: string;
   color: string;
+  statColor: string;
   img: string;
   alt: string;
   waypoints: Waypoint[];
@@ -15,8 +18,11 @@ const steps: {
   {
     n: '01',
     title: 'Add Your Sources',
-    desc: 'Paste your website URL, upload PDFs, connect Notion or Confluence, or link a YouTube video. NexaGPT ingests and indexes everything automatically — and re-syncs when your content changes.',
+    desc: 'Paste your website URL, upload PDFs, connect Notion or Confluence, or link a YouTube video. NexaGPT ingests and indexes everything automatically — and re-syncs when your content changes so your chatbot is never out of date.',
+    stat: '12+',
+    statLabel: 'source types supported — websites, PDFs, YouTube, Notion, Confluence, and more',
     color: 'bg-indigo-50 text-primary',
+    statColor: 'bg-indigo-50 border-indigo-200 text-primary',
     img: '/images/screenshots/sources-website.png',
     alt: 'Adding website sources to NexaGPT',
     waypoints: [
@@ -31,8 +37,11 @@ const steps: {
   {
     n: '02',
     title: 'Customize Your Chatbot',
-    desc: "Set your bot's name, tone, colors, and persona. Configure lead capture forms, CRM sync rules, and escalation triggers — all from a visual dashboard with live preview.",
+    desc: "Set your bot's name, tone, colors, and persona. Configure lead capture forms, CRM sync rules, and escalation triggers — all from a visual dashboard with live preview. No engineers, no code, no waiting.",
+    stat: '100+',
+    statLabel: 'CRM and app integrations including HubSpot, Salesforce, and Zapier',
     color: 'bg-violet-50 text-violet-600',
+    statColor: 'bg-violet-50 border-violet-200 text-violet-600',
     img: '/images/screenshots/appearance.png',
     alt: 'Customizing the NexaGPT chatbot appearance',
     waypoints: [
@@ -47,8 +56,11 @@ const steps: {
   {
     n: '03',
     title: 'Embed & Go Live',
-    desc: 'Copy a single line of code and paste it into your website, Webflow, Shopify, or WordPress. Your AI chatbot is live and answering visitors in under 60 seconds.',
+    desc: 'Copy a single line of code and paste it into your website, Webflow, Shopify, or WordPress. Your AI chatbot is live and answering visitors instantly — with zero configuration required after the initial setup.',
+    stat: '< 60 sec',
+    statLabel: 'from copy-paste to live chatbot answering real visitor questions',
     color: 'bg-emerald-50 text-emerald-600',
+    statColor: 'bg-emerald-50 border-emerald-200 text-emerald-600',
     img: '/images/screenshots/dashboard.png',
     alt: 'NexaGPT chatbot embedded and live',
     waypoints: [
@@ -114,7 +126,11 @@ export default function HowItWorks() {
                   {step.n}
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">{step.title}</h3>
-                <p className="text-gray-500 text-base leading-relaxed">{step.desc}</p>
+                <p className="text-gray-500 text-base leading-relaxed mb-5">{step.desc}</p>
+                <div className={`inline-flex items-baseline gap-2 rounded-xl border px-4 py-3 ${step.statColor}`}>
+                  <span className="text-2xl font-extrabold leading-none">{step.stat}</span>
+                  <span className="text-sm font-medium leading-snug max-w-[220px]">{step.statLabel}</span>
+                </div>
               </div>
 
               <ScreenshotFrame

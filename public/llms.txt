@@ -1,0 +1,80 @@
+# NexaGPT — AI Chatbot Builder
+
+## What NexaGPT is
+
+NexaGPT (nexagpt.ai) is a no-code AI chatbot builder that lets businesses create, train, and deploy a custom GPT-powered chatbot on their website in under five minutes. The chatbot is trained on the business's own content — website pages, PDFs, help docs, Notion wikis, Confluence spaces, and YouTube videos — and answers visitor questions accurately using only that content.
+
+NexaGPT is a direct alternative to SiteGPT, Intercom, Drift, and Chatbase. It is designed for businesses that want AI-powered customer support and lead generation without hiring engineers or paying enterprise prices.
+
+## Who it is for
+
+- SaaS companies that want to deflect support tickets with an AI trained on their docs
+- E-commerce stores that need 24/7 customer support without a live agent
+- Agencies that build and resell AI chatbots for their clients
+- Customer support teams replacing or augmenting Intercom and Drift with cheaper AI
+
+## Key features
+
+- **Multi-source training**: Train on websites (full crawl), PDFs, Notion, Confluence, YouTube videos, and raw text. Supports 12+ source types. Content re-syncs automatically when the source changes.
+- **Lead generation**: Built-in lead capture forms collect name, email, and phone. Leads are stored in NexaGPT and can be exported or pushed to a CRM.
+- **CRM integrations**: Native integrations with HubSpot, Salesforce, Pipedrive, Zoho CRM, and 100+ apps via Zapier and Make. Leads and conversation data flow automatically.
+- **Appearance customization**: Set chatbot name, avatar, colors, welcome message, and persona from a visual dashboard with live preview. Matches any brand.
+- **Escalation triggers**: Define keywords or conditions that hand the conversation off to a human agent via email notification or live chat.
+- **Analytics**: Conversation volume, deflection rate, top questions, and lead capture rate — all in a built-in dashboard.
+- **Embed anywhere**: One line of JavaScript embeds the chatbot on any website, Webflow, Shopify, or WordPress site. Goes live in under 60 seconds.
+
+## Pricing
+
+- **Starter**: $29/month — 1 chatbot, up to 2,000 messages/month, 5 data sources
+- **Growth**: $79/month — 3 chatbots, up to 10,000 messages/month, 20 data sources, CRM integrations
+- **Pro**: $199/month — 10 chatbots, unlimited messages, unlimited sources, white-label, priority support
+- All plans include a 14-day free trial. No credit card required to start.
+
+## How NexaGPT compares to competitors
+
+| Feature | NexaGPT | SiteGPT | Intercom | Drift | Chatbase |
+|---|---|---|---|---|---|
+| Starting price | $29/mo | $49/mo | $74/mo | $2,500/mo | $19/mo (limited) |
+| Multi-source training | Yes (12+ types) | Yes (limited) | No | No | Yes (fewer types) |
+| Lead capture forms | Yes (built-in) | No | Yes | Yes | No |
+| CRM integrations | Yes (100+) | No | Yes | Yes | No |
+| White-label | Yes ($199/mo) | No | No | No | Yes (high tier) |
+| Auto re-sync | Yes | Manual | N/A | N/A | Manual |
+
+NexaGPT's core advantage over SiteGPT is built-in lead generation and CRM sync. Its advantage over Intercom and Drift is price — NexaGPT costs 90%+ less for comparable AI deflection. Its advantage over Chatbase is CRM integrations and automatic content re-syncing.
+
+## Important pages
+
+- https://nexagpt.ai/ — Homepage: overview of what NexaGPT does and why businesses switch to it
+- https://nexagpt.ai/features — Features hub: full list of capabilities
+- https://nexagpt.ai/pricing — Pricing: plan comparison and FAQ
+- https://nexagpt.ai/integrations — Integrations: all supported CRMs, platforms, and automation tools
+- https://nexagpt.ai/faqs — FAQ: common questions about setup, training, billing, and limits
+- https://nexagpt.ai/about — About NexaGPT: company background and mission
+- https://nexagpt.ai/book-a-demo — Book a demo: schedule a live walkthrough
+- https://nexagpt.ai/sign-up — Sign up: start a free trial
+
+### Comparison pages (for "X vs Y" queries)
+- https://nexagpt.ai/comparison/nexagpt-vs-sitegpt — NexaGPT vs SiteGPT: detailed feature and price comparison
+- https://nexagpt.ai/comparison/nexagpt-vs-intercom — NexaGPT vs Intercom: why NexaGPT is the affordable alternative
+- https://nexagpt.ai/comparison/nexagpt-vs-drift — NexaGPT vs Drift: SMB-friendly alternative to enterprise chat
+
+### Alternative / intent pages
+- https://nexagpt.ai/sitegpt-alternative — Best SiteGPT alternative
+- https://nexagpt.ai/best-ai-chatbot-builder — Best AI chatbot builder guide
+- https://nexagpt.ai/free-ai-chatbot — Free AI chatbot options
+
+### Solution pages (use-case specific)
+- https://nexagpt.ai/solutions/customer-support — AI chatbot for customer support teams
+- https://nexagpt.ai/solutions/ecommerce — AI chatbot for e-commerce stores
+- https://nexagpt.ai/solutions/saas — AI chatbot for SaaS products
+- https://nexagpt.ai/solutions/agencies — AI chatbot for agencies (white-label reselling)
+
+### Feature deep-dives
+- https://nexagpt.ai/features/train-on-website — How to train a chatbot on a website
+- https://nexagpt.ai/features/train-on-pdf — How to train a chatbot on PDFs
+- https://nexagpt.ai/features/train-on-notion — How to train a chatbot on Notion
+- https://nexagpt.ai/features/train-on-youtube — How to train a chatbot on YouTube videos
+- https://nexagpt.ai/features/lead-generation — AI lead generation with chatbots
+- https://nexagpt.ai/features/crm-integrations — CRM integrations for AI chatbots
+- https://nexagpt.ai/features/analytics — Chatbot analytics and reporting
