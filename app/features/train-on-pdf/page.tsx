@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
@@ -12,11 +12,24 @@ const faqs = [
   { q: 'What types of PDFs work with NexaGPT?', a: 'Product manuals, user guides, contracts, research papers, datasheets — any text-based PDF.' },
   { q: 'Can I combine PDFs with website training?', a: 'Yes. NexaGPT lets you combine multiple source types — website, PDF, Notion — into one chatbot knowledge base.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Train an AI Chatbot on PDF Documents with NexaGPT',
+  description: 'Step-by-step guide to creating an AI chatbot trained on your PDF documents with NexaGPT.',
+  steps: [
+    { name: 'Upload your PDF', text: 'Go to Sources in your NexaGPT dashboard and upload one or more PDF files. Any text-based PDF is supported.' },
+    { name: 'Chatbot indexes the PDF', text: 'NexaGPT automatically parses and indexes the content, making it queryable within minutes.' },
+    { name: 'Test with Q&A', text: 'Use the built-in chat tester to ask questions from your PDF and verify the answers are accurate.' },
+    { name: 'Embed on your site', text: 'Copy the single-line embed snippet from your dashboard and paste it into your website to go live.' },
+  ],
+});
+
 export default function TrainOnPDFPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on PDF Documents', description: 'Upload PDFs to NexaGPT and create an AI chatbot that answers questions from manuals, contracts, and product docs. No code required.', url: 'https://nexagpt.ai/features/train-on-pdf' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on PDF', url: 'https://nexagpt.ai/features/train-on-pdf' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Train on PDF</span>

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Train AI Chatbot on YouTube Videos — Auto-Transcribe & Answer | NexaGPT',
@@ -11,11 +11,23 @@ const faqs = [
   { q: 'Does the video need to have captions?', a: 'NexaGPT uses the auto-generated YouTube transcript when manual captions are not available.' },
   { q: 'Can I use a YouTube playlist?', a: 'Yes. Paste a playlist URL and NexaGPT indexes all videos in the playlist as a single knowledge base.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Train an AI Chatbot on YouTube Videos with NexaGPT',
+  description: 'Step-by-step guide to building an AI chatbot from your YouTube video content with NexaGPT.',
+  steps: [
+    { name: 'Paste a YouTube URL', text: 'Go to Sources in your NexaGPT dashboard and paste any public YouTube video or playlist URL.' },
+    { name: 'NexaGPT transcribes the video', text: 'NexaGPT automatically retrieves and indexes the video transcript — no manual work required.' },
+    { name: 'Test with Q&A', text: 'Use the built-in chat tester to ask questions from your video content and verify the answers.' },
+    { name: 'Embed on your site', text: 'Copy the single-line embed snippet from your dashboard and paste it into your website to go live.' },
+  ],
+});
 export default function TrainOnYouTubePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on YouTube Videos', description: 'Paste a YouTube URL into NexaGPT. It auto-transcribes the video and builds a chatbot that answers questions from your video content. Free trial.', url: 'https://nexagpt.ai/features/train-on-youtube' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on YouTube', url: 'https://nexagpt.ai/features/train-on-youtube' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Train on YouTube</span>

@@ -10,7 +10,7 @@
 
 | Week | Days | Focus | Done |
 |------|------|-------|------|
-| Week 1 | 1–7 | Technical SEO Foundation | 2/7 |
+| Week 1 | 1–7 | Technical SEO Foundation | 3/7 |
 | Week 2 | 8–14 | Competitor & Alternative Landing Pages | 0/7 |
 | Week 3 | 15–21 | Solution Pages + Blog Launch | 0/7 |
 | Week 4 | 22–30 | AEO Depth + Authority Signals | 0/9 |
@@ -58,7 +58,14 @@ What was done:
 
 ---
 
-### [ ] Day 3 — Add 3 Missing `HowTo` Schemas to Feature Pages
+### ✅ Day 3 — Add 3 Missing `HowTo` Schemas to Feature Pages
+**Status:** DONE (completed 2026-05-23)
+
+What was done:
+- Added `howToSchema` + `webPageSchema` to `app/features/train-on-pdf/page.tsx`
+- Added `howToSchema` + `webPageSchema` to `app/features/train-on-notion/page.tsx`
+- Added `howToSchema` + `webPageSchema` to `app/features/analytics/page.tsx`
+- **Extra (beyond Day 3 scope):** Also added `howToSchema` + `webPageSchema` to `app/features/crm-integrations/page.tsx` and `app/features/train-on-youtube/page.tsx` — all 7 feature pages now have the full schema set.
 
 > **Claude prompt — copy everything below the line:**
 > ---

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Notion — Train on Your Notion Workspace | NexaGPT',
@@ -11,11 +11,24 @@ const faqs = [
   { q: 'Does NexaGPT sync when Notion pages change?', a: 'Yes. NexaGPT re-syncs with Notion on a schedule you configure, or you can trigger a manual sync anytime.' },
   { q: 'Can I choose which Notion pages to include?', a: 'Yes. Select specific pages or databases during setup. You can include or exclude any page at any time.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Connect Notion to Your AI Chatbot with NexaGPT',
+  description: 'Step-by-step guide to building an AI chatbot from your Notion workspace with NexaGPT.',
+  steps: [
+    { name: 'Connect your Notion workspace', text: 'Go to Integrations in your NexaGPT dashboard, click Notion, and authorize access to your workspace.' },
+    { name: 'Select pages to include', text: 'Choose which Notion pages and databases to add to your chatbot knowledge base. You can include or exclude any page.' },
+    { name: 'Chatbot syncs automatically', text: 'NexaGPT indexes your selected Notion content and re-syncs on a schedule whenever your pages change.' },
+    { name: 'Embed on your site', text: 'Copy the single-line embed snippet from your dashboard and paste it into your website to go live.' },
+  ],
+});
+
 export default function TrainOnNotionPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Notion', description: 'Connect NexaGPT to your Notion workspace and create an AI chatbot that answers questions from your docs. Auto-syncs when Notion updates.', url: 'https://nexagpt.ai/features/train-on-notion' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Notion', url: 'https://nexagpt.ai/features/train-on-notion' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Train on Notion</span>

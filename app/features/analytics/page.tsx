@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot Analytics Dashboard — Top Questions, Drop-off & Engagement | NexaGPT',
@@ -11,11 +11,24 @@ const faqs = [
   { q: 'How do I use analytics to improve my chatbot?', a: 'Review the "unanswered questions" report to find gaps in your knowledge base, then add those topics to your sources.' },
   { q: 'Is analytics available on the free trial?', a: 'Yes. Full analytics dashboard is available on all plans including the 14-day free trial.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Track AI Chatbot Analytics with NexaGPT',
+  description: 'Step-by-step guide to using the NexaGPT analytics dashboard to improve your chatbot.',
+  steps: [
+    { name: 'Open the analytics dashboard', text: 'Log in to your NexaGPT account and navigate to the Analytics tab in your chatbot dashboard.' },
+    { name: 'View the top questions report', text: 'Review the most frequently asked visitor questions to understand what your audience needs most.' },
+    { name: 'Check drop-off points', text: 'Identify conversations where visitors abandoned the chat and use those insights to improve your knowledge base.' },
+    { name: 'Export data', text: 'Export conversation analytics as CSV to share with your team or integrate with your reporting tools.' },
+  ],
+});
+
 export default function AnalyticsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot Analytics Dashboard', description: 'NexaGPT analytics shows your top visitor questions, conversation drop-off points, and page-level engagement. Improve your chatbot with real data.', url: 'https://nexagpt.ai/features/analytics' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Analytics', url: 'https://nexagpt.ai/features/analytics' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Analytics</span>

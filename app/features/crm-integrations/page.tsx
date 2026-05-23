@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot CRM Integration — HubSpot, Salesforce, Pipedrive | NexaGPT',
@@ -12,11 +12,23 @@ const faqs = [
   { q: 'Do I need Zapier to connect NexaGPT to my CRM?', a: 'No. HubSpot, Salesforce, and Pipedrive connect natively — no Zapier required. Other tools use our webhook API.' },
   { q: 'What data is synced to my CRM?', a: 'Visitor name, email, phone, conversation transcript, lead score, and source URL — all synced in real time.' },
 ];
+const howTo = howToSchema({
+  name: 'How to Connect Your CRM to NexaGPT',
+  description: 'Step-by-step guide to syncing NexaGPT chatbot leads with your CRM.',
+  steps: [
+    { name: 'Open Integrations', text: 'Log in to your NexaGPT dashboard and navigate to the Integrations tab.' },
+    { name: 'Select your CRM', text: 'Choose HubSpot, Salesforce, Pipedrive, or any other supported CRM and click Connect.' },
+    { name: 'Authorize access', text: 'Follow the OAuth prompts to grant NexaGPT access to your CRM account.' },
+    { name: 'Map your fields', text: 'Match NexaGPT lead fields (name, email, transcript) to your CRM contact properties, then save.' },
+  ],
+});
 export default function CRMIntegrationsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot CRM Integration', description: 'NexaGPT syncs chatbot leads directly to HubSpot, Salesforce, Pipedrive, and 20+ CRMs. No Zapier. No manual export. Real-time sync.', url: 'https://nexagpt.ai/features/crm-integrations' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'CRM Integrations', url: 'https://nexagpt.ai/features/crm-integrations' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">CRM Integrations</span>
