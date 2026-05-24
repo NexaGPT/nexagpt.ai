@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import CookieConsent from '@/components/common/CookieConsent';
+import AnnouncementBanner from '@/components/common/AnnouncementBanner';
 import { organizationSchema, softwareSchema, websiteSchema } from '@/lib/schemas';
 
 export const metadata: Metadata = {
@@ -14,11 +16,15 @@ export const metadata: Metadata = {
     'train chatbot on website',
     'train chatbot on pdf',
     'sitegpt alternative',
+    'chatbase alternative',
+    'drift alternative',
     'best ai chatbot builder 2026',
     'free ai chatbot',
     'chatbot lead generation',
     'nexagpt',
     'ai chatbot for website',
+    'white label chatbot',
+    'multi language chatbot',
   ],
   authors: [{ name: 'NexaGPT' }],
   creator: 'NexaGPT',
@@ -52,9 +58,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       </head>
       <body>
+        <AnnouncementBanner />
         <Header />
         <main>{children}</main>
         <Footer />
+        <CookieConsent />
       </body>
     </html>
   );
