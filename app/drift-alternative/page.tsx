@@ -4,7 +4,7 @@ import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
-  title: 'Best Drift Alternative in 2026 — NexaGPT',
+  title: 'Best Drift Alternatives in 2026 — NexaGPT vs Drift',
   description: 'Looking for a Drift alternative? NexaGPT trains on your content, starts at $29/mo (vs Drift $2,500/mo), and goes live in 5 minutes. Free trial — no credit card.',
   alternates: { canonical: 'https://nexagpt.ai/drift-alternative' },
 };
@@ -56,6 +56,9 @@ const faqs = [
   { q: 'Is NexaGPT as good as Drift for lead generation?', a: 'Yes. NexaGPT captures visitor name, email, and phone number inside the chat widget and syncs leads to HubSpot, Salesforce, Pipedrive, Zoho, and ActiveCampaign automatically — the same core capability as Drift, at a fraction of the cost.' },
   { q: 'How long does it take to switch from Drift to NexaGPT?', a: 'Most teams switch in under 30 minutes. Add your website URL or upload your content, remove the Drift script, and paste the NexaGPT embed tag. Your chatbot is trained and live before you finish the swap.' },
   { q: 'Does NexaGPT work for B2B sales like Drift?', a: 'Yes. NexaGPT\'s lead capture, qualification flows, and CRM sync are purpose-built for B2B sales — identify high-value visitors, capture their details, and route them to your pipeline automatically.' },
+  { q: 'What are the best Drift alternatives in 2026?', a: 'The best Drift alternatives in 2026 are NexaGPT, HubSpot Chat, Freshchat, Intercom, and Crisp. NexaGPT is the top choice because it trains automatically on your content (Drift requires manual playbooks), costs $2,471/month less than Drift, and sets up in 5 minutes with no engineering work.' },
+  { q: 'What is the best Drift chatbot alternative?', a: 'NexaGPT is the best Drift chatbot alternative. Unlike Drift, NexaGPT trains on your website, PDFs, and Notion automatically — no manual scripting required. It starts at $29/month vs Drift\'s $2,500/month minimum.' },
+  { q: 'Is there a free alternative to Drift?', a: 'NexaGPT offers a 14-day free trial with no credit card — making it the best free Drift alternative. HubSpot Chat has a free tier but lacks AI content training. Crisp and Tidio also offer free plans but without deep knowledge-base training.' },
 ];
 
 export default function DriftAlternativePage() {
@@ -112,8 +115,40 @@ export default function DriftAlternativePage() {
             ))}
           </div>
 
+          {/* Drift alternatives comparison table */}
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Top Drift alternatives compared</h2>
+          <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm mb-4">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-gray-50 border-b border-gray-200">
+                  <th className="text-left px-5 py-4 font-semibold text-gray-600">Alternative</th>
+                  <th className="px-5 py-4 font-semibold text-gray-600 text-center">Starting price</th>
+                  <th className="px-5 py-4 font-semibold text-gray-600 text-center">AI trains on your content</th>
+                  <th className="px-5 py-4 font-semibold text-gray-600 text-center">Free trial</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { name: 'NexaGPT', price: '$29/mo', trains: '✓', trial: '14 days', highlight: true },
+                  { name: 'HubSpot Chat', price: 'Free tier', trains: '✗', trial: 'Yes' },
+                  { name: 'Freshchat', price: '$15/mo', trains: '✗', trial: '21 days' },
+                  { name: 'Intercom', price: '$74/mo', trains: '✗', trial: '14 days' },
+                  { name: 'Crisp', price: 'Free tier', trains: '✗', trial: 'Yes' },
+                ].map((row, i) => (
+                  <tr key={row.name} className={row.highlight ? 'bg-indigo-50/40' : i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
+                    <td className="px-5 py-3 font-medium text-gray-900 border-b border-gray-100">{row.highlight ? <span className="font-bold text-primary">{row.name} ★</span> : row.name}</td>
+                    <td className="px-5 py-3 text-center border-b border-gray-100 text-gray-700">{row.price}</td>
+                    <td className={`px-5 py-3 text-center border-b border-gray-100 font-semibold ${row.trains === '✓' ? 'text-emerald-600' : 'text-gray-400'}`}>{row.trains}</td>
+                    <td className="px-5 py-3 text-center border-b border-gray-100 text-gray-700">{row.trial}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-500 text-sm mb-12">NexaGPT is the only Drift alternative that trains on your existing website, PDFs, and knowledge base automatically — no playbook scripting, no manual updates required.</p>
+
           {/* FAQ */}
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ: Drift Alternative</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ: Drift Alternatives</h2>
           <div className="space-y-5">
             {faqs.map((f) => (
               <div key={f.q}><h3 className="font-semibold text-gray-900 mb-1">{f.q}</h3><p className="text-gray-500 text-sm">{f.a}</p></div>

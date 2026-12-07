@@ -5,8 +5,8 @@ import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/s
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
-  title: 'Train AI Chatbot on Zendesk — Auto-Answer Support Tickets | NexaGPT',
-  description: 'Connect NexaGPT to your Zendesk Help Center. Train your AI chatbot on every article automatically and deflect up to 80% of support tickets.',
+  title: 'Train AI on Zendesk — Auto-Answer Support Tickets | NexaGPT',
+  description: 'Train AI on Zendesk: connect NexaGPT to your Help Center and auto-answer support tickets 24/7. Deflect 80% of tickets — no code, free trial.',
   alternates: { canonical: 'https://nexagpt.ai/features/train-on-zendesk' },
 };
 
@@ -35,10 +35,10 @@ export default function TrainOnZendeskPage() {
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">Train on Zendesk</span>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
-            Train your AI chatbot on your Zendesk Help Center
+            Train AI on Zendesk Help Center
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed mb-4">
-            Connect NexaGPT to Zendesk in 60 seconds. Your chatbot automatically learns from every Help Center article — no copy-paste, no manual updates — and answers visitor questions 24/7.
+            Train AI on Zendesk in 60 seconds with NexaGPT. Your chatbot automatically learns from every Help Center article — no copy-paste, no manual updates — and answers visitor questions 24/7.
           </p>
           <p className="text-gray-500 mb-10">
             When your Zendesk articles update, NexaGPT re-crawls and refreshes the chatbot's knowledge automatically. Deflect up to 80% of inbound support tickets without hiring more agents.

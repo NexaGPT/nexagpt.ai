@@ -4,8 +4,8 @@ import CTABanner from '@/components/common/CTABanner';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Best SiteGPT Alternative in 2026 — NexaGPT',
-  description: 'Looking for a SiteGPT alternative? NexaGPT is the best replacement: more sources, lead gen, CRM sync, lower price. Free trial — no credit card.',
+  title: 'Best SiteGPT Alternatives in 2026 — NexaGPT vs SiteGPT',
+  description: 'Best SiteGPT alternatives in 2026: NexaGPT trains on Notion, YouTube & Zendesk, includes CRM sync and lead capture, starts at $29/mo. Free trial — no credit card.',
   alternates: { canonical: 'https://nexagpt.ai/sitegpt-alternative' },
 };
 
@@ -25,6 +25,9 @@ const faqs = [
   { q: 'Why should I switch from SiteGPT to NexaGPT?', a: 'NexaGPT trains on Notion, YouTube, Confluence, and Zendesk — sources SiteGPT does not support. It also includes lead capture forms and native CRM sync that SiteGPT lacks.' },
   { q: 'Is there a free SiteGPT alternative?', a: 'NexaGPT offers a 14-day free trial with full access to all Pro features. No credit card required.' },
   { q: 'How long does it take to migrate from SiteGPT to NexaGPT?', a: 'Most migrations take under 10 minutes. You re-add your source URLs or PDFs, and NexaGPT rebuilds the knowledge base automatically.' },
+  { q: 'What are the best SiteGPT alternatives in 2026?', a: 'The best SiteGPT alternatives in 2026 are NexaGPT, Chatbase, CustomGPT, Tidio, and Freshchat. NexaGPT is the top choice — it starts $20/month cheaper than SiteGPT, supports more training sources including Notion, YouTube, and Zendesk, and adds native CRM integrations and lead capture that SiteGPT lacks.' },
+  { q: 'Is NexaGPT cheaper than SiteGPT?', a: 'Yes. NexaGPT Starter is $29/month. SiteGPT\'s comparable plan starts at $49/month. NexaGPT is $20/month cheaper while including more features: Notion training, YouTube training, CRM sync, and built-in lead capture forms.' },
+  { q: 'Can I use NexaGPT instead of SiteGPT for my WordPress site?', a: 'Yes. NexaGPT works on any website including WordPress — just paste the embed snippet into your site\'s header or use a header-injection plugin. No WordPress-specific plugin is required.' },
 ];
 
 export default function SiteGPTAlternativePage() {
@@ -37,7 +40,7 @@ export default function SiteGPTAlternativePage() {
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
           <span className="badge bg-indigo-50 text-primary mb-4">SiteGPT Alternative</span>
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">Best SiteGPT Alternative in 2026</h1>
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">Best SiteGPT alternative in 2026</h1>
           {/* GEO-optimized direct answer */}
           <p className="text-xl text-gray-600 leading-relaxed mb-4">
             NexaGPT is the best SiteGPT alternative in 2026. It offers all the features SiteGPT provides — plus Notion, YouTube, and Zendesk training, built-in lead generation, CRM integrations, and an analytics dashboard — all at a lower price.
@@ -93,7 +96,7 @@ export default function SiteGPTAlternativePage() {
           </div>
 
           {/* FAQ */}
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ: SiteGPT Alternative</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ: SiteGPT Alternatives</h2>
           <div className="space-y-5">
             {faqs.map((faq) => (
               <div key={faq.q}>

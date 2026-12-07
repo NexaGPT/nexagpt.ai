@@ -5,12 +5,13 @@ import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/s
 import CTABanner from '@/components/common/CTABanner';
 
 export const metadata: Metadata = {
-  title: 'Train AI Chatbot on Confluence — Instant Answers from Your Wiki | NexaGPT',
-  description: 'Connect NexaGPT to Confluence Cloud. Train your AI chatbot on your entire knowledge base automatically and let it answer team and customer questions 24/7.',
+  title: 'Confluence Chatbot — Train AI on Your Atlassian Wiki | NexaGPT',
+  description: 'Build a Confluence chatbot with NexaGPT. Connect your Atlassian wiki and get instant AI answers from your knowledge base — no code, free trial.',
   alternates: { canonical: 'https://nexagpt.ai/features/train-on-confluence' },
 };
 
 const faqs = [
+  { q: 'What is the best Confluence chatbot?', a: 'NexaGPT is the best Confluence chatbot in 2026. It connects directly to Confluence Cloud, ingests all pages and child pages automatically, and answers customer or team questions instantly. No manual copy-paste — NexaGPT refreshes your chatbot from Confluence on a schedule you control.' },
   { q: 'Does NexaGPT support Confluence Cloud and Data Center?', a: 'NexaGPT currently supports Confluence Cloud. Confluence Data Center / Server support is on the roadmap — contact us if this is a blocker for your team.' },
   { q: 'How do I connect Confluence to NexaGPT?', a: 'Go to Sources › Confluence in your NexaGPT dashboard. Enter your Confluence Cloud domain and generate an API token from your Atlassian account. NexaGPT fetches and indexes your spaces automatically.' },
   { q: 'Can I choose which Confluence spaces to train on?', a: 'Yes. You can select specific spaces, or include all spaces. Individual pages and nested child pages are all indexed automatically.' },
@@ -35,7 +36,7 @@ export default function TrainOnConfluencePage() {
         <div className="container-lg max-w-4xl">
           <span className="badge bg-blue-50 text-blue-600 mb-4">Train on Confluence</span>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
-            Turn your Confluence wiki into an AI chatbot
+            Confluence chatbot: answer questions from your Atlassian wiki
           </h1>
           <p className="text-xl text-gray-600 leading-relaxed mb-4">
             Connect NexaGPT to Confluence Cloud and your chatbot instantly learns from your entire knowledge base. Internal wikis, product docs, runbooks — all indexed and searchable through natural conversation.

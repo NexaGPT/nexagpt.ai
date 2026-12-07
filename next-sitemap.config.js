@@ -30,7 +30,22 @@ module.exports = {
       path.startsWith('/comparison/') ||
       path === '/sitegpt-alternative' ||
       path === '/best-ai-chatbot-builder' ||
-      path === '/free-ai-chatbot'
+      path === '/free-ai-chatbot' ||
+      path === '/drift-alternative' ||
+      path === '/intercom-alternative' ||
+      path === '/chatbase-alternative' ||
+      path === '/tidio-alternative' ||
+      path === '/freshchat-alternative' ||
+      path === '/crisp-alternative' ||
+      path === '/livechat-alternative' ||
+      path === '/tawk-to-alternative' ||
+      path === '/zendesk-alternative' ||
+      path === '/chatbot-for-shopify' ||
+      path === '/chatbot-for-wordpress' ||
+      path === '/chatbot-for-wix' ||
+      path === '/ai-chatbot-for-customer-service' ||
+      path === '/white-label-chatbot-agencies' ||
+      path.startsWith('/blog/')
     ) return { loc: path, changefreq: 'weekly', priority: 0.8, lastmod: now };
 
     if (path === '/faqs' || path === '/about') return { loc: path, changefreq: 'monthly', priority: 0.6, lastmod: now };

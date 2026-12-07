@@ -24,6 +24,7 @@ const homeFaqs = [
   { q: 'Is NexaGPT free?', a: 'NexaGPT offers a 14-day free trial with no credit card required. Paid plans start at $29/month.' },
   { q: 'What sources can I train my NexaGPT chatbot on?', a: 'Website URLs, PDFs, Notion, YouTube, Confluence, and Zendesk — all in one chatbot.' },
   { q: 'How long does it take to set up NexaGPT?', a: 'Most teams are live in under 10 minutes. Add sources, customize, copy-paste the embed code.' },
+  { q: 'Is NexaGPT the same as nexgpt, nexapg, or nexa gpt?', a: 'Yes — NexaGPT is the same product searched as nexgpt, nexapg, nexa gpt, and nexagut. NexaGPT is the AI chatbot builder that trains on your website, PDFs, Notion, YouTube, Confluence, and Zendesk — no code required.' },
 ];
 
 export default function HomePage() {

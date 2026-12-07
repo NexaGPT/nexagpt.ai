@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       </head>
       <body>
-        <AnnouncementBanner />
+        {/* <AnnouncementBanner /> */}
         <Header />
         <main>{children}</main>
         <Footer />

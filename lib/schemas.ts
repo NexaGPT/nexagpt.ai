@@ -48,7 +48,7 @@ export const softwareSchema = {
     url: 'https://nexagpt.ai/images/screenshots/dashboard.png',
   },
   datePublished: '2024-01-01',
-  dateModified: '2026-05-21',
+  dateModified: '2026-12-07',
   offers: [
     { '@type': 'Offer', name: 'Starter', price: '29', priceCurrency: 'USD', description: 'Starter plan — $29/month after 14-day free trial' },
     { '@type': 'Offer', name: 'Pro', price: '79', priceCurrency: 'USD', description: 'Pro plan — $79/month' },
@@ -100,7 +100,7 @@ export function webPageSchema({ name, description, url, dateModified }: {
     name,
     description,
     url,
-    dateModified: dateModified ?? '2026-05-21',
+    dateModified: dateModified ?? '2026-12-07',
     isPartOf: { '@type': 'WebSite', url: 'https://nexagpt.ai' },
     publisher: { '@type': 'Organization', name: 'NexaGPT', url: 'https://nexagpt.ai' },
   };

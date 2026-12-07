@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
+import Link from 'next/link';
+import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -20,10 +21,14 @@ const rows = [
 const faqs = [
   { q: 'Is NexaGPT a good Drift alternative?', a: 'Yes. NexaGPT provides AI chatbot and lead capture for $29/mo vs Drift\'s $2,500/mo enterprise minimum. For SMBs, NexaGPT is a far better fit.' },
   { q: 'Does NexaGPT work for B2B like Drift?', a: 'Yes. NexaGPT\'s lead capture and CRM sync makes it effective for B2B lead generation — at a fraction of Drift\'s cost.' },
+  { q: 'How much cheaper is NexaGPT than Drift?', a: 'NexaGPT starts at $29/month. Drift\'s cheapest plan starts at $2,500/month. That\'s $2,471/month cheaper — or $29,652/year in savings. NexaGPT includes the same core features: lead capture, CRM sync, and chat widget.' },
+  { q: 'Which is better for lead generation — NexaGPT or Drift?', a: 'Both platforms capture leads, but NexaGPT is better for most teams. NexaGPT trains on your content automatically and captures leads inside the same chatbot conversation. Drift requires manual playbook scripting and is priced for enterprise sales teams.' },
+  { q: 'Can I migrate from Drift to NexaGPT?', a: 'Yes. Remove the Drift embed script, paste NexaGPT\'s one-line snippet, and your chatbot is live. NexaGPT trains on your website and PDFs automatically — no playbook migration needed. Most teams complete the switch in under 30 minutes.' },
 ];
 export default function VsDriftPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Drift — AI Chatbot Comparison 2026', description: 'NexaGPT vs Drift: trains on your content, costs $2,471/mo less, sets up in 5 minutes. See the full feature comparison.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-drift' })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'NexaGPT vs Drift', url: 'https://nexagpt.ai/comparison/nexagpt-vs-drift' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
@@ -38,6 +43,9 @@ export default function VsDriftPage() {
           </div>
         </div>
       </section>
+      <div className="px-4 pb-8 max-w-4xl mx-auto">
+        <p className="text-sm text-gray-500">See also: <Link href="/drift-alternative" className="text-primary underline underline-offset-2">Full Drift alternative guide →</Link></p>
+      </div>
       <CTABanner heading="Drift pricing without the Drift bill" sub="NexaGPT starts at $29/mo. Free trial — no credit card." />
     </>
   );
