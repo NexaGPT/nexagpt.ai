@@ -1,4 +1,5 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
+import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -15,13 +16,24 @@ const faqs = [
 export default function SaaSPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions/saas' }, { name: 'SaaS', url: 'https://nexagpt.ai/solutions/saas' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'SaaS', url: 'https://nexagpt.ai/solutions/saas' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">SaaS</span>
+          <p className="eyebrow mb-4">SaaS</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">AI Chatbot for SaaS Products</h1>
           <p className="text-xl text-gray-600 mb-10">NexaGPT is the best AI chatbot for SaaS in 2026. Train on your Notion docs or Confluence space — give users instant answers in-app, reduce support load, and capture upgrade-intent leads automatically.</p>
+          {/* Screenshot */}
+          <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-200 mb-12">
+            <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
+              <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+              <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Analytics</div>
+            </div>
+            <img src="/images/screenshots/analytics.png" alt="NexaGPT SaaS analytics dashboard" width="1280" height="800" loading="lazy" className="w-full h-auto block" />
+          </div>
+
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {[
               { icon: '📝', t: 'Train on Notion & Confluence', b: 'Your product docs become an instant knowledge base. NexaGPT stays in sync as you update.' },
@@ -33,6 +45,12 @@ export default function SaaSPage() {
           <div className="space-y-5">{faqs.map((f) => (<div key={f.q}><h3 className="font-semibold text-gray-900 mb-1">{f.q}</h3><p className="text-gray-500 text-sm">{f.a}</p></div>))}</div>
         </div>
       </section>
+      <div className="container-lg max-w-4xl pb-4 flex flex-wrap gap-4 text-sm text-gray-500">
+        <span>Related:</span>
+        <Link href="/features/train-on-notion" className="text-primary underline underline-offset-2">Train on Notion docs →</Link>
+        <Link href="/features/train-on-confluence" className="text-primary underline underline-offset-2">Train on Confluence →</Link>
+        <Link href="/blog/best-chatbot-for-saas" className="text-primary underline underline-offset-2">Best AI chatbot for SaaS →</Link>
+      </div>
       <CTABanner heading="Reduce SaaS support tickets by 80%" sub="Train on Notion, Confluence, or any docs. Live in 5 minutes." />
     </>
   );

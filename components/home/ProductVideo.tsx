@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useRef, useState, useEffect } from 'react';
 import { motion, useInView } from 'framer-motion';
@@ -92,7 +92,7 @@ export default function ProductVideo() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
         >
-          <span className="badge bg-indigo-50 text-primary mb-3">Product Tour</span>
+          <p className="eyebrow mb-3">Product Tour</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             See NexaGPT in Action
           </h2>

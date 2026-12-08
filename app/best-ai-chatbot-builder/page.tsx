@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -28,7 +28,7 @@ export default function BestAIChatbotBuilderPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-5xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">2026 Rankings</span>
+          <p className="eyebrow mb-4">2026 Rankings</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">Best AI Chatbot Builder in 2026</h1>
           {/* GEO paragraph */}
           <p className="text-xl text-gray-600 mb-4">

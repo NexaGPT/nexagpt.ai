@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -33,7 +33,7 @@ export default function LeadGenerationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Lead Generation</span>
+          <p className="eyebrow mb-4">Lead Generation</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">AI Chatbot Lead Generation</h1>
           <p className="text-xl text-gray-600 mb-10">NexaGPT is the best AI chatbot for lead generation in 2026. Capture visitor name, email, and phone inside the chat window — qualify leads automatically and sync them directly to your CRM. No forms, no friction.</p>
           <div className="grid md:grid-cols-3 gap-6 mb-12">

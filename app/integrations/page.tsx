@@ -1,4 +1,5 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
+import Image from 'next/image';
 import { breadcrumbSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -20,10 +21,21 @@ export default function IntegrationsPage() {
       <section className="section bg-white">
         <div className="container-lg">
           <div className="text-center mb-14">
-            <span className="badge bg-indigo-50 text-primary mb-4">Integrations</span>
+            <p className="eyebrow mb-4">Integrations</p>
             <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">NexaGPT Integrations</h1>
             <p className="text-xl text-gray-500 max-w-2xl mx-auto">NexaGPT connects to 30+ tools — knowledge sources, CRMs, communication platforms, and website builders. Most integrations are native; no Zapier required.</p>
           </div>
+          {/* Screenshot */}
+          <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-200 mb-12">
+            <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
+              <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+              <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Integrations</div>
+            </div>
+            <img src="/images/screenshots/integrations-new.png" alt="NexaGPT integrations dashboard" width="1280" height="800" loading="lazy" className="w-full h-auto block" />
+          </div>
+
           <div className="grid md:grid-cols-2 gap-8">
             {integrations.map((group) => (
               <div key={group.cat} className="card">

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -31,7 +31,7 @@ export default function FAQPage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-3xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">FAQ</span>
+          <p className="eyebrow mb-4">FAQ</p>
           <h1 className="text-4xl font-extrabold text-gray-900 mb-4">Frequently Asked Questions</h1>
           <p className="text-xl text-gray-500 mb-12">Everything you need to know about NexaGPT — pricing, sources, integrations, privacy, and more.</p>
 

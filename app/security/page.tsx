@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -76,7 +76,7 @@ export default function SecurityPage() {
 
       <section className="section bg-white text-center">
         <div className="container-lg max-w-3xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Security</span>
+          <p className="eyebrow mb-4">Security</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
             Enterprise-grade security
           </h1>

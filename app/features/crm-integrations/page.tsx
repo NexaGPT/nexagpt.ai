@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
@@ -31,7 +31,7 @@ export default function CRMIntegrationsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">CRM Integrations</span>
+          <p className="eyebrow mb-4">CRM Integrations</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">AI Chatbot CRM Integration</h1>
           <p className="text-xl text-gray-600 mb-8">NexaGPT is the best AI chatbot with CRM integration in 2026. Every lead captured in your chat widget syncs automatically to HubSpot, Salesforce, Pipedrive, and 20+ tools — no Zapier, no manual export.</p>
           <div className="flex flex-wrap gap-3 mb-10">

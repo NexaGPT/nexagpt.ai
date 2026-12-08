@@ -1,5 +1,6 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { breadcrumbSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -44,22 +45,41 @@ export default function AboutPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'About', url: 'https://nexagpt.ai/about' }])) }} />
 
-      {/* Hero */}
+      {/* Hero — split layout */}
       <section className="section bg-white">
-        <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">About NexaGPT</span>
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
-            We believe every business deserves a smart AI chatbot
-          </h1>
-          <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-            NexaGPT is the best AI chatbot builder in 2026 — built on the belief that every business deserves a smart chatbot that actually knows your content, not a generic bot that says &ldquo;I don&rsquo;t know&rdquo; to half your visitors.
-          </p>
-          <p className="text-gray-500 mb-6">
-            We started NexaGPT because the existing tools — SiteGPT, Intercom, Drift — either had too limited a feature set, too high a price, or required a developer to set up. NexaGPT fixes all three: multi-source training (website, PDF, Notion, YouTube, Zendesk, Confluence), lead gen, CRM sync, and analytics in one platform, at $29/month, with a 5-minute setup.
-          </p>
-          <p className="text-gray-500 mb-10">
-            Today NexaGPT is used by 3,000+ teams — from solo founders to agencies managing 50+ client chatbots — across 60+ countries.
-          </p>
+        <div className="container-lg">
+          <div className="grid lg:grid-cols-2 gap-14 items-center">
+            <div>
+              <p className="eyebrow mb-4">About NexaGPT</p>
+              <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
+                We believe every business deserves a smart AI chatbot
+              </h1>
+              <p className="text-lg text-gray-600 mb-5 leading-relaxed">
+                NexaGPT is built on the belief that every business deserves a chatbot that actually knows your content — not a generic bot that says &ldquo;I don&rsquo;t know&rdquo; to half your visitors.
+              </p>
+              <p className="text-gray-500 mb-5 leading-relaxed">
+                We started NexaGPT because the existing tools — SiteGPT, Intercom, Drift — either had too limited a feature set, too high a price, or required a developer to set up. NexaGPT fixes all three: multi-source training, lead gen, CRM sync, and analytics in one platform, at $29/month.
+              </p>
+              <p className="text-gray-500 mb-8 leading-relaxed">
+                Today NexaGPT is used by 3,000+ teams — from solo founders to agencies managing 50+ client chatbots — across 60+ countries.
+              </p>
+              <div className="flex gap-4">
+                <Link href="/sign-up" className="btn-primary">Start free trial</Link>
+                <Link href="/contact" className="btn-secondary">Contact us</Link>
+              </div>
+            </div>
+
+            {/* Product screenshot */}
+            <div className="rounded-2xl overflow-hidden shadow-2xl border border-gray-200 ring-1 ring-black/5">
+              <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
+                <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+                <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+                <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+                <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai</div>
+              </div>
+              <img src="/images/screenshots/overview.png" alt="NexaGPT dashboard" width="1280" height="800" loading="lazy" className="w-full h-auto block" />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -104,8 +124,8 @@ export default function AboutPage() {
           </div>
 
           <div className="flex gap-4 mt-10">
-            <Link href="/sign-up" className="btn-primary">Start free trial</Link>
-            <Link href="/contact" className="btn-secondary">Contact us</Link>
+            <Link href="/pricing" className="btn-primary">View pricing</Link>
+            <Link href="/features" className="btn-secondary">Explore features</Link>
           </div>
         </div>
       </section>

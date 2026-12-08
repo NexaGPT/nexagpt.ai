@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -53,7 +53,7 @@ export default function TrainOnConfluencePage() {
               <span className="w-2.5 h-2.5 rounded-full bg-red-400" /><span className="w-2.5 h-2.5 rounded-full bg-yellow-400" /><span className="w-2.5 h-2.5 rounded-full bg-green-400" />
               <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Sources › Confluence</div>
             </div>
-            <Image src="/images/screenshots/sources-confluence.png" alt="NexaGPT Confluence source — connect knowledge base" width={1440} height={900} className="w-full h-auto" />
+            <img src="/images/screenshots/sources-confluence.png" alt="NexaGPT Confluence source — connect knowledge base" className="w-full h-auto" />
           </div>
         </div>
       </section>

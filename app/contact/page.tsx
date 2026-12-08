@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
 
@@ -53,7 +53,7 @@ export default function ContactPage() {
       {/* Hero */}
       <section className="section bg-white text-center">
         <div className="container-lg max-w-3xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Contact</span>
+          <p className="eyebrow mb-4">Contact</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
             We&rsquo;re here to help
           </h1>

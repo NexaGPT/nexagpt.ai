@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 
@@ -26,7 +26,7 @@ export default function WhiteLabelChatbotAgenciesPage() {
       {/* Hero */}
       <section className="section bg-white border-b border-gray-100">
         <div className="container-lg max-w-4xl text-center">
-          <span className="badge bg-indigo-50 text-primary mb-5">Agencies</span>
+          <p className="eyebrow mb-5">Agencies</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-5 leading-tight">
             White-label AI chatbot for agencies
           </h1>

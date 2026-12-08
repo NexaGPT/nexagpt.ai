@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 import Link from 'next/link';
@@ -39,7 +39,7 @@ export default function SiteGPTAlternativePage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">SiteGPT Alternative</span>
+          <p className="eyebrow mb-4">SiteGPT Alternative</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">Best SiteGPT alternative in 2026</h1>
           {/* GEO-optimized direct answer */}
           <p className="text-xl text-gray-600 leading-relaxed mb-4">
@@ -108,6 +108,9 @@ export default function SiteGPTAlternativePage() {
         </div>
       </section>
 
+      <div className="container-lg max-w-4xl pb-4">
+        <p className="text-sm text-gray-500">Want the full breakdown? <Link href="/comparison/nexagpt-vs-sitegpt" className="text-primary underline underline-offset-2 font-medium">See the NexaGPT vs SiteGPT feature comparison →</Link></p>
+      </div>
       <CTABanner heading="Try the best SiteGPT alternative free" sub="14-day free trial. Migrate in 10 minutes. No credit card." />
     </>
   );

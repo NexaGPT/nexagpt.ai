@@ -1,8 +1,10 @@
-'use client';
+﻿'use client';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import AnimatedCursor from '@/components/common/AnimatedCursor';
+
+const AVATARS = [11, 32, 47, 15, 53];
 
 const anim = (delay: number) => ({
   initial: { opacity: 0, y: 24 },
@@ -27,15 +29,29 @@ export default function Hero() {
 
       {/* ── Centered copy ── */}
       <div className="max-w-3xl mx-auto px-6 text-center mb-10">
-        <motion.div {...anim(0)} className="inline-flex items-center gap-2 bg-indigo-50 text-primary rounded-full px-4 py-1.5 text-sm font-medium mb-5">
-          <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          AI Chatbot Builder · Live in 5 minutes
+        <motion.div {...anim(0)} className="flex items-center justify-center gap-3 mb-7">
+          <div className="flex -space-x-2.5">
+            {AVATARS.map(n => (
+              /* eslint-disable-next-line @next/next/no-img-element */
+              <img
+                key={n}
+                src={`https://i.pravatar.cc/40?img=${n}`}
+                alt=""
+                width={36}
+                height={36}
+                className="w-9 h-9 rounded-full border-2 border-white shadow-sm"
+              />
+            ))}
+          </div>
+          <p className="text-sm text-gray-500">
+            <span className="font-semibold text-gray-800">3,000+ teams</span> already building smarter support
+          </p>
         </motion.div>
 
-        <motion.h1 {...anim(0.1)} className="text-5xl sm:text-6xl font-extrabold text-gray-900 leading-[1.1] mb-4">
-          Turn Your Website into a{' '}
+        <motion.h1 {...anim(0.1)} className="text-5xl sm:text-6xl font-extrabold text-gray-900 leading-[1.08] mb-4">
+          Build the AI chatbot your{' '}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-indigo-400">
-            24/7 AI Agent
+            customers wish you had
           </span>
         </motion.h1>
 
@@ -86,14 +102,7 @@ export default function Hero() {
           </div>
 
           <div className="relative">
-            <Image
-              src="/images/screenshots/overview.png"
-              alt="NexaGPT dashboard overview"
-              width={2880}
-              height={1800}
-              className="w-full h-auto block"
-              priority
-            />
+            <img src="/images/screenshots/overview.png" alt="NexaGPT dashboard overview" className="w-full h-auto block" />
             <AnimatedCursor waypoints={WAYPOINTS} startDelay={1800} />
           </div>
         </div>

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -36,7 +36,7 @@ export default function WhiteLabelPage() {
       {/* Hero */}
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">White-Label</span>
+          <p className="eyebrow mb-4">White-Label</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
             Your brand. Your domain.<br />Your AI chatbot platform.
           </h1>
@@ -59,7 +59,7 @@ export default function WhiteLabelPage() {
               <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
               <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Appearance & Branding</div>
             </div>
-            <Image src="/images/screenshots/appearance-full.png" alt="NexaGPT white-label appearance settings" width={1440} height={900} className="w-full h-auto" />
+            <img src="/images/screenshots/appearance-full.png" alt="NexaGPT white-label appearance settings" className="w-full h-auto" />
           </div>
         </div>
       </section>

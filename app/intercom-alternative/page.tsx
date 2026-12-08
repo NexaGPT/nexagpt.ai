@@ -1,4 +1,5 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
+import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -111,7 +112,7 @@ export default function IntercomAlternativePage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Intercom Alternative</span>
+          <p className="eyebrow mb-4">Intercom Alternative</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
             Best Intercom Alternative in 2026
           </h1>
@@ -219,6 +220,9 @@ export default function IntercomAlternativePage() {
         </div>
       </section>
 
+      <div className="container-lg max-w-4xl pb-4">
+        <p className="text-sm text-gray-500">Want the full breakdown? <Link href="/comparison/nexagpt-vs-intercom" className="text-primary underline underline-offset-2 font-medium">See the NexaGPT vs Intercom feature comparison →</Link></p>
+      </div>
       <CTABanner
         heading="Try the best Intercom alternative free"
         sub="14-day free trial. Live in 5 minutes. No credit card required."

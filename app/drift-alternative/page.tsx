@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -70,7 +70,7 @@ export default function DriftAlternativePage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Drift Alternative</span>
+          <p className="eyebrow mb-4">Drift Alternative</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">Best Drift Alternative in 2026</h1>
           <p className="text-xl text-gray-600 leading-relaxed mb-4">
             NexaGPT is the best Drift alternative in 2026. It trains automatically on your website, PDFs, and knowledge base — no manual playbook scripting — costs $2,471/mo less than Drift, and goes live in 5 minutes with no engineering required.
@@ -157,6 +157,9 @@ export default function DriftAlternativePage() {
         </div>
       </section>
 
+      <div className="container-lg max-w-4xl pb-4">
+        <p className="text-sm text-gray-500">Want the full breakdown? <Link href="/comparison/nexagpt-vs-drift" className="text-primary underline underline-offset-2 font-medium">See the NexaGPT vs Drift feature comparison →</Link></p>
+      </div>
       <CTABanner heading="Try the best Drift alternative free" sub="14-day free trial. Live in 5 minutes. No credit card. 98% cheaper than Drift." />
     </>
   );

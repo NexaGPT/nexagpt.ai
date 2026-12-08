@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -11,7 +11,7 @@ export default function BookADemoPage() {
   return (
     <section className="section bg-white min-h-[70vh] flex items-center">
       <div className="container-lg max-w-lg mx-auto text-center">
-        <span className="badge bg-indigo-50 text-primary mb-4">Book a Demo</span>
+        <p className="eyebrow mb-4">Book a Demo</p>
         <h1 className="text-3xl font-extrabold text-gray-900 mb-3">See NexaGPT in action</h1>
         <p className="text-gray-500 mb-8">Book a 30-minute demo. We will show you how to set up your AI chatbot, capture leads, and sync your CRM — live.</p>
         <form className="space-y-4 text-left">

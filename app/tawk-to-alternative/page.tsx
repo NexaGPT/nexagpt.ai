@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -69,7 +69,7 @@ export default function TawkToAlternativePage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Tawk.to Alternative</span>
+          <p className="eyebrow mb-4">Tawk.to Alternative</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
             Best Tawk.to alternative in 2026
           </h1>

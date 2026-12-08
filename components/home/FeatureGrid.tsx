@@ -128,9 +128,9 @@ export default function FeatureGrid() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
         >
-          <span className="badge bg-indigo-50 text-primary mb-3">Features</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            Every feature your chatbot needs
+          <p className="eyebrow mb-3">Features</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">
+            Everything your chatbot needs to perform
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
             Lead capture, analytics, inbox, real-time monitoring, and 30+ integrations — all in one platform.

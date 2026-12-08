@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema } from '@/lib/schemas';
 
 export const metadata: Metadata = {
@@ -113,7 +113,7 @@ export default function ChangelogPage() {
 
       <section className="section bg-white text-center">
         <div className="container-lg max-w-3xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Changelog</span>
+          <p className="eyebrow mb-4">Changelog</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
             What&rsquo;s new in NexaGPT
           </h1>

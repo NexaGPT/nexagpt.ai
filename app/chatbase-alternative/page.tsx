@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -73,7 +73,7 @@ export default function ChatbaseAlternativePage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Chatbase Alternative</span>
+          <p className="eyebrow mb-4">Chatbase Alternative</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
             Best Chatbase Alternative in 2026
           </h1>
@@ -164,6 +164,9 @@ export default function ChatbaseAlternativePage() {
         </div>
       </section>
 
+      <div className="container-lg max-w-4xl pb-4">
+        <p className="text-sm text-gray-500">Want the full breakdown? <Link href="/comparison/nexagpt-vs-chatbase" className="text-primary underline underline-offset-2 font-medium">See the NexaGPT vs Chatbase feature comparison →</Link></p>
+      </div>
       <CTABanner heading="Try the best Chatbase alternative free" sub="More sources. CRM sync. Real-time monitoring. 14-day free trial." />
     </>
   );

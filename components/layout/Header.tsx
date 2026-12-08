@@ -49,20 +49,12 @@ const nav = [
   },
 ];
 
-function RobotLogo({ size = 28 }: { size?: number }) {
+function NexaLogo({ size = 28 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect width="40" height="40" rx="9" fill="#4F46E5" />
-      <rect x="19" y="5" width="2.5" height="7" rx="1.25" fill="white" />
-      <circle cx="20" cy="4.5" r="2" fill="white" />
-      <rect x="9" y="13" width="22" height="18" rx="5" fill="white" />
-      <rect x="5.5" y="20" width="4" height="4.5" rx="2" fill="white" />
-      <rect x="30.5" y="20" width="4" height="4.5" rx="2" fill="white" />
-      <rect x="11" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
-      <rect x="22.5" y="18.5" width="6.5" height="4" rx="1.75" fill="#4F46E5" />
-      <rect x="12" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
-      <rect x="23.5" y="19.5" width="2.5" height="1.8" rx="0.9" fill="white" fillOpacity="0.55" />
-      <rect x="14.5" y="26.5" width="11" height="2" rx="1" fill="#4F46E5" fillOpacity="0.3" />
+    <svg width={size} height={size} viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="36" height="36" rx="9" fill="#4F46E5" />
+      <path d="M7 11C7 8.791 8.791 7 11 7H25C27.209 7 29 8.791 29 11V21C29 23.209 27.209 25 25 25H19.5L15 30V25H11C8.791 25 7 23.209 7 21V11Z" fill="white" />
+      <path d="M20 10L15.5 18H19L15 26L23 16H19.5L22.5 10H20Z" fill="#4F46E5" />
     </svg>
   );
 }
@@ -75,7 +67,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
       <div className="container-lg flex items-center justify-between h-16">
         <Link href="/" className="flex items-center gap-2 font-bold text-xl text-gray-900">
-          <RobotLogo size={32} />
+          <NexaLogo size={32} />
           NexaGPT
         </Link>
 

@@ -41,8 +41,8 @@ export default function PricingSection() {
     <section className="section bg-gray-50">
       <div className="container-lg">
         <div className="text-center mb-14">
-          <span className="badge bg-indigo-50 text-primary mb-3">Pricing</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+          <p className="eyebrow mb-3">Pricing</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">
             Simple, transparent pricing
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">

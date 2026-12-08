@@ -146,9 +146,71 @@ const posts = [
   },
 ];
 
-const categories = ['All', 'Guide', 'Comparison', 'Pricing', 'Customer Service', 'Ecommerce', 'SaaS', 'Lead Generation'];
+// Category → gradient + SVG icon path
+const categoryCovers: Record<string, { gradient: string; d: string }> = {
+  'Customer Service': {
+    gradient: 'from-indigo-500 to-violet-600',
+    d: 'M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z',
+  },
+  'Pricing': {
+    gradient: 'from-amber-500 to-orange-600',
+    d: 'M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+  },
+  'Guide': {
+    gradient: 'from-blue-500 to-cyan-600',
+    d: 'M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253',
+  },
+  'SaaS': {
+    gradient: 'from-violet-500 to-purple-700',
+    d: 'M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z',
+  },
+  'Statistics': {
+    gradient: 'from-emerald-500 to-green-700',
+    d: 'M13 7h8m0 0v8m0-8l-8 8-4-4-6 6',
+  },
+  'Lead Generation': {
+    gradient: 'from-orange-500 to-red-600',
+    d: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z',
+  },
+  'Support': {
+    gradient: 'from-teal-500 to-cyan-700',
+    d: 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z',
+  },
+  'Small Business': {
+    gradient: 'from-yellow-500 to-amber-600',
+    d: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
+  },
+  'Ecommerce': {
+    gradient: 'from-pink-500 to-rose-600',
+    d: 'M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z',
+  },
+  'Comparison': {
+    gradient: 'from-slate-500 to-blue-700',
+    d: 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01',
+  },
+  'Roundup': {
+    gradient: 'from-purple-500 to-indigo-700',
+    d: 'M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z',
+  },
+};
+
+const defaultCover = { gradient: 'from-indigo-500 to-primary', d: 'M13 10V3L4 14h7v7l9-11h-7z' };
+
+function PostCover({ category }: { category: string }) {
+  const cover = categoryCovers[category] ?? defaultCover;
+  return (
+    <div className={`h-44 bg-gradient-to-br ${cover.gradient} flex items-center justify-center`}>
+      <svg className="w-16 h-16 text-white/25" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.3}>
+        <path strokeLinecap="round" strokeLinejoin="round" d={cover.d} />
+      </svg>
+    </div>
+  );
+}
 
 export default function BlogPage() {
+  const [featured, ...rest] = posts;
+  const featuredCover = categoryCovers[featured.category] ?? defaultCover;
+
   return (
     <>
       <script
@@ -165,7 +227,7 @@ export default function BlogPage() {
 
       <section className="section bg-white text-center border-b border-gray-100">
         <div className="container-lg max-w-3xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Blog</span>
+          <p className="eyebrow mb-4">Blog</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
             AI chatbot guides &amp; resources
           </h1>
@@ -178,41 +240,54 @@ export default function BlogPage() {
       <section className="pb-20 px-4 pt-10">
         <div className="container-lg max-w-5xl">
 
-          {/* Featured post */}
-          <div className="card mb-10 p-8 border-2 border-primary/20 bg-indigo-50/30">
-            <div className="flex items-center gap-3 mb-3">
-              <span className="badge bg-indigo-100 text-primary">Featured</span>
-              <span className="badge bg-indigo-50 text-indigo-600">{posts[0].category}</span>
+          {/* Featured post — horizontal layout with cover */}
+          <Link
+            href={featured.slug}
+            className="group mb-12 rounded-2xl border border-gray-200 shadow-sm hover:shadow-md hover:border-indigo-200 transition overflow-hidden flex flex-col sm:flex-row"
+          >
+            <div className={`sm:w-72 shrink-0 bg-gradient-to-br ${featuredCover.gradient} flex items-center justify-center min-h-[180px]`}>
+              <svg className="w-20 h-20 text-white/25" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d={featuredCover.d} />
+              </svg>
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-3">
-              <Link href={posts[0].slug} className="hover:text-primary transition">
-                {posts[0].title}
-              </Link>
-            </h2>
-            <p className="text-gray-500 mb-4">{posts[0].excerpt}</p>
-            <div className="flex items-center gap-4 text-sm text-gray-400">
-              <span>{posts[0].date}</span>
-              <span>·</span>
-              <span>{posts[0].readTime}</span>
-              <Link href={posts[0].slug} className="ml-auto text-primary font-semibold text-sm hover:underline">
-                Read article →
-              </Link>
+            <div className="p-7 flex flex-col justify-center flex-1">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="badge bg-indigo-100 text-primary text-xs">Featured</span>
+                <span className={`badge text-xs ${featured.categoryColor}`}>{featured.category}</span>
+              </div>
+              <h2 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition leading-snug">
+                {featured.title}
+              </h2>
+              <p className="text-gray-500 text-sm mb-4 leading-relaxed">{featured.excerpt}</p>
+              <div className="flex items-center gap-3 text-xs text-gray-400">
+                <span>{featured.date}</span>
+                <span>·</span>
+                <span>{featured.readTime}</span>
+                <span className="ml-auto text-primary font-semibold group-hover:underline">Read article →</span>
+              </div>
             </div>
-          </div>
+          </Link>
 
-          {/* All posts grid */}
+          {/* Posts grid with covers */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {posts.slice(1).map((post) => (
-              <Link key={post.slug} href={post.slug} className="card group flex flex-col hover:border-indigo-200 transition">
-                <span className={`badge text-xs mb-3 w-fit ${post.categoryColor}`}>{post.category}</span>
-                <h2 className="text-base font-semibold text-gray-900 mb-2 group-hover:text-primary transition leading-snug flex-1">
-                  {post.title}
-                </h2>
-                <p className="text-gray-500 text-xs mb-4 line-clamp-2">{post.excerpt}</p>
-                <div className="flex items-center gap-3 text-xs text-gray-400">
-                  <span>{post.date}</span>
-                  <span>·</span>
-                  <span>{post.readTime}</span>
+            {rest.map((post) => (
+              <Link
+                key={post.slug}
+                href={post.slug}
+                className="group rounded-2xl border border-gray-200 shadow-sm hover:shadow-md hover:border-indigo-200 transition overflow-hidden flex flex-col"
+              >
+                <PostCover category={post.category} />
+                <div className="p-5 flex flex-col flex-1">
+                  <span className={`badge text-xs mb-3 w-fit ${post.categoryColor}`}>{post.category}</span>
+                  <h2 className="text-sm font-semibold text-gray-900 mb-2 group-hover:text-primary transition leading-snug flex-1">
+                    {post.title}
+                  </h2>
+                  <p className="text-gray-400 text-xs mb-4 line-clamp-2">{post.excerpt}</p>
+                  <div className="flex items-center gap-2 text-xs text-gray-400">
+                    <span>{post.date}</span>
+                    <span>·</span>
+                    <span>{post.readTime}</span>
+                  </div>
                 </div>
               </Link>
             ))}

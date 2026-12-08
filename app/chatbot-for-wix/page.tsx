@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 
@@ -56,7 +56,7 @@ export default function ChatbotForWixPage() {
             <span className="text-gray-600">AI chatbot for Wix</span>
           </nav>
 
-          <span className="badge bg-indigo-50 text-primary mb-4">Wix</span>
+          <p className="eyebrow mb-4">Wix</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4 leading-tight">
             AI chatbot for Wix websites
           </h1>

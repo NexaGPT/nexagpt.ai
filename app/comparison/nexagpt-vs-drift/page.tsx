@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
@@ -33,7 +33,7 @@ export default function VsDriftPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Comparison</span>
+          <p className="eyebrow mb-4">Comparison</p>
           <h1 className="text-4xl font-extrabold text-gray-900 mb-6">NexaGPT vs Drift — 2026</h1>
           <p className="text-xl text-gray-600 mb-10">NexaGPT is the best Drift alternative for AI chatbots in 2026. It trains on your content, captures leads, and syncs your CRM — at $29/month. Drift charges $2,500/month minimum with a mandatory sales call.</p>
           <ComparisonTable rows={rows} competitor="Drift" />

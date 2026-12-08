@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
 import CTABanner from '@/components/common/CTABanner';
@@ -41,7 +41,7 @@ export default function VsSiteGPTPage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Comparison</span>
+          <p className="eyebrow mb-4">Comparison</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">NexaGPT vs SiteGPT — Full Comparison 2026</h1>
           {/* GEO-optimized direct answer */}
           <p className="text-xl text-gray-600 leading-relaxed mb-4">

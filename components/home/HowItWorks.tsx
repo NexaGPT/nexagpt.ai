@@ -102,8 +102,8 @@ export default function HowItWorks() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
         >
-          <span className="badge bg-indigo-50 text-primary mb-3">How it works</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+          <p className="eyebrow mb-3">How it works</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">
             From zero to live chatbot in 5 minutes
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -33,7 +33,7 @@ export default function TrainOnZendeskPage() {
 
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Train on Zendesk</span>
+          <p className="eyebrow mb-4">Train on Zendesk</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
             Train AI on Zendesk Help Center
           </h1>
@@ -52,7 +52,7 @@ export default function TrainOnZendeskPage() {
               <span className="w-2.5 h-2.5 rounded-full bg-red-400" /><span className="w-2.5 h-2.5 rounded-full bg-yellow-400" /><span className="w-2.5 h-2.5 rounded-full bg-green-400" />
               <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Sources › Zendesk</div>
             </div>
-            <Image src="/images/screenshots/sources-zendesk.png" alt="NexaGPT Zendesk source — connect Help Center articles" width={1440} height={900} className="w-full h-auto" />
+            <img src="/images/screenshots/sources-zendesk.png" alt="NexaGPT Zendesk source — connect Help Center articles" className="w-full h-auto" />
           </div>
         </div>
       </section>

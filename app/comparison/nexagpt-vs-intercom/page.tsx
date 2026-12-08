@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
 import CTABanner from '@/components/common/CTABanner';
@@ -29,7 +29,7 @@ export default function VsIntercomPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Comparison</span>
+          <p className="eyebrow mb-4">Comparison</p>
           <h1 className="text-4xl font-extrabold text-gray-900 mb-6">NexaGPT vs Intercom — 2026</h1>
           <p className="text-xl text-gray-600 mb-10">NexaGPT is the best Intercom alternative for AI chatbots in 2026. It trains on your content in 5 minutes, costs $45/mo less, and requires no developer setup — unlike Intercom which takes weeks to configure.</p>
           <ComparisonTable rows={rows} competitor="Intercom" />

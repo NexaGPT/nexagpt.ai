@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { faqSchema } from '@/lib/schemas';
+import { faqSchema, videoSchema } from '@/lib/schemas';
 import Hero from '@/components/home/Hero';
 import LogoCloud from '@/components/home/LogoCloud';
 import HowItWorks from '@/components/home/HowItWorks';
@@ -31,6 +31,7 @@ export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(homeFaqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
 
       <Hero />
       <LogoCloud />

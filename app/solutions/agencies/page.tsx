@@ -1,4 +1,5 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
+import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 
@@ -15,13 +16,24 @@ const faqs = [
 export default function AgenciesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions/agencies' }, { name: 'Agencies', url: 'https://nexagpt.ai/solutions/agencies' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'Agencies', url: 'https://nexagpt.ai/solutions/agencies' }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">
-          <span className="badge bg-indigo-50 text-primary mb-4">Agencies</span>
+          <p className="eyebrow mb-4">Agencies</p>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">White-Label AI Chatbot for Agencies</h1>
           <p className="text-xl text-gray-600 mb-10">NexaGPT is the best white-label AI chatbot platform for agencies in 2026. Resell branded chatbots to all your clients from a single dashboard — your logo, your domain, your pricing.</p>
+          {/* Screenshot */}
+          <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-200 mb-12">
+            <div className="bg-gray-100 px-4 py-2.5 flex items-center gap-2 border-b border-gray-200">
+              <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
+              <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
+              <div className="flex-1 mx-3 bg-white rounded px-3 py-0.5 text-xs text-gray-400 text-center">app.nexagpt.ai — Chatbots</div>
+            </div>
+            <img src="/images/screenshots/chatbots.png" alt="NexaGPT multi-client chatbot management" width="1280" height="800" loading="lazy" className="w-full h-auto block" />
+          </div>
+
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {[
               { icon: '🏷️', t: 'Full white-label', b: 'Remove all NexaGPT branding. Use your agency name, logo, and domain.' },
@@ -33,6 +45,12 @@ export default function AgenciesPage() {
           <div className="space-y-5">{faqs.map((f) => (<div key={f.q}><h3 className="font-semibold text-gray-900 mb-1">{f.q}</h3><p className="text-gray-500 text-sm">{f.a}</p></div>))}</div>
         </div>
       </section>
+      <div className="container-lg max-w-4xl pb-4 flex flex-wrap gap-4 text-sm text-gray-500">
+        <span>Related:</span>
+        <Link href="/features/white-label" className="text-primary underline underline-offset-2">White-label features →</Link>
+        <Link href="/white-label-chatbot-agencies" className="text-primary underline underline-offset-2">White-label chatbot for agencies →</Link>
+        <Link href="/pricing" className="text-primary underline underline-offset-2">NexaGPT pricing →</Link>
+      </div>
       <CTABanner heading="Build a chatbot revenue stream for your agency" sub="White-label. Unlimited clients. Full API. $199/mo." />
     </>
   );
