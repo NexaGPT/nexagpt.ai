@@ -31,6 +31,24 @@ export const websiteSchema = {
   url: 'https://nexagpt.ai',
   description: 'Build a custom AI chatbot trained on your website, PDFs, Notion, and YouTube in 5 minutes. Free trial — no credit card.',
   publisher: { '@type': 'Organization', name: 'NexaGPT', url: 'https://nexagpt.ai' },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: 'https://nexagpt.ai/blog?q={search_term_string}' },
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+export const videoSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: 'NexaGPT — Build an AI Chatbot in 5 Minutes',
+  description: 'See how NexaGPT lets you train an AI chatbot on your website, PDFs, and Notion in under 5 minutes. No code required.',
+  thumbnailUrl: 'https://nexagpt.ai/images/screenshots/overview.png',
+  uploadDate: '2026-01-01',
+  contentUrl: 'https://nexagpt.ai/videos/nexagpt-explainer.mp4',
+  embedUrl: 'https://nexagpt.ai/',
+  duration: 'PT2M30S',
+  publisher: { '@type': 'Organization', name: 'NexaGPT', url: 'https://nexagpt.ai' },
 };
 
 export const softwareSchema = {
@@ -103,6 +121,34 @@ export function webPageSchema({ name, description, url, dateModified }: {
     dateModified: dateModified ?? '2026-12-07',
     isPartOf: { '@type': 'WebSite', url: 'https://nexagpt.ai' },
     publisher: { '@type': 'Organization', name: 'NexaGPT', url: 'https://nexagpt.ai' },
+  };
+}
+
+export function articleSchema({ title, description, url, datePublished, dateModified, image }: {
+  title: string;
+  description: string;
+  url: string;
+  datePublished: string;
+  dateModified?: string;
+  image?: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: title,
+    description,
+    url,
+    datePublished,
+    dateModified: dateModified ?? datePublished,
+    image: image ?? 'https://nexagpt.ai/images/screenshots/overview.png',
+    author: { '@type': 'Organization', name: 'NexaGPT', url: 'https://nexagpt.ai' },
+    publisher: {
+      '@type': 'Organization',
+      name: 'NexaGPT',
+      logo: { '@type': 'ImageObject', url: 'https://nexagpt.ai/favicon.svg', width: 40, height: 40 },
+    },
+    isPartOf: { '@type': 'WebSite', url: 'https://nexagpt.ai' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   };
 }
 
