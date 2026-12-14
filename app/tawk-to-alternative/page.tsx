@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Tawk.to Alternative in 2026 — NexaGPT',
   description: 'Looking for a Tawk.to alternative? NexaGPT replaces manual live chat with an AI chatbot that trains on your content, available 24/7. Free 14-day trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/tawk-to-alternative' },
+  alternates: { canonical: `${SITE_URL}/tawk-to-alternative` },
 };
 
 const compare = [
@@ -63,8 +64,8 @@ const faqs = [
 export default function TawkToAlternativePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Tawk.to Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Tawk.to alternative: AI-powered 24/7 coverage, trains on your content, no human agents needed, 14-day free trial.', url: 'https://nexagpt.ai/tawk-to-alternative' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Tawk.to Alternative', url: 'https://nexagpt.ai/tawk-to-alternative' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Tawk.to Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Tawk.to alternative: AI-powered 24/7 coverage, trains on your content, no human agents needed, 14-day free trial.', url: `${SITE_URL}/tawk-to-alternative` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Tawk.to Alternative', url: `${SITE_URL}/tawk-to-alternative` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

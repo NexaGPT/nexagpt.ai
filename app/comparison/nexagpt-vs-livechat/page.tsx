@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs LiveChat 2026 — AI Chatbot vs Live Chat Platform',
   description: 'NexaGPT vs LiveChat: compare AI quality, pricing, and use cases. See which is right for your team in 2026.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-livechat' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-livechat` },
 };
 
 const faqs = [
@@ -30,8 +31,8 @@ const rows = [
 export default function NexaGPTvsLiveChatPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs LiveChat 2026', description: 'NexaGPT vs LiveChat feature and price comparison.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-livechat' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Comparisons', url: 'https://nexagpt.ai/comparison' }, { name: 'NexaGPT vs LiveChat', url: 'https://nexagpt.ai/comparison/nexagpt-vs-livechat' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs LiveChat 2026', description: 'NexaGPT vs LiveChat feature and price comparison.', url: `${SITE_URL}/comparison/nexagpt-vs-livechat` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Comparisons', url: `${SITE_URL}/comparison` }, { name: 'NexaGPT vs LiveChat', url: `${SITE_URL}/comparison/nexagpt-vs-livechat` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

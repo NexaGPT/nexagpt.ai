@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Conversational AI vs Chatbot — What\'s the Difference in 2026?',
   description: 'Conversational AI vs chatbot: understand the difference, when to use each, and why modern AI chatbots blur the line. Clear guide with examples.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/conversational-ai-vs-chatbot' },
+  alternates: { canonical: `${SITE_URL}/blog/conversational-ai-vs-chatbot` },
 };
 
 const faqs = [
@@ -18,9 +19,9 @@ const faqs = [
 export default function ConversationalAIvsChatbotPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Conversational AI vs Chatbot — What\'s the Difference?', description: 'The difference between conversational AI and traditional chatbots explained.', url: 'https://nexagpt.ai/blog/conversational-ai-vs-chatbot', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Conversational AI vs Chatbot', description: 'Conversational AI vs chatbot — what\'s the difference in 2026.', url: 'https://nexagpt.ai/blog/conversational-ai-vs-chatbot' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Conversational AI vs Chatbot', url: 'https://nexagpt.ai/blog/conversational-ai-vs-chatbot' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Conversational AI vs Chatbot — What\'s the Difference?', description: 'The difference between conversational AI and traditional chatbots explained.', url: `${SITE_URL}/blog/conversational-ai-vs-chatbot`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Conversational AI vs Chatbot', description: 'Conversational AI vs chatbot — what\'s the difference in 2026.', url: `${SITE_URL}/blog/conversational-ai-vs-chatbot` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Conversational AI vs Chatbot', url: `${SITE_URL}/blog/conversational-ai-vs-chatbot` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

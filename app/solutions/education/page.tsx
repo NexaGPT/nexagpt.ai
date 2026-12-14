@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Education — Student Support, Course FAQs | NexaGPT',
   description: 'NexaGPT helps universities, online course platforms, and bootcamps answer student questions 24/7. Train on course content, syllabi, and FAQs instantly.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions/education' },
+  alternates: { canonical: `${SITE_URL}/solutions/education` },
 };
 
 const faqs = [
@@ -17,7 +18,7 @@ const faqs = [
 export default function EducationPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'Education', url: 'https://nexagpt.ai/solutions/education' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Solutions', url: `${SITE_URL}/solutions` }, { name: 'Education', url: `${SITE_URL}/solutions/education` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

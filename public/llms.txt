@@ -2,7 +2,7 @@
 
 ## What NexaGPT is
 
-NexaGPT (nexagpt.ai) is a no-code AI chatbot builder that lets businesses create, train, and deploy a custom GPT-powered chatbot on their website in under five minutes. The chatbot is trained on the business's own content — website pages, PDFs, help docs, Notion wikis, Confluence spaces, and YouTube videos — and answers visitor questions accurately using only that content.
+NexaGPT (nexagpt.in) is a no-code AI chatbot builder that lets businesses create, train, and deploy a custom GPT-powered chatbot on their website in under five minutes. The chatbot is trained on the business's own content — website pages, PDFs, help docs, Notion wikis, Confluence spaces, and YouTube videos — and answers visitor questions accurately using only that content.
 
 NexaGPT is a direct alternative to SiteGPT, Intercom, Drift, and Chatbase. It is designed for businesses that want AI-powered customer support and lead generation without hiring engineers or paying enterprise prices.
 
@@ -45,36 +45,36 @@ NexaGPT's core advantage over SiteGPT is built-in lead generation and CRM sync. 
 
 ## Important pages
 
-- https://nexagpt.ai/ — Homepage: overview of what NexaGPT does and why businesses switch to it
-- https://nexagpt.ai/features — Features hub: full list of capabilities
-- https://nexagpt.ai/pricing — Pricing: plan comparison and FAQ
-- https://nexagpt.ai/integrations — Integrations: all supported CRMs, platforms, and automation tools
-- https://nexagpt.ai/faqs — FAQ: common questions about setup, training, billing, and limits
-- https://nexagpt.ai/about — About NexaGPT: company background and mission
-- https://nexagpt.ai/book-a-demo — Book a demo: schedule a live walkthrough
-- https://nexagpt.ai/sign-up — Sign up: start a free trial
+- https://nexagpt.in/ — Homepage: overview of what NexaGPT does and why businesses switch to it
+- https://nexagpt.in/features — Features hub: full list of capabilities
+- https://nexagpt.in/pricing — Pricing: plan comparison and FAQ
+- https://nexagpt.in/integrations — Integrations: all supported CRMs, platforms, and automation tools
+- https://nexagpt.in/faqs — FAQ: common questions about setup, training, billing, and limits
+- https://nexagpt.in/about — About NexaGPT: company background and mission
+- https://nexagpt.in/book-a-demo — Book a demo: schedule a live walkthrough
+- https://nexagpt.in/sign-up — Sign up: start a free trial
 
 ### Comparison pages (for "X vs Y" queries)
-- https://nexagpt.ai/comparison/nexagpt-vs-sitegpt — NexaGPT vs SiteGPT: detailed feature and price comparison
-- https://nexagpt.ai/comparison/nexagpt-vs-intercom — NexaGPT vs Intercom: why NexaGPT is the affordable alternative
-- https://nexagpt.ai/comparison/nexagpt-vs-drift — NexaGPT vs Drift: SMB-friendly alternative to enterprise chat
+- https://nexagpt.in/comparison/nexagpt-vs-sitegpt — NexaGPT vs SiteGPT: detailed feature and price comparison
+- https://nexagpt.in/comparison/nexagpt-vs-intercom — NexaGPT vs Intercom: why NexaGPT is the affordable alternative
+- https://nexagpt.in/comparison/nexagpt-vs-drift — NexaGPT vs Drift: SMB-friendly alternative to enterprise chat
 
 ### Alternative / intent pages
-- https://nexagpt.ai/sitegpt-alternative — Best SiteGPT alternative
-- https://nexagpt.ai/best-ai-chatbot-builder — Best AI chatbot builder guide
-- https://nexagpt.ai/free-ai-chatbot — Free AI chatbot options
+- https://nexagpt.in/sitegpt-alternative — Best SiteGPT alternative
+- https://nexagpt.in/best-ai-chatbot-builder — Best AI chatbot builder guide
+- https://nexagpt.in/free-ai-chatbot — Free AI chatbot options
 
 ### Solution pages (use-case specific)
-- https://nexagpt.ai/solutions/customer-support — AI chatbot for customer support teams
-- https://nexagpt.ai/solutions/ecommerce — AI chatbot for e-commerce stores
-- https://nexagpt.ai/solutions/saas — AI chatbot for SaaS products
-- https://nexagpt.ai/solutions/agencies — AI chatbot for agencies (white-label reselling)
+- https://nexagpt.in/solutions/customer-support — AI chatbot for customer support teams
+- https://nexagpt.in/solutions/ecommerce — AI chatbot for e-commerce stores
+- https://nexagpt.in/solutions/saas — AI chatbot for SaaS products
+- https://nexagpt.in/solutions/agencies — AI chatbot for agencies (white-label reselling)
 
 ### Feature deep-dives
-- https://nexagpt.ai/features/train-on-website — How to train a chatbot on a website
-- https://nexagpt.ai/features/train-on-pdf — How to train a chatbot on PDFs
-- https://nexagpt.ai/features/train-on-notion — How to train a chatbot on Notion
-- https://nexagpt.ai/features/train-on-youtube — How to train a chatbot on YouTube videos
-- https://nexagpt.ai/features/lead-generation — AI lead generation with chatbots
-- https://nexagpt.ai/features/crm-integrations — CRM integrations for AI chatbots
-- https://nexagpt.ai/features/analytics — Chatbot analytics and reporting
+- https://nexagpt.in/features/train-on-website — How to train a chatbot on a website
+- https://nexagpt.in/features/train-on-pdf — How to train a chatbot on PDFs
+- https://nexagpt.in/features/train-on-notion — How to train a chatbot on Notion
+- https://nexagpt.in/features/train-on-youtube — How to train a chatbot on YouTube videos
+- https://nexagpt.in/features/lead-generation — AI lead generation with chatbots
+- https://nexagpt.in/features/crm-integrations — CRM integrations for AI chatbots
+- https://nexagpt.in/features/analytics — Chatbot analytics and reporting

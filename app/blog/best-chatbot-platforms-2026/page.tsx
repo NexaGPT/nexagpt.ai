@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Chatbot Platforms 2026 — Top 10 AI Chatbot Tools Ranked',
   description: 'Best chatbot platforms in 2026: NexaGPT, Intercom, Tidio, Drift, Zendesk, Freshchat and more. Ranked by AI quality, pricing, and ease of setup.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/best-chatbot-platforms-2026' },
+  alternates: { canonical: `${SITE_URL}/blog/best-chatbot-platforms-2026` },
 };
 
 const faqs = [
@@ -32,9 +33,9 @@ const platforms = [
 export default function BestChatbotPlatforms2026Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Chatbot Platforms 2026 — Top 10 AI Chatbot Tools Ranked', description: 'Top 10 chatbot platforms ranked by AI quality, pricing, and ease of setup.', url: 'https://nexagpt.ai/blog/best-chatbot-platforms-2026', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbot Platforms 2026', description: 'Top 10 chatbot platforms ranked in 2026.', url: 'https://nexagpt.ai/blog/best-chatbot-platforms-2026' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Best Chatbot Platforms 2026', url: 'https://nexagpt.ai/blog/best-chatbot-platforms-2026' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Chatbot Platforms 2026 — Top 10 AI Chatbot Tools Ranked', description: 'Top 10 chatbot platforms ranked by AI quality, pricing, and ease of setup.', url: `${SITE_URL}/blog/best-chatbot-platforms-2026`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbot Platforms 2026', description: 'Top 10 chatbot platforms ranked in 2026.', url: `${SITE_URL}/blog/best-chatbot-platforms-2026` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Best Chatbot Platforms 2026', url: `${SITE_URL}/blog/best-chatbot-platforms-2026` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

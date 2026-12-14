@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'AI Chatbot for Customer Service: Complete Guide 2026',
   description: 'How to use an AI chatbot for customer service: deflect tickets, answer FAQs 24/7, and reduce support costs by 30%. Best tools and setup guide.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-for-customer-service' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-for-customer-service` },
 };
 
 const steps = [
@@ -27,9 +28,9 @@ const faqs = [
 export default function ChatbotForCustomerServicePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot for Customer Service: Complete Guide 2026', description: 'How to use an AI chatbot for customer service: deflect tickets, answer FAQs 24/7, and reduce support costs by 30%. Best tools and setup guide.', url: 'https://nexagpt.ai/blog/chatbot-for-customer-service', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Customer Service: Complete Guide 2026', description: 'How to use an AI chatbot for customer service: deflect tickets, answer FAQs 24/7, and reduce support costs.', url: 'https://nexagpt.ai/blog/chatbot-for-customer-service' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'AI Chatbot for Customer Service', url: 'https://nexagpt.ai/blog/chatbot-for-customer-service' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot for Customer Service: Complete Guide 2026', description: 'How to use an AI chatbot for customer service: deflect tickets, answer FAQs 24/7, and reduce support costs by 30%. Best tools and setup guide.', url: `${SITE_URL}/blog/chatbot-for-customer-service`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Customer Service: Complete Guide 2026', description: 'How to use an AI chatbot for customer service: deflect tickets, answer FAQs 24/7, and reduce support costs.', url: `${SITE_URL}/blog/chatbot-for-customer-service` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'AI Chatbot for Customer Service', url: `${SITE_URL}/blog/chatbot-for-customer-service` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Set Up an AI Chatbot for Customer Service', description: 'A 5-step process to deflect 70�80% of customer service tickets automatically with an AI chatbot.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

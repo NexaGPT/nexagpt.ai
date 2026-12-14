@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Drift Pricing 2026 — How Much Does Drift Really Cost?',
   description: 'Drift pricing breakdown 2026: Premium ($2,500/mo), Advanced ($5,000/mo), Enterprise (custom). Why Drift is expensive and what alternatives exist.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/drift-pricing' },
+  alternates: { canonical: `${SITE_URL}/blog/drift-pricing` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function DriftPricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Drift Pricing 2026 — How Much Does Drift Really Cost?', description: 'Drift pricing breakdown 2026 and why it\'s expensive, plus cheaper alternatives.', url: 'https://nexagpt.ai/blog/drift-pricing', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Drift Pricing 2026', description: 'Drift pricing breakdown 2026 plus cheaper alternatives.', url: 'https://nexagpt.ai/blog/drift-pricing' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Drift Pricing 2026', url: 'https://nexagpt.ai/blog/drift-pricing' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Drift Pricing 2026 — How Much Does Drift Really Cost?', description: 'Drift pricing breakdown 2026 and why it\'s expensive, plus cheaper alternatives.', url: `${SITE_URL}/blog/drift-pricing`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Drift Pricing 2026', description: 'Drift pricing breakdown 2026 plus cheaper alternatives.', url: `${SITE_URL}/blog/drift-pricing` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Drift Pricing 2026', url: `${SITE_URL}/blog/drift-pricing` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

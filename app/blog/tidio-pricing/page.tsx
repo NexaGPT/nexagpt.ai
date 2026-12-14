@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Tidio Pricing 2026 — How Much Does Tidio Really Cost?',
   description: 'Tidio pricing breakdown 2026: Free, Starter ($29/mo), Growth ($59/mo), Tidio+ ($749/mo). Full cost breakdown plus cheaper alternatives.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/tidio-pricing' },
+  alternates: { canonical: `${SITE_URL}/blog/tidio-pricing` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function TidioPricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Tidio Pricing 2026 — How Much Does Tidio Really Cost?', description: 'Tidio pricing breakdown 2026 plus cheaper alternatives starting at $29/mo.', url: 'https://nexagpt.ai/blog/tidio-pricing', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Tidio Pricing 2026', description: 'Tidio pricing breakdown 2026 plus cheaper alternatives.', url: 'https://nexagpt.ai/blog/tidio-pricing' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Tidio Pricing 2026', url: 'https://nexagpt.ai/blog/tidio-pricing' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Tidio Pricing 2026 — How Much Does Tidio Really Cost?', description: 'Tidio pricing breakdown 2026 plus cheaper alternatives starting at $29/mo.', url: `${SITE_URL}/blog/tidio-pricing`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Tidio Pricing 2026', description: 'Tidio pricing breakdown 2026 plus cheaper alternatives.', url: `${SITE_URL}/blog/tidio-pricing` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Tidio Pricing 2026', url: `${SITE_URL}/blog/tidio-pricing` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

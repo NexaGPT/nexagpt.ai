@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Best AI Chatbot for Small Business in 2026 � Top 5 Picks',
   description: 'Compare the best AI chatbots for small businesses: NexaGPT, Tidio, Crisp, Freshchat, and HubSpot Chat. No enterprise pricing, no coding required.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/best-chatbot-for-small-business' },
+  alternates: { canonical: `${SITE_URL}/blog/best-chatbot-for-small-business` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function BestChatbotForSmallBusinessPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for Small Business in 2026', description: 'Compare the best AI chatbots for small businesses: NexaGPT, Tidio, Crisp, Freshchat, and HubSpot Chat.', url: 'https://nexagpt.ai/blog/best-chatbot-for-small-business', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for Small Business in 2026 � Top 5 Picks', description: 'Compare the best AI chatbots for small businesses: NexaGPT, Tidio, Crisp, Freshchat, and HubSpot Chat.', url: 'https://nexagpt.ai/blog/best-chatbot-for-small-business' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Best Chatbot for Small Business', url: 'https://nexagpt.ai/blog/best-chatbot-for-small-business' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for Small Business in 2026', description: 'Compare the best AI chatbots for small businesses: NexaGPT, Tidio, Crisp, Freshchat, and HubSpot Chat.', url: `${SITE_URL}/blog/best-chatbot-for-small-business`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for Small Business in 2026 � Top 5 Picks', description: 'Compare the best AI chatbots for small businesses: NexaGPT, Tidio, Crisp, Freshchat, and HubSpot Chat.', url: `${SITE_URL}/blog/best-chatbot-for-small-business` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Best Chatbot for Small Business', url: `${SITE_URL}/blog/best-chatbot-for-small-business` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

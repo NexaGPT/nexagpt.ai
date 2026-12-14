@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Chatbot vs Live Chat: Which Is Better for Your Business in 2026?',
   description: 'Compare AI chatbots vs live chat for customer support and lead generation. Find out which is better for your business size, budget, and goals.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-vs-live-chat' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-vs-live-chat` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function ChatbotVsLiveChatPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot vs Live Chat: Which Is Better for Your Business in 2026?', description: 'Compare AI chatbots vs live chat for customer support and lead generation.', url: 'https://nexagpt.ai/blog/chatbot-vs-live-chat', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot vs Live Chat: Which Is Better for Your Business in 2026?', description: 'Compare AI chatbots vs live chat for customer support and lead generation. Find out which is better for your business.', url: 'https://nexagpt.ai/blog/chatbot-vs-live-chat' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Chatbot vs Live Chat', url: 'https://nexagpt.ai/blog/chatbot-vs-live-chat' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot vs Live Chat: Which Is Better for Your Business in 2026?', description: 'Compare AI chatbots vs live chat for customer support and lead generation.', url: `${SITE_URL}/blog/chatbot-vs-live-chat`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot vs Live Chat: Which Is Better for Your Business in 2026?', description: 'Compare AI chatbots vs live chat for customer support and lead generation. Find out which is better for your business.', url: `${SITE_URL}/blog/chatbot-vs-live-chat` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Chatbot vs Live Chat', url: `${SITE_URL}/blog/chatbot-vs-live-chat` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

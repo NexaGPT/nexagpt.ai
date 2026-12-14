@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -7,12 +8,12 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'White-Label AI Chatbot Builder — Remove Branding, Add Yours | NexaGPT',
   description: 'White-label NexaGPT: remove all branding, add your own logo, custom domain, colors, and CSS. Resell to clients or deploy for enterprise. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/features/white-label' },
+  alternates: { canonical: `${SITE_URL}/features/white-label` },
 };
 
 const faqs = [
   { q: 'What does white-label mean in NexaGPT?', a: 'White-label lets you remove all NexaGPT branding from every customer-facing surface — the chat widget, emails, and dashboard — and replace it with your own logo, brand name, and colors.' },
-  { q: 'Can I host NexaGPT on my own domain?', a: 'Yes. White-label includes a custom domain option so your clients see yourcompany.com, not nexagpt.ai.' },
+  { q: 'Can I host NexaGPT on my own domain?', a: 'Yes. White-label includes a custom domain option so your clients see yourcompany.com, not nexagpt.in.' },
   { q: 'Can I resell NexaGPT chatbots to clients?', a: 'Yes. The Reseller mode lets you create separate child organizations for each client, each with isolated data, their own branding, and their own billing if desired.' },
   { q: 'What plan includes white-label?', a: 'White-label is included in the Business plan ($199/mo) and available as an add-on for Enterprise. It covers custom branding, custom domain, and child-org management.' },
 ];
@@ -29,8 +30,8 @@ const capabilities = [
 export default function WhiteLabelPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'White-Label AI Chatbot Builder — NexaGPT', description: 'Remove NexaGPT branding, add your own. Custom domain, multi-client management, reseller billing.', url: 'https://nexagpt.ai/features/white-label' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'White-Label', url: 'https://nexagpt.ai/features/white-label' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'White-Label AI Chatbot Builder — NexaGPT', description: 'Remove NexaGPT branding, add your own. Custom domain, multi-client management, reseller billing.', url: `${SITE_URL}/features/white-label` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'White-Label', url: `${SITE_URL}/features/white-label` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       {/* Hero */}

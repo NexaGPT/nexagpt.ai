@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Customer Service — Deflect 80% of Tickets | NexaGPT',
   description: 'NexaGPT deflects up to 80% of support tickets automatically. Train on your Zendesk, Confluence, or website content. Free 14-day trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/ai-chatbot-for-customer-service' },
+  alternates: { canonical: `${SITE_URL}/ai-chatbot-for-customer-service` },
 };
 
 const faqs = [
@@ -19,8 +20,8 @@ const faqs = [
 export default function AIChatbotForCustomerServicePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Customer Service — Deflect 80% of Tickets', description: 'NexaGPT deflects up to 80% of support tickets automatically. Train on your Zendesk, Confluence, or website content.', url: 'https://nexagpt.ai/ai-chatbot-for-customer-service' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'AI Chatbot for Customer Service', url: 'https://nexagpt.ai/ai-chatbot-for-customer-service' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Customer Service — Deflect 80% of Tickets', description: 'NexaGPT deflects up to 80% of support tickets automatically. Train on your Zendesk, Confluence, or website content.', url: `${SITE_URL}/ai-chatbot-for-customer-service` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'AI Chatbot for Customer Service', url: `${SITE_URL}/ai-chatbot-for-customer-service` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       {/* Hero */}

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/s
 export const metadata: Metadata = {
   title: 'AI Chatbot for Shopify — Answer Product Questions 24/7 | NexaGPT',
   description: 'Add an AI chatbot to your Shopify store in 5 minutes. Train on your product pages, FAQs, and return policy. Free 14-day trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-shopify' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-shopify` },
 };
 
 const steps = [
@@ -42,8 +43,8 @@ const faqs = [
 export default function ChatbotForShopifyPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Shopify — Answer Product Questions 24/7', description: 'Add an AI chatbot to your Shopify store in 5 minutes. Train on your product pages, FAQs, and return policy.', url: 'https://nexagpt.ai/chatbot-for-shopify' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for Shopify', url: 'https://nexagpt.ai/chatbot-for-shopify' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Shopify — Answer Product Questions 24/7', description: 'Add an AI chatbot to your Shopify store in 5 minutes. Train on your product pages, FAQs, and return policy.', url: `${SITE_URL}/chatbot-for-shopify` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for Shopify', url: `${SITE_URL}/chatbot-for-shopify` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add an AI Chatbot to Your Shopify Store', description: 'Install NexaGPT on Shopify in 5 minutes — train on your product pages and go live with one script tag.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

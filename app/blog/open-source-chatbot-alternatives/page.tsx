@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Open Source Chatbot Alternatives 2026 — Free & Paid Options',
   description: 'Best open source chatbot alternatives in 2026: Rasa, Botpress, Flowise, and more. Plus when to use a managed AI chatbot instead of self-hosting.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/open-source-chatbot-alternatives' },
+  alternates: { canonical: `${SITE_URL}/blog/open-source-chatbot-alternatives` },
 };
 
 const faqs = [
@@ -28,9 +29,9 @@ const tools = [
 export default function OpenSourceChatbotAlternativesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Open Source Chatbot Alternatives 2026', description: 'Best open source chatbot alternatives and when to use a managed AI chatbot instead.', url: 'https://nexagpt.ai/blog/open-source-chatbot-alternatives', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Open Source Chatbot Alternatives 2026', description: 'Best open source chatbot alternatives in 2026.', url: 'https://nexagpt.ai/blog/open-source-chatbot-alternatives' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Open Source Chatbot Alternatives', url: 'https://nexagpt.ai/blog/open-source-chatbot-alternatives' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Open Source Chatbot Alternatives 2026', description: 'Best open source chatbot alternatives and when to use a managed AI chatbot instead.', url: `${SITE_URL}/blog/open-source-chatbot-alternatives`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Open Source Chatbot Alternatives 2026', description: 'Best open source chatbot alternatives in 2026.', url: `${SITE_URL}/blog/open-source-chatbot-alternatives` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Open Source Chatbot Alternatives', url: `${SITE_URL}/blog/open-source-chatbot-alternatives` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

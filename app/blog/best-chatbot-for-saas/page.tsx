@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Best AI Chatbot for SaaS Companies in 2026 � Top 5 Picks',
   description: 'Compare the best AI chatbots for SaaS: NexaGPT, Intercom, Drift, Freshchat, and Crisp. Train on your docs, capture leads, and reduce churn.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/best-chatbot-for-saas' },
+  alternates: { canonical: `${SITE_URL}/blog/best-chatbot-for-saas` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function BestChatbotForSaaSPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for SaaS Companies in 2026', description: 'Compare the best AI chatbots for SaaS: NexaGPT, Intercom, Drift, Freshchat, and Crisp.', url: 'https://nexagpt.ai/blog/best-chatbot-for-saas', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for SaaS Companies in 2026 � Top 5 Picks', description: 'Compare the best AI chatbots for SaaS: NexaGPT, Intercom, Drift, Freshchat, and Crisp.', url: 'https://nexagpt.ai/blog/best-chatbot-for-saas' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Best Chatbot for SaaS', url: 'https://nexagpt.ai/blog/best-chatbot-for-saas' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for SaaS Companies in 2026', description: 'Compare the best AI chatbots for SaaS: NexaGPT, Intercom, Drift, Freshchat, and Crisp.', url: `${SITE_URL}/blog/best-chatbot-for-saas`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for SaaS Companies in 2026 � Top 5 Picks', description: 'Compare the best AI chatbots for SaaS: NexaGPT, Intercom, Drift, Freshchat, and Crisp.', url: `${SITE_URL}/blog/best-chatbot-for-saas` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Best Chatbot for SaaS', url: `${SITE_URL}/blog/best-chatbot-for-saas` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

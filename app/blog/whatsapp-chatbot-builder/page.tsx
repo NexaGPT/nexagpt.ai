@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'WhatsApp Chatbot Builder 2026 — Build a WhatsApp AI Bot (No Code)',
   description: 'Build a WhatsApp chatbot with no code in 2026. Train on your website or docs, deploy on WhatsApp Business API, capture leads automatically. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/whatsapp-chatbot-builder' },
+  alternates: { canonical: `${SITE_URL}/blog/whatsapp-chatbot-builder` },
 };
 
 const steps = [
@@ -29,9 +30,9 @@ const faqs = [
 export default function WhatsAppChatbotBuilderPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'WhatsApp Chatbot Builder 2026 — Build a WhatsApp AI Bot (No Code)', description: 'Build a WhatsApp chatbot with no code. Train on your content, deploy on WhatsApp Business API.', url: 'https://nexagpt.ai/blog/whatsapp-chatbot-builder', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'WhatsApp Chatbot Builder 2026', description: 'How to build a WhatsApp chatbot without code in 2026.', url: 'https://nexagpt.ai/blog/whatsapp-chatbot-builder' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'WhatsApp Chatbot Builder', url: 'https://nexagpt.ai/blog/whatsapp-chatbot-builder' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'WhatsApp Chatbot Builder 2026 — Build a WhatsApp AI Bot (No Code)', description: 'Build a WhatsApp chatbot with no code. Train on your content, deploy on WhatsApp Business API.', url: `${SITE_URL}/blog/whatsapp-chatbot-builder`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'WhatsApp Chatbot Builder 2026', description: 'How to build a WhatsApp chatbot without code in 2026.', url: `${SITE_URL}/blog/whatsapp-chatbot-builder` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'WhatsApp Chatbot Builder', url: `${SITE_URL}/blog/whatsapp-chatbot-builder` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Build a WhatsApp Chatbot (No Code)', description: 'Build a WhatsApp AI chatbot trained on your content in 5 steps using NexaGPT.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

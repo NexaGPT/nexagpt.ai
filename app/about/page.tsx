@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'About NexaGPT — The AI Chatbot Builder Built for Every Team',
   description: 'NexaGPT is on a mission to make powerful AI chatbots accessible to every business. Train on any source. No code. No enterprise price tag.',
-  alternates: { canonical: 'https://nexagpt.ai/about' },
+  alternates: { canonical: `${SITE_URL}/about` },
 };
 
 const stats = [
@@ -43,7 +44,7 @@ const values = [
 export default function AboutPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'About', url: 'https://nexagpt.ai/about' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'About', url: `${SITE_URL}/about` }])) }} />
 
       {/* Hero — split layout */}
       <section className="section bg-white">

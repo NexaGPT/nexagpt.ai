@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Best AI Chatbot for Website in 2026 � Top 7 Picks',
   description: 'Compare the best AI chatbots for websites in 2026: NexaGPT, Tidio, Intercom, Drift, Freshchat, Crisp, and Chatbase. Find the right fit for your site.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/best-ai-chatbot-for-website' },
+  alternates: { canonical: `${SITE_URL}/blog/best-ai-chatbot-for-website` },
 };
 
 const faqs = [
@@ -18,9 +19,9 @@ const faqs = [
 export default function BestAIChatbotForWebsitePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for Website in 2026', description: 'Compare the best AI chatbots for websites in 2026: NexaGPT, Tidio, Intercom, Drift, Freshchat, Crisp.', url: 'https://nexagpt.ai/blog/best-ai-chatbot-for-website', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for Website in 2026 � Top 7 Picks', description: 'Compare the best AI chatbots for websites in 2026: NexaGPT, Tidio, Intercom, Drift, Freshchat, Crisp, and Chatbase.', url: 'https://nexagpt.ai/blog/best-ai-chatbot-for-website' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Best AI Chatbot for Website', url: 'https://nexagpt.ai/blog/best-ai-chatbot-for-website' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Chatbot for Website in 2026', description: 'Compare the best AI chatbots for websites in 2026: NexaGPT, Tidio, Intercom, Drift, Freshchat, Crisp.', url: `${SITE_URL}/blog/best-ai-chatbot-for-website`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Chatbot for Website in 2026 � Top 7 Picks', description: 'Compare the best AI chatbots for websites in 2026: NexaGPT, Tidio, Intercom, Drift, Freshchat, Crisp, and Chatbase.', url: `${SITE_URL}/blog/best-ai-chatbot-for-website` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Best AI Chatbot for Website', url: `${SITE_URL}/blog/best-ai-chatbot-for-website` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

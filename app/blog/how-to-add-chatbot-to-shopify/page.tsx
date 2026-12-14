@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'How to Add a Chatbot to Shopify 2026 — AI Chatbot Setup Guide',
   description: 'Add an AI chatbot to Shopify in 5 minutes. Train on your products and policies automatically. Reduce support tickets, capture leads. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-shopify' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-add-chatbot-to-shopify` },
 };
 
 const steps = [
@@ -28,9 +29,9 @@ const faqs = [
 export default function HowToAddChatbotToShopifyPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to Shopify 2026', description: 'Add an AI chatbot to Shopify in 5 minutes. Train on your products automatically.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-shopify', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to Shopify', description: 'Add a chatbot to Shopify in 5 minutes.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-shopify' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Add Chatbot to Shopify', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-shopify' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to Shopify 2026', description: 'Add an AI chatbot to Shopify in 5 minutes. Train on your products automatically.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-shopify`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to Shopify', description: 'Add a chatbot to Shopify in 5 minutes.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-shopify` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Add Chatbot to Shopify', url: `${SITE_URL}/blog/how-to-add-chatbot-to-shopify` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to Shopify', description: 'Add an AI chatbot to any Shopify store in 5 minutes.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

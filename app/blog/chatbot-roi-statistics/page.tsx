@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: '50 Chatbot Statistics & ROI Data for 2026',
   description: 'Key chatbot statistics for 2026: ROI, ticket deflection rates, conversion rates, cost savings, and adoption trends. Data-backed insights for decision makers.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-roi-statistics' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-roi-statistics` },
 };
 
 const faqs = [
@@ -74,9 +75,9 @@ const statSections: { heading: string; color: string; stats: StatItem[] }[] = [
 export default function ChatbotROIStatisticsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: '50 Chatbot Statistics and ROI Data for 2026', description: 'Key chatbot statistics for 2026: ROI, ticket deflection rates, conversion rates, cost savings.', url: 'https://nexagpt.ai/blog/chatbot-roi-statistics', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: '50 Chatbot Statistics & ROI Data for 2026', description: 'Key chatbot statistics for 2026: ROI, ticket deflection rates, conversion rates, cost savings, and adoption trends.', url: 'https://nexagpt.ai/blog/chatbot-roi-statistics' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Chatbot ROI Statistics 2026', url: 'https://nexagpt.ai/blog/chatbot-roi-statistics' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: '50 Chatbot Statistics and ROI Data for 2026', description: 'Key chatbot statistics for 2026: ROI, ticket deflection rates, conversion rates, cost savings.', url: `${SITE_URL}/blog/chatbot-roi-statistics`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: '50 Chatbot Statistics & ROI Data for 2026', description: 'Key chatbot statistics for 2026: ROI, ticket deflection rates, conversion rates, cost savings, and adoption trends.', url: `${SITE_URL}/blog/chatbot-roi-statistics` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Chatbot ROI Statistics 2026', url: `${SITE_URL}/blog/chatbot-roi-statistics` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

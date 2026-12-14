@@ -1,8 +1,9 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Terms of Service — NexaGPT',
   description: 'NexaGPT terms of service.',
-  alternates: { canonical: 'https://nexagpt.ai/terms-of-service' },
+  alternates: { canonical: `${SITE_URL}/terms-of-service` },
   robots: { index: false, follow: false },
 };
 export default function TermsPage() {

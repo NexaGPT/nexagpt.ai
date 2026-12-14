@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'ChatGPT for Customer Service — Trained on Your Data | NexaGPT',
   description: 'Use ChatGPT-powered AI for customer service, trained on YOUR help docs, Zendesk, and website. Deflect 80% of tickets automatically. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatgpt-for-customer-service' },
+  alternates: { canonical: `${SITE_URL}/chatgpt-for-customer-service` },
 };
 
 const steps = [
@@ -28,7 +29,7 @@ const faqs = [
 export default function ChatGPTForCustomerServicePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'ChatGPT for Customer Service', url: 'https://nexagpt.ai/chatgpt-for-customer-service' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'ChatGPT for Customer Service', url: `${SITE_URL}/chatgpt-for-customer-service` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Use ChatGPT for Customer Service with Your Own Data', description: 'Set up a ChatGPT-powered customer service chatbot trained on your help content in under 10 minutes.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

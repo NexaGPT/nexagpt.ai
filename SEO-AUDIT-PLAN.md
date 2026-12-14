@@ -33,7 +33,7 @@ Paste any Task ID (e.g. `SEO-001`) → Claude reads the full spec, implements it
 | SEO-008 | vs-Drift page: expand + add schemas | P1 | `app/comparison/nexagpt-vs-drift/page.tsx` | [x] |
 | SEO-009 | Chatbase alt: audit + expand | P1 | `app/chatbase-alternative/page.tsx` | [x] |
 | SEO-010 | SiteGPT alt: audit + quick wins | P1 | `app/sitegpt-alternative/page.tsx` | [x] |
-| SEO-011 | Domain fix: N/A — nexagpt.in 301s to nexagpt.ai, code correct | P1 | N/A | [x] |
+| SEO-011 | Domain fix: N/A — nexagpt.in 301s to nexagpt.in, code correct | P1 | N/A | [x] |
 | SEO-012 | Homepage: brand FAQ + internal links | P1 | `app/page.tsx` | [x] |
 | SEO-013 | New page: /tidio-alternative | P2 | `app/tidio-alternative/page.tsx` | [x] |
 | SEO-014 | New page: /freshchat-alternative | P2 | `app/freshchat-alternative/page.tsx` | [x] |
@@ -79,7 +79,7 @@ Paste any Task ID (e.g. `SEO-001`) → Claude reads the full spec, implements it
 - `description`: → `Train AI on Zendesk: connect NexaGPT to your Help Center and auto-answer support tickets 24/7. Deflect 80% of tickets — no code, free trial.`
 - `H1` text: `Train your AI chatbot on your Zendesk Help Center` → `Train AI on Zendesk Help Center`
 - First `<p>`: insert phrase "train AI on Zendesk" naturally in the first sentence
-- `canonical` URL: check whether to update `nexagpt.ai` → `nexagpt.in` (depends on SEO-011 decision)
+- `canonical` URL: check whether to update `nexagpt.in` → `nexagpt.in` (depends on SEO-011 decision)
 
 ---
 
@@ -216,14 +216,14 @@ So all three get `changefreq: 'weekly'` and `priority: 0.8`.
 
 ---
 
-### `SEO-011` — [ ] Domain fix: update nexagpt.ai → nexagpt.in sitewide ⚠️ CONFIRM FIRST
+### `SEO-011` — [ ] Domain fix: update nexagpt.in → nexagpt.in sitewide ⚠️ CONFIRM FIRST
 **Files:** `lib/schemas.ts`, `app/layout.tsx`, `next-sitemap.config.js`, ALL 45 `page.tsx` canonicals
 
-**Why:** Google is indexing `nexagpt.in` (all GSC URLs are `.in`) but every canonical tag, schema, sitemap, and OG URL in the codebase says `nexagpt.ai`. This canonical mismatch splits ranking signals.
+**Why:** Google is indexing `nexagpt.in` (all GSC URLs are `.in`) but every canonical tag, schema, sitemap, and OG URL in the codebase says `nexagpt.in`. This canonical mismatch splits ranking signals.
 
 **Before running this task:** Confirm with user whether `nexagpt.in` is the live canonical domain.
 
-**If confirmed:** Do a codebase-wide find-replace of `nexagpt.ai` → `nexagpt.in` across all files.
+**If confirmed:** Do a codebase-wide find-replace of `nexagpt.in` → `nexagpt.in` across all files.
 
 ---
 

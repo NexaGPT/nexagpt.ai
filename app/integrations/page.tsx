@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT Integrations — Notion, Zendesk, HubSpot, Salesforce & More',
   description: 'NexaGPT integrates with 30+ tools: Notion, Confluence, Zendesk, HubSpot, Salesforce, Pipedrive, Slack, YouTube, and more. No Zapier required.',
-  alternates: { canonical: 'https://nexagpt.ai/integrations' },
+  alternates: { canonical: `${SITE_URL}/integrations` },
 };
 const integrations = [
   { cat: 'Knowledge Sources', items: ['Website', 'PDF / Documents', 'Notion', 'YouTube', 'Confluence', 'Zendesk Help Center', 'Intercom Articles', 'Sitemap XML'] },
@@ -17,7 +18,7 @@ const integrations = [
 export default function IntegrationsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Integrations', url: 'https://nexagpt.ai/integrations' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Integrations', url: `${SITE_URL}/integrations` }])) }} />
       <section className="section bg-white">
         <div className="container-lg">
           <div className="text-center mb-14">

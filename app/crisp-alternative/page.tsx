@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Crisp Alternative in 2026 — NexaGPT',
   description: 'Looking for a Crisp alternative? NexaGPT trains on your content automatically, includes CRM sync and white-label, starts at $29/mo. Free 14-day trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/crisp-alternative' },
+  alternates: { canonical: `${SITE_URL}/crisp-alternative` },
 };
 
 const compare = [
@@ -63,8 +64,8 @@ const faqs = [
 export default function CrispAlternativePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Crisp Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Crisp alternative: trains on your content automatically, full CRM sync, white-label, 14-day free trial.', url: 'https://nexagpt.ai/crisp-alternative' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Crisp Alternative', url: 'https://nexagpt.ai/crisp-alternative' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Crisp Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Crisp alternative: trains on your content automatically, full CRM sync, white-label, 14-day free trial.', url: `${SITE_URL}/crisp-alternative` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Crisp Alternative', url: `${SITE_URL}/crisp-alternative` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs Intercom — AI Chatbot Comparison 2026',
   description: 'NexaGPT vs Intercom: compare AI chatbot features, pricing, and setup time. NexaGPT trains on your content in minutes. Intercom starts at $74/mo.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-intercom' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-intercom` },
 };
 const rows = [
   { feature: 'Train on website content', nexagpt: true, competitor: false },
@@ -25,7 +26,7 @@ const faqs = [
 export default function VsIntercomPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'NexaGPT vs Intercom', url: 'https://nexagpt.ai/comparison/nexagpt-vs-intercom' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'NexaGPT vs Intercom', url: `${SITE_URL}/comparison/nexagpt-vs-intercom` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

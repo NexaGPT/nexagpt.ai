@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Chatbase Alternatives in 2026 — NexaGPT vs Chatbase',
   description: 'Looking for a Chatbase alternative? NexaGPT adds CRM integrations, WhatsApp, real-time monitoring, and more training sources. Free trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbase-alternative' },
+  alternates: { canonical: `${SITE_URL}/chatbase-alternative` },
 };
 
 const compare = [
@@ -67,8 +68,8 @@ const faqs = [
 export default function ChatbaseAlternativePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbase Alternative in 2026 — NexaGPT', description: 'NexaGPT vs Chatbase: more sources, CRM integrations, real-time monitoring, WhatsApp, and white-label.', url: 'https://nexagpt.ai/chatbase-alternative' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbase Alternative', url: 'https://nexagpt.ai/chatbase-alternative' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbase Alternative in 2026 — NexaGPT', description: 'NexaGPT vs Chatbase: more sources, CRM integrations, real-time monitoring, WhatsApp, and white-label.', url: `${SITE_URL}/chatbase-alternative` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbase Alternative', url: `${SITE_URL}/chatbase-alternative` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

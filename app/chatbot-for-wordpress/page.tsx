@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/s
 export const metadata: Metadata = {
   title: 'AI Chatbot for WordPress — Add in 5 Minutes | NexaGPT',
   description: 'Add an AI chatbot to your WordPress site in 5 minutes. No plugin needed — just paste one script tag. Trains on your pages and blog. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-wordpress' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-wordpress` },
 };
 
 const steps = [
@@ -42,8 +43,8 @@ const faqs = [
 export default function ChatbotForWordPressPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for WordPress — Add in 5 Minutes', description: 'Add an AI chatbot to your WordPress site in 5 minutes. No plugin needed — just paste one script tag.', url: 'https://nexagpt.ai/chatbot-for-wordpress' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for WordPress', url: 'https://nexagpt.ai/chatbot-for-wordpress' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for WordPress — Add in 5 Minutes', description: 'Add an AI chatbot to your WordPress site in 5 minutes. No plugin needed — just paste one script tag.', url: `${SITE_URL}/chatbot-for-wordpress` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for WordPress', url: `${SITE_URL}/chatbot-for-wordpress` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add an AI Chatbot to WordPress', description: 'Install NexaGPT on WordPress in 5 minutes — no plugin required, just one script tag.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

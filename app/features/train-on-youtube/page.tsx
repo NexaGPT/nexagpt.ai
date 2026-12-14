@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Train AI Chatbot on YouTube Videos — Auto-Transcribe & Answer | NexaGPT',
   description: 'Paste a YouTube URL into NexaGPT. It auto-transcribes the video and builds a chatbot that answers questions from your video content. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-youtube' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-youtube` },
 };
 const faqs = [
   { q: 'How does NexaGPT train on YouTube videos?', a: 'Paste the YouTube video URL. NexaGPT automatically retrieves the transcript and indexes it as a knowledge source.' },
@@ -24,8 +25,8 @@ const howTo = howToSchema({
 export default function TrainOnYouTubePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on YouTube Videos', description: 'Paste a YouTube URL into NexaGPT. It auto-transcribes the video and builds a chatbot that answers questions from your video content. Free trial.', url: 'https://nexagpt.ai/features/train-on-youtube' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on YouTube', url: 'https://nexagpt.ai/features/train-on-youtube' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on YouTube Videos', description: 'Paste a YouTube URL into NexaGPT. It auto-transcribes the video and builds a chatbot that answers questions from your video content. Free trial.', url: `${SITE_URL}/features/train-on-youtube` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on YouTube', url: `${SITE_URL}/features/train-on-youtube` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

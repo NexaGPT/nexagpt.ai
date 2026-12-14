@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'How to Train AI on Your Own Data 2026 — Complete Guide',
   description: 'Train AI on your own data in 2026: website, PDFs, Notion, Zendesk, Confluence. Build a custom AI chatbot that answers from your content. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/train-ai-on-your-data' },
+  alternates: { canonical: `${SITE_URL}/blog/train-ai-on-your-data` },
 };
 
 const steps = [
@@ -29,9 +30,9 @@ const faqs = [
 export default function TrainAIOnYourDataPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train AI on Your Own Data 2026', description: 'Complete guide to training AI on your own data: website, PDFs, Notion, Zendesk.', url: 'https://nexagpt.ai/blog/train-ai-on-your-data', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train AI on Your Data', description: 'How to train AI on your own data in 2026.', url: 'https://nexagpt.ai/blog/train-ai-on-your-data' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Train AI on Your Data', url: 'https://nexagpt.ai/blog/train-ai-on-your-data' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train AI on Your Own Data 2026', description: 'Complete guide to training AI on your own data: website, PDFs, Notion, Zendesk.', url: `${SITE_URL}/blog/train-ai-on-your-data`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train AI on Your Data', description: 'How to train AI on your own data in 2026.', url: `${SITE_URL}/blog/train-ai-on-your-data` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Train AI on Your Data', url: `${SITE_URL}/blog/train-ai-on-your-data` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Train AI on Your Own Data', description: 'Train an AI chatbot on your website, PDFs, and docs using RAG.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

@@ -1,8 +1,9 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Privacy Policy — NexaGPT',
   description: 'NexaGPT privacy policy — how we collect, store, and protect your data.',
-  alternates: { canonical: 'https://nexagpt.ai/privacy-policy' },
+  alternates: { canonical: `${SITE_URL}/privacy-policy` },
   robots: { index: false, follow: false },
 };
 export default function PrivacyPolicyPage() {

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT Pricing — Free Trial, No Credit Card',
   description: 'NexaGPT starts with a 14-day free trial. Starter at $29/mo, Pro at $79/mo, Business at $199/mo. No credit card required to start.',
-  alternates: { canonical: 'https://nexagpt.ai/pricing' },
+  alternates: { canonical: `${SITE_URL}/pricing` },
 };
 
 const plans = [
@@ -35,7 +36,7 @@ const pricingFaqs = [
 export default function PricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Pricing', url: 'https://nexagpt.ai/pricing' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Pricing', url: `${SITE_URL}/pricing` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pricingFaqs)) }} />
 
       {/* Hero */}

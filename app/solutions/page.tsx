@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT Solutions — AI Chatbot for Every Industry',
   description: 'NexaGPT AI chatbot solutions for SaaS, e-commerce, customer support, agencies, education, and healthcare. Train on your content. Live in 5 minutes.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions' },
+  alternates: { canonical: `${SITE_URL}/solutions` },
 };
 
 const solutions = [
@@ -58,8 +59,8 @@ export default function SolutionsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
-        { name: 'Home', url: 'https://nexagpt.ai' },
-        { name: 'Solutions', url: 'https://nexagpt.ai/solutions' },
+        { name: 'Home', url: SITE_URL },
+        { name: 'Solutions', url: `${SITE_URL}/solutions` },
       ])) }} />
 
       <section className="section bg-white">

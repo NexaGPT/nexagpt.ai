@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Confluence Chatbot — Train AI on Your Atlassian Wiki | NexaGPT',
   description: 'Build a Confluence chatbot with NexaGPT. Connect your Atlassian wiki and get instant AI answers from your knowledge base — no code, free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-confluence' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-confluence` },
 };
 
 const faqs = [
@@ -27,8 +28,8 @@ const steps = [
 export default function TrainOnConfluencePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Confluence — NexaGPT', description: 'Connect Confluence Cloud to NexaGPT and answer questions from your wiki automatically.', url: 'https://nexagpt.ai/features/train-on-confluence' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Confluence', url: 'https://nexagpt.ai/features/train-on-confluence' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Confluence — NexaGPT', description: 'Connect Confluence Cloud to NexaGPT and answer questions from your wiki automatically.', url: `${SITE_URL}/features/train-on-confluence` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on Confluence', url: `${SITE_URL}/features/train-on-confluence` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to train an AI chatbot on Confluence with NexaGPT', description: 'Connect your Confluence Cloud knowledge base to NexaGPT in 3 steps.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

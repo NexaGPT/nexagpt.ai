@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot Analytics Dashboard — Top Questions, Drop-off & Engagement | NexaGPT',
   description: 'NexaGPT analytics shows your top visitor questions, conversation drop-off points, and page-level engagement. Improve your chatbot with real data.',
-  alternates: { canonical: 'https://nexagpt.ai/features/analytics' },
+  alternates: { canonical: `${SITE_URL}/features/analytics` },
 };
 const faqs = [
   { q: 'What does the NexaGPT analytics dashboard show?', a: 'Top visitor questions, unanswered queries, conversation volume over time, drop-off points, lead conversion rate, and page-level engagement.' },
@@ -25,8 +26,8 @@ const howTo = howToSchema({
 export default function AnalyticsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot Analytics Dashboard', description: 'NexaGPT analytics shows your top visitor questions, conversation drop-off points, and page-level engagement. Improve your chatbot with real data.', url: 'https://nexagpt.ai/features/analytics' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Analytics', url: 'https://nexagpt.ai/features/analytics' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot Analytics Dashboard', description: 'NexaGPT analytics shows your top visitor questions, conversation drop-off points, and page-level engagement. Improve your chatbot with real data.', url: `${SITE_URL}/features/analytics` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Analytics', url: `${SITE_URL}/features/analytics` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

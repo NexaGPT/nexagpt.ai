@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'How to Train a Chatbot on a PDF (Step-by-Step Guide 2026)',
   description: 'Learn how to upload a PDF and train an AI chatbot on it in minutes. No code required. The chatbot answers questions directly from your PDF content.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-pdf' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-train-chatbot-on-pdf` },
 };
 
 const steps = [
@@ -42,9 +43,9 @@ const faqs = [
 export default function HowToTrainChatbotOnPDFPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train a Chatbot on a PDF (Step-by-Step Guide 2026)', description: 'Learn how to upload a PDF and train an AI chatbot on it in minutes. No code required.', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-pdf', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train a Chatbot on a PDF (Step-by-Step Guide 2026)', description: 'Learn how to upload a PDF and train an AI chatbot on it in minutes. No code required.', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-pdf' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'How to Train a Chatbot on a PDF', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-pdf' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train a Chatbot on a PDF (Step-by-Step Guide 2026)', description: 'Learn how to upload a PDF and train an AI chatbot on it in minutes. No code required.', url: `${SITE_URL}/blog/how-to-train-chatbot-on-pdf`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train a Chatbot on a PDF (Step-by-Step Guide 2026)', description: 'Learn how to upload a PDF and train an AI chatbot on it in minutes. No code required.', url: `${SITE_URL}/blog/how-to-train-chatbot-on-pdf` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'How to Train a Chatbot on a PDF', url: `${SITE_URL}/blog/how-to-train-chatbot-on-pdf` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Train a Chatbot on a PDF', description: 'Upload a PDF and train an AI chatbot on it in minutes using NexaGPT � no code required.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

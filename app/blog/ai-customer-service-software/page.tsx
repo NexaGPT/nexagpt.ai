@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best AI Customer Service Software 2026 — Top Tools Compared',
   description: 'Best AI customer service software in 2026: NexaGPT, Intercom, Zendesk AI, Freshchat, Tidio. Ranked by AI quality, pricing, and ease of setup.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/ai-customer-service-software' },
+  alternates: { canonical: `${SITE_URL}/blog/ai-customer-service-software` },
 };
 
 const faqs = [
@@ -28,9 +29,9 @@ const tools = [
 export default function AICustomerServiceSoftwarePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Customer Service Software 2026', description: 'Top AI customer service software tools ranked by AI quality, pricing, and ease of setup.', url: 'https://nexagpt.ai/blog/ai-customer-service-software', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Customer Service Software 2026', description: 'Best AI customer service software in 2026.', url: 'https://nexagpt.ai/blog/ai-customer-service-software' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'AI Customer Service Software', url: 'https://nexagpt.ai/blog/ai-customer-service-software' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best AI Customer Service Software 2026', description: 'Top AI customer service software tools ranked by AI quality, pricing, and ease of setup.', url: `${SITE_URL}/blog/ai-customer-service-software`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best AI Customer Service Software 2026', description: 'Best AI customer service software in 2026.', url: `${SITE_URL}/blog/ai-customer-service-software` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'AI Customer Service Software', url: `${SITE_URL}/blog/ai-customer-service-software` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs Chatbase — Full Comparison 2026',
   description: 'NexaGPT vs Chatbase: compare sources, CRM integrations, real-time monitoring, WhatsApp, white-label, pricing, and team features side-by-side.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-chatbase' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-chatbase` },
 };
 
 const compare = [
@@ -59,8 +60,8 @@ const faqs = [
 export default function NexaGPTVsChatbasePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Chatbase 2026 — Full Comparison', description: 'Side-by-side comparison of NexaGPT and Chatbase across sources, CRM, monitoring, white-label, and pricing.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-chatbase' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Comparison', url: 'https://nexagpt.ai/comparison/nexagpt-vs-chatbase' }, { name: 'NexaGPT vs Chatbase', url: 'https://nexagpt.ai/comparison/nexagpt-vs-chatbase' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Chatbase 2026 — Full Comparison', description: 'Side-by-side comparison of NexaGPT and Chatbase across sources, CRM, monitoring, white-label, and pricing.', url: `${SITE_URL}/comparison/nexagpt-vs-chatbase` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Comparison', url: `${SITE_URL}/comparison/nexagpt-vs-chatbase` }, { name: 'NexaGPT vs Chatbase', url: `${SITE_URL}/comparison/nexagpt-vs-chatbase` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

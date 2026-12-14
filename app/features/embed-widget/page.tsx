@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Embed AI Chatbot on Any Website — One Line of Code | NexaGPT',
   description: 'Embed your NexaGPT chatbot on any website with one script tag. Works on Webflow, WordPress, Shopify, Framer, Squarespace, and any custom HTML site.',
-  alternates: { canonical: 'https://nexagpt.ai/features/embed-widget' },
+  alternates: { canonical: `${SITE_URL}/features/embed-widget` },
 };
 
 const platforms = [
@@ -39,8 +40,8 @@ const steps = [
 export default function EmbedWidgetPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Embed AI Chatbot Widget — NexaGPT', description: 'Embed NexaGPT on any website with one script tag. Works on Webflow, WordPress, Shopify, Framer.', url: 'https://nexagpt.ai/features/embed-widget' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Embed Widget', url: 'https://nexagpt.ai/features/embed-widget' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Embed AI Chatbot Widget — NexaGPT', description: 'Embed NexaGPT on any website with one script tag. Works on Webflow, WordPress, Shopify, Framer.', url: `${SITE_URL}/features/embed-widget` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Embed Widget', url: `${SITE_URL}/features/embed-widget` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to embed NexaGPT on your website', description: 'Add an AI chatbot to any website in 4 steps using NexaGPT\'s one-line embed code.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

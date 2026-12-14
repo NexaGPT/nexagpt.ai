@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import { faqSchema, videoSchema } from '@/lib/schemas';
 import Hero from '@/components/home/Hero';
@@ -12,7 +13,7 @@ import HomeCTA from '@/components/home/HomeCTA';
 export const metadata: Metadata = {
   title: 'NexaGPT — AI Chatbot Builder for Your Website',
   description: 'Build a custom AI chatbot trained on your website, PDFs, Notion, and YouTube in 5 minutes. Lead generation, CRM integrations, analytics. Free trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai' },
+  alternates: { canonical: SITE_URL },
   openGraph: {
     images: [{ url: '/images/screenshots/overview.png', width: 2880, height: 1800, alt: 'NexaGPT AI Chatbot Builder Dashboard' }],
   },

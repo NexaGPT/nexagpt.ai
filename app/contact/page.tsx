@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema } from '@/lib/schemas';
 export const metadata: Metadata = {
   title: 'Contact NexaGPT — Get Help or Talk to Sales',
   description: 'Contact NexaGPT support, sales, or partnerships. Get help building your AI chatbot, book a demo, or ask about enterprise pricing.',
-  alternates: { canonical: 'https://nexagpt.ai/contact' },
+  alternates: { canonical: `${SITE_URL}/contact` },
 };
 
 const channels = [
@@ -43,8 +44,8 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Contact', url: 'https://nexagpt.ai/contact' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Contact', url: `${SITE_URL}/contact` },
             ])
           ),
         }}

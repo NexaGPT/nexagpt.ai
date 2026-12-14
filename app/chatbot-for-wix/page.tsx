@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/s
 export const metadata: Metadata = {
   title: 'AI Chatbot for Wix — Add in 5 Minutes | NexaGPT',
   description: 'Add an AI chatbot to your Wix website in 5 minutes. Use Wix\'s HTML embed widget to add NexaGPT\'s script. Trains on your content. Free 14-day trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-wix' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-wix` },
 };
 
 const steps = [
@@ -42,8 +43,8 @@ const faqs = [
 export default function ChatbotForWixPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Wix — Add in 5 Minutes', description: 'Add an AI chatbot to your Wix website in 5 minutes using the HTML embed element. Trains on your content. Free trial.', url: 'https://nexagpt.ai/chatbot-for-wix' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for Wix', url: 'https://nexagpt.ai/chatbot-for-wix' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Wix — Add in 5 Minutes', description: 'Add an AI chatbot to your Wix website in 5 minutes using the HTML embed element. Trains on your content. Free trial.', url: `${SITE_URL}/chatbot-for-wix` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for Wix', url: `${SITE_URL}/chatbot-for-wix` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add an AI Chatbot to Wix', description: 'Install NexaGPT on a Wix site in 5 minutes using the HTML embed element — no Wix app required.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

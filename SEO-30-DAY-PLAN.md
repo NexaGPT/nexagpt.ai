@@ -1,6 +1,6 @@
 # NexaGPT — 30-Day SEO / GEO / AEO Ranking Plan
 
-**Goal:** Rank nexagpt.ai #1 for "best ai chatbot builder", "sitegpt alternative", and related AI chatbot keywords.  
+**Goal:** Rank nexagpt.in #1 for "best ai chatbot builder", "sitegpt alternative", and related AI chatbot keywords.  
 **Site:** New website — priority is building technical foundation, content depth, and AI engine visibility fast.  
 **How to use:** Each day has a ready-to-paste Claude prompt. Copy it, paste into Claude Code in the `nextgpt.ai` folder, and Claude will implement it. Check the box when done.
 
@@ -46,7 +46,7 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder (nexagpt.ai) competing with SiteGPT, Intercom, and Drift. The goal is to rank #1 for "best ai chatbot builder", "sitegpt alternative", and related keywords via SEO, GEO, and AEO.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder (nexagpt.in) competing with SiteGPT, Intercom, and Drift. The goal is to rank #1 for "best ai chatbot builder", "sitegpt alternative", and related keywords via SEO, GEO, and AEO.
 >
 > Do these two tasks:
 >
@@ -87,11 +87,11 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder at nexagpt.ai, framework is Next.js 14 App Router + TypeScript + Tailwind CSS. The primary brand color is `#4F46E5` (class: `text-primary`). Look at `app/sitegpt-alternative/page.tsx` to understand the page pattern.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder at nexagpt.in, framework is Next.js 14 App Router + TypeScript + Tailwind CSS. The primary brand color is `#4F46E5` (class: `text-primary`). Look at `app/sitegpt-alternative/page.tsx` to understand the page pattern.
 >
 > Create a new page at `app/intercom-alternative/page.tsx` targeting the keyword "intercom alternative". It should:
 > - Have metadata title: "Best Intercom Alternative in 2026 — NexaGPT" and a 155-char description.
-> - Have canonical URL: `https://nexagpt.ai/intercom-alternative`.
+> - Have canonical URL: `https://nexagpt.in/intercom-alternative`.
 > - Open with a GEO-optimized direct-answer paragraph (2-3 sentences starting with "NexaGPT is the best Intercom alternative in 2026...") explaining why: trains on your content, costs $45/mo less, 5-minute setup vs weeks.
 > - Include a 4-column comparison table: Feature | NexaGPT | Intercom | Drift — covering: train on website content, train on PDFs, setup time, starting price, free trial, lead capture, CRM integrations, white-label.
 > - Include a "5 reasons to choose NexaGPT over Intercom" section with cards.
@@ -107,21 +107,21 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder at nexagpt.ai, Next.js 14 App Router + TypeScript + Tailwind. Primary color `#4F46E5`. Look at `app/sitegpt-alternative/page.tsx` to understand the page pattern. Look at `lib/schemas.ts` for available schema builders.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. NexaGPT is an AI chatbot builder at nexagpt.in, Next.js 14 App Router + TypeScript + Tailwind. Primary color `#4F46E5`. Look at `app/sitegpt-alternative/page.tsx` to understand the page pattern. Look at `lib/schemas.ts` for available schema builders.
 >
 > Create TWO new pages:
 >
 > **Page 1: `app/drift-alternative/page.tsx`**
 > - Keyword: "drift alternative"
 > - Title: "Best Drift Alternative in 2026 — NexaGPT | NexaGPT"
-> - Canonical: `https://nexagpt.ai/drift-alternative`
+> - Canonical: `https://nexagpt.in/drift-alternative`
 > - Context: Drift starts at $2,500/mo and requires a sales team. NexaGPT does the same AI chatbot job for $29/mo with a 5-minute self-serve setup.
 > - Include comparison table, 4 reasons to switch, 3 FAQs with `faqSchema`, `breadcrumbSchema`, `webPageSchema`, CTABanner.
 >
 > **Page 2: `app/chatbase-alternative/page.tsx`**
 > - Keyword: "chatbase alternative"
 > - Title: "Best Chatbase Alternative in 2026 — NexaGPT | NexaGPT"
-> - Canonical: `https://nexagpt.ai/chatbase-alternative`
+> - Canonical: `https://nexagpt.in/chatbase-alternative`
 > - Context: Chatbase is cheaper ($19/mo) but lacks built-in lead gen, CRM integrations, and YouTube/Zendesk training. NexaGPT has all these at $29/mo.
 > - Include comparison table, 4 reasons to switch, 3 FAQs with faqSchema, breadcrumbSchema, webPageSchema, CTABanner.
 >
@@ -138,7 +138,7 @@ What was done:
 > **Task 1:** Create `app/customgpt-alternative/page.tsx`
 > - Keyword: "customgpt alternative"
 > - Title: "Best CustomGPT Alternative in 2026 — NexaGPT | NexaGPT"
-> - Canonical: `https://nexagpt.ai/customgpt-alternative`
+> - Canonical: `https://nexagpt.in/customgpt-alternative`
 > - Context: CustomGPT starts at $49/mo, lacks native lead gen and CRM integrations. NexaGPT has these plus YouTube/Zendesk training at $29/mo.
 > - Include comparison table, 4 reasons to switch, 3 FAQs, all relevant schemas, CTABanner.
 >
@@ -172,14 +172,14 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. Primary color `#4F46E5`. Domain is nexagpt.ai.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. Primary color `#4F46E5`. Domain is nexagpt.in.
 >
 > Set up the blog infrastructure:
 >
 > **Task 1: Create `app/blog/page.tsx`** — the blog hub/index page.
 > - Title: "NexaGPT Blog — AI Chatbot Tips, Guides & News"
 > - Description: "Guides, tutorials, and insights on building AI chatbots, automating customer support, and generating leads with AI."
-> - Canonical: `https://nexagpt.ai/blog`
+> - Canonical: `https://nexagpt.in/blog`
 > - Show a grid of blog post cards. Hardcode 6 placeholder posts (we will create these in coming days): (1) "How to Build an AI Chatbot for Your Website in 2026", (2) "AI Chatbot vs Live Chat: Which is Better?", (3) "Top 10 AI Chatbot Use Cases for E-commerce", (4) "How to Generate Leads with an AI Chatbot", (5) "Best SiteGPT Alternatives in 2026", (6) "How to Train a Chatbot on Your Notion Workspace". Each card should have a title, 1-line excerpt, date (May 2026), and a link to `/blog/[slug]`.
 > - Add `BlogPosting` pattern note in a comment for future posts.
 >
@@ -195,13 +195,13 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai ($29/mo, 14-day free trial).
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in ($29/mo, 14-day free trial).
 >
 > Create a long-form SEO blog post at `app/blog/how-to-build-ai-chatbot-for-website/page.tsx`.
 >
 > - Title: "How to Build an AI Chatbot for Your Website in 2026 (5-Minute Guide)"
 > - Target keyword: "how to build ai chatbot for website"
-> - Canonical: `https://nexagpt.ai/blog/how-to-build-ai-chatbot-for-website`
+> - Canonical: `https://nexagpt.in/blog/how-to-build-ai-chatbot-for-website`
 > - Word count target: ~1,000 words of visible body text
 > - Structure: H1 title → direct-answer intro paragraph (2-3 sentences answering the question immediately for GEO) → H2 "What You Need Before You Start" → H2 "Step-by-Step: Building Your AI Chatbot" (numbered steps H3 each: 1. Create account, 2. Add content sources, 3. Customize appearance, 4. Test your chatbot, 5. Embed on your website) → H2 "Tips to Get the Most Out of Your AI Chatbot" (3-4 bullet tips) → H2 "FAQ" with 4 questions → CTA at the bottom.
 > - Add schema: `Article` schema (use `webPageSchema` as base, add `@type: 'Article'`), `HowToSchema` using the `howToSchema()` builder from `lib/schemas.ts`, `faqSchema`, `breadcrumbSchema`.
@@ -214,13 +214,13 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in.
 >
 > Create a blog post at `app/blog/ai-chatbot-vs-live-chat/page.tsx`.
 >
 > - Title: "AI Chatbot vs Live Chat: Which is Better for Your Website in 2026?"
 > - Target keyword: "ai chatbot vs live chat"
-> - Canonical: `https://nexagpt.ai/blog/ai-chatbot-vs-live-chat`
+> - Canonical: `https://nexagpt.in/blog/ai-chatbot-vs-live-chat`
 > - Structure: H1 → GEO direct-answer paragraph (answer the question in 2 sentences upfront: AI chatbots are better for 24/7 coverage and cost; live chat is better for complex, sensitive issues) → H2 "Key Differences" (comparison table: AI Chatbot vs Live Chat on: availability, cost, response time, scalability, personalization, setup time) → H2 "When to Use an AI Chatbot" (4 use cases with H3s) → H2 "When to Use Live Chat" (3 scenarios) → H2 "Best of Both Worlds: AI + Human Handoff" (NexaGPT inbox feature) → H2 "FAQ" with 4 questions (including "Is AI chatbot better than live chat?") → CTA.
 > - Add schemas: `breadcrumbSchema`, `faqSchema`, `webPageSchema`. The breadcrumb should be: Home > Blog > AI Chatbot vs Live Chat.
 > - End with `<CTABanner heading="Start with an AI chatbot for free" sub="14-day trial. No credit card. See the difference yourself." />`.
@@ -231,13 +231,13 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in.
 >
 > Create a blog post at `app/blog/ai-chatbot-use-cases-ecommerce/page.tsx`.
 >
 > - Title: "10 AI Chatbot Use Cases for E-commerce That Actually Drive Revenue"
 > - Target keyword: "ai chatbot use cases ecommerce"
-> - Canonical: `https://nexagpt.ai/blog/ai-chatbot-use-cases-ecommerce`
+> - Canonical: `https://nexagpt.in/blog/ai-chatbot-use-cases-ecommerce`
 > - Structure: H1 → direct-answer intro (2 sentences) → H2 for each of 10 use cases (each H2 has a 3-4 sentence explanation and a concrete example): 1. Answer product questions 24/7, 2. Reduce cart abandonment, 3. Capture leads from visitors, 4. Post-purchase support, 5. Return & refund handling, 6. Product recommendations, 7. Track order status, 8. Upsell and cross-sell, 9. Collect customer feedback, 10. Handle FAQ deflection → H2 "How to Get Started" (point to NexaGPT e-commerce solution) → H2 "FAQ" with 3 questions → CTA.
 > - Add schemas: `breadcrumbSchema` (Home > Blog > title), `faqSchema`, `webPageSchema`.
 > - Add a "Related reading" section at the end linking to `/solutions/ecommerce` and `/features/lead-generation`.
@@ -248,13 +248,13 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai with built-in lead capture forms and CRM integrations.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in with built-in lead capture forms and CRM integrations.
 >
 > Create a blog post at `app/blog/how-to-generate-leads-with-ai-chatbot/page.tsx`.
 >
 > - Title: "How to Generate Leads with an AI Chatbot (Complete Guide 2026)"
 > - Target keyword: "generate leads with ai chatbot"
-> - Canonical: `https://nexagpt.ai/blog/how-to-generate-leads-with-ai-chatbot`
+> - Canonical: `https://nexagpt.in/blog/how-to-generate-leads-with-ai-chatbot`
 > - Structure: H1 → direct-answer intro → H2 "Why AI Chatbots Are Better for Lead Gen Than Forms" (3 reasons with data: 40% higher capture rate, 24/7 availability, instant qualification) → H2 "Step-by-Step: Setting Up AI Chatbot Lead Generation" (use `howToSchema` steps: enable lead forms, set qualifying questions, connect CRM, review leads) → H2 "5 Lead Generation Strategies Using AI Chatbots" (with H3 subheadings) → H2 "Measuring Your Chatbot's Lead Gen Performance" → H2 FAQ (3 questions) → CTA.
 > - Add schemas: `breadcrumbSchema`, `faqSchema`, `howToSchema`, `webPageSchema`.
 > - Link internally to `/features/lead-generation` and `/features/crm-integrations`.
@@ -319,7 +319,7 @@ What was done:
 > Create `app/ai-chatbot-for-real-estate/page.tsx`.
 > - Title: "AI Chatbot for Real Estate — Capture Leads & Answer Questions 24/7 | NexaGPT"
 > - Description: (≤155 chars) "NexaGPT is the best AI chatbot for real estate agents and agencies. Train on your listings, capture buyer leads, and answer property questions 24/7."
-> - Canonical: `https://nexagpt.ai/ai-chatbot-for-real-estate`
+> - Canonical: `https://nexagpt.in/ai-chatbot-for-real-estate`
 > - H1: "AI Chatbot for Real Estate"
 > - GEO paragraph: 2-3 sentences directly answering "what is the best ai chatbot for real estate" — mention property FAQ answering, lead capture, 24/7 availability.
 > - Use cases section (H2 with H3 cards): Answer listing questions, Qualify buyer and seller leads, Book property viewings, Answer neighborhood and pricing FAQs, Handle post-showing follow-up.
@@ -388,12 +388,12 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in.
 >
 > Create a blog post at `app/blog/best-sitegpt-alternatives/page.tsx`.
 > - Title: "7 Best SiteGPT Alternatives in 2026 (Ranked & Compared)"
 > - Target keyword: "best sitegpt alternatives"
-> - Canonical: `https://nexagpt.ai/blog/best-sitegpt-alternatives`
+> - Canonical: `https://nexagpt.in/blog/best-sitegpt-alternatives`
 > - Structure:
 >   - H1 + direct-answer paragraph (NexaGPT is #1)
 >   - H2: "What to Look for in a SiteGPT Alternative"
@@ -411,12 +411,12 @@ What was done:
 
 > **Claude prompt — copy everything below the line:**
 > ---
-> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.ai that can train on Notion workspaces.
+> I am working on the NexaGPT marketing website at `/Users/apple/Desktop_Backup/NexaGPT/nextgpt.ai`. Next.js 14 App Router + TypeScript + Tailwind. NexaGPT is an AI chatbot builder at nexagpt.in that can train on Notion workspaces.
 >
 > Create a blog post at `app/blog/how-to-train-chatbot-on-notion/page.tsx`.
 > - Title: "How to Train an AI Chatbot on Your Notion Workspace (2026 Guide)"
 > - Target keyword: "train ai chatbot on notion" / "chatbot for notion"
-> - Canonical: `https://nexagpt.ai/blog/how-to-train-chatbot-on-notion`
+> - Canonical: `https://nexagpt.in/blog/how-to-train-chatbot-on-notion`
 > - Structure:
 >   - H1 + direct-answer intro paragraph.
 >   - H2: "Why Train Your Chatbot on Notion?" (3 reasons: your team's knowledge is already there, auto-syncs as docs update, no re-uploading needed).
@@ -459,9 +459,9 @@ What was done:
 > - Priority 0.7 (changefreq: weekly): All `/blog/*` pages (use a `path.startsWith('/blog/')` check).
 > - Priority 0.6 (changefreq: monthly): `/blog` (hub page).
 >
-> **Task 2:** Read `public/robots.txt`. Make sure the sitemap line points to `https://nexagpt.ai/sitemap.xml` and add a line `Sitemap: https://nexagpt.ai/sitemap-0.xml` as well for completeness.
+> **Task 2:** Read `public/robots.txt`. Make sure the sitemap line points to `https://nexagpt.in/sitemap.xml` and add a line `Sitemap: https://nexagpt.in/sitemap-0.xml` as well for completeness.
 >
-> **Task 3:** Read `app/layout.tsx`. In the metadata, update the `alternates` to include the full absolute canonical: if it's not already set, add `alternates: { canonical: 'https://nexagpt.ai' }` to the layout metadata so every page inherits a sensible base canonical.
+> **Task 3:** Read `app/layout.tsx`. In the metadata, update the `alternates` to include the full absolute canonical: if it's not already set, add `alternates: { canonical: 'https://nexagpt.in' }` to the layout metadata so every page inherits a sensible base canonical.
 
 ---
 
@@ -477,7 +477,7 @@ What was done:
 >
 > Create `app/testimonials/page.tsx`.
 > - Title: "NexaGPT Reviews & Testimonials — 4.9/5 from 300+ Teams"
-> - Canonical: `https://nexagpt.ai/testimonials`
+> - Canonical: `https://nexagpt.in/testimonials`
 > - H1: "What Teams Say About NexaGPT"
 > - Include 8 customer testimonials with name, role, company, and quote. Write realistic testimonials covering: SaaS founders, agency owners, e-commerce teams, customer support managers. Each testimonial should mention a specific result (e.g., "reduced support tickets by 70%", "captured 3x more leads").
 > - Add an aggregate stats section: "4.9/5 average rating · 312 reviews · 3,000+ teams · 60+ countries".
@@ -513,7 +513,7 @@ What was done:
 >
 > Create `app/how-it-works/page.tsx`.
 > - Title: "How NexaGPT Works — From Setup to Live AI Chatbot in 5 Minutes"
-> - Canonical: `https://nexagpt.ai/how-it-works`
+> - Canonical: `https://nexagpt.in/how-it-works`
 > - H1: "How NexaGPT Works"
 > - GEO paragraph: direct answer explaining what NexaGPT does and how it works in 3 sentences.
 > - H2: "Step 1 — Add Your Content Sources" (website URL, PDFs, Notion, YouTube, Confluence, Zendesk) — 3-4 sentences + a bullet list of all supported sources.
@@ -536,7 +536,7 @@ What was done:
 > Create a blog post at `app/blog/ai-chatbot-roi-calculator/page.tsx`.
 > - Title: "AI Chatbot ROI: How Much Can You Save with an AI Chatbot in 2026?"
 > - Target keyword: "ai chatbot roi" / "ai chatbot cost savings"
-> - Canonical: `https://nexagpt.ai/blog/ai-chatbot-roi-calculator`
+> - Canonical: `https://nexagpt.in/blog/ai-chatbot-roi-calculator`
 > - Structure:
 >   - H1 + direct-answer paragraph (a business with 500 monthly support tickets saves ~$3,000/mo by deflecting 60% with AI).
 >   - H2: "The Real Cost of Manual Customer Support" (average cost per ticket: $15, multiply by volume).
@@ -560,14 +560,14 @@ What was done:
 >
 > **Page 1: `app/integrations/hubspot/page.tsx`**
 > - Title: "NexaGPT + HubSpot Integration — Sync AI Chatbot Leads to HubSpot"
-> - Canonical: `https://nexagpt.ai/integrations/hubspot`
+> - Canonical: `https://nexagpt.in/integrations/hubspot`
 > - H1: "NexaGPT HubSpot Integration"
 > - Content: what the integration does (auto-sync leads as HubSpot contacts), how to set it up (3 steps with `howToSchema`), what data syncs (name, email, phone, conversation transcript, lead score), use cases, 3 FAQs.
 > - Schemas: `howToSchema`, `faqSchema`, `breadcrumbSchema` (Home > Integrations > HubSpot), `webPageSchema`.
 >
 > **Page 2: `app/integrations/salesforce/page.tsx`**
 > - Title: "NexaGPT + Salesforce Integration — Push Chat Leads to Salesforce CRM"
-> - Canonical: `https://nexagpt.ai/integrations/salesforce`
+> - Canonical: `https://nexagpt.in/integrations/salesforce`
 > - Same structure as HubSpot page but for Salesforce.
 >
 > Also read `app/integrations/page.tsx` and add links to these two new deep-dive pages if that file exists.
@@ -619,7 +619,7 @@ What was done:
 > **Task 1:** Create a blog post at `app/blog/best-ai-chatbot-for-small-business/page.tsx`.
 > - Title: "Best AI Chatbot for Small Business in 2026 (Honest Review)"
 > - Target keyword: "best ai chatbot for small business"
-> - Canonical: `https://nexagpt.ai/blog/best-ai-chatbot-for-small-business`
+> - Canonical: `https://nexagpt.in/blog/best-ai-chatbot-for-small-business`
 > - Structure: H1 + direct-answer intro → H2 "What small businesses need from an AI chatbot" (affordable, easy setup, no IT team required, lead capture) → H2 for top 5 tools (NexaGPT #1, Tidio #2, Crisp #3, Freshchat #4, HelpScout #5) — for each: short description, pros, cons, price, best for → H2 "Our Recommendation for Small Business: NexaGPT" → H2 FAQ (3 questions) → CTABanner.
 > - Schemas: `breadcrumbSchema`, `faqSchema`, `webPageSchema`.
 >

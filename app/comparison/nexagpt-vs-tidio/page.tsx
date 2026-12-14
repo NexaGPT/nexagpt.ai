@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs Tidio 2026 — Full Feature & Price Comparison',
   description: 'NexaGPT vs Tidio: detailed comparison of features, pricing, AI quality, and ease of setup. See which AI chatbot is right for your business.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-tidio' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-tidio` },
 };
 
 const faqs = [
@@ -33,8 +34,8 @@ const rows = [
 export default function NexaGPTvsTidioPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Tidio 2026 — Full Comparison', description: 'NexaGPT vs Tidio feature and price comparison.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-tidio' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Comparisons', url: 'https://nexagpt.ai/comparison' }, { name: 'NexaGPT vs Tidio', url: 'https://nexagpt.ai/comparison/nexagpt-vs-tidio' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Tidio 2026 — Full Comparison', description: 'NexaGPT vs Tidio feature and price comparison.', url: `${SITE_URL}/comparison/nexagpt-vs-tidio` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Comparisons', url: `${SITE_URL}/comparison` }, { name: 'NexaGPT vs Tidio', url: `${SITE_URL}/comparison/nexagpt-vs-tidio` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

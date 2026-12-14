@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Notion — Train on Your Notion Workspace | NexaGPT',
   description: 'Connect NexaGPT to your Notion workspace and create an AI chatbot that answers questions from your docs. Auto-syncs when Notion updates.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-notion' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-notion` },
 };
 const faqs = [
   { q: 'How do I connect NexaGPT to Notion?', a: 'Go to Integrations in your dashboard, click Notion, and authorize NexaGPT to access your workspace. It indexes your pages automatically.' },
@@ -25,8 +26,8 @@ const howTo = howToSchema({
 export default function TrainOnNotionPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Notion', description: 'Connect NexaGPT to your Notion workspace and create an AI chatbot that answers questions from your docs. Auto-syncs when Notion updates.', url: 'https://nexagpt.ai/features/train-on-notion' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Notion', url: 'https://nexagpt.ai/features/train-on-notion' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Notion', description: 'Connect NexaGPT to your Notion workspace and create an AI chatbot that answers questions from your docs. Auto-syncs when Notion updates.', url: `${SITE_URL}/features/train-on-notion` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on Notion', url: `${SITE_URL}/features/train-on-notion` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Security & Compliance — NexaGPT',
   description: 'NexaGPT is built on enterprise-grade security. SOC 2 compliant, GDPR ready, end-to-end encryption, and role-based access control.',
-  alternates: { canonical: 'https://nexagpt.ai/security' },
+  alternates: { canonical: `${SITE_URL}/security` },
 };
 
 const pillars = [
@@ -67,8 +68,8 @@ export default function SecurityPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Security', url: 'https://nexagpt.ai/security' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Security', url: `${SITE_URL}/security` },
             ])
           ),
         }}

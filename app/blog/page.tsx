@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema } from '@/lib/schemas';
 export const metadata: Metadata = {
   title: 'NexaGPT Blog — AI Chatbot Guides, Comparisons & Resources',
   description: 'Guides, comparisons, and tutorials on AI chatbots for customer service, lead generation, and support automation. Updated for 2026.',
-  alternates: { canonical: 'https://nexagpt.ai/blog' },
+  alternates: { canonical: `${SITE_URL}/blog` },
 };
 
 const posts = [
@@ -218,8 +219,8 @@ export default function BlogPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Blog', url: 'https://nexagpt.ai/blog' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Blog', url: `${SITE_URL}/blog` },
             ])
           ),
         }}

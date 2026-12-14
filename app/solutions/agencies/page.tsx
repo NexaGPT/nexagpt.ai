@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'White-Label AI Chatbot for Agencies — Resell NexaGPT to Clients | NexaGPT',
   description: 'NexaGPT Business lets agencies white-label and resell AI chatbots to clients. Custom branding, multi-client dashboard, full API access.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions/agencies' },
+  alternates: { canonical: `${SITE_URL}/solutions/agencies` },
 };
 const faqs = [
   { q: 'Can I white-label NexaGPT for my clients?', a: 'Yes. The Business plan includes full white-label: custom domain, logo, colors, and no NexaGPT branding anywhere.' },
@@ -16,7 +17,7 @@ const faqs = [
 export default function AgenciesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'Agencies', url: 'https://nexagpt.ai/solutions/agencies' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Solutions', url: `${SITE_URL}/solutions` }, { name: 'Agencies', url: `${SITE_URL}/solutions/agencies` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

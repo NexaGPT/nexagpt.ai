@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Intercom Alternatives in 2026 — NexaGPT vs Intercom',
   description: 'Looking for an Intercom alternative? NexaGPT trains on your content, costs $45/mo less, sets up in 5 minutes, and captures leads automatically. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/intercom-alternative' },
+  alternates: { canonical: `${SITE_URL}/intercom-alternative` },
 };
 
 const compare = [
@@ -89,7 +90,7 @@ export default function IntercomAlternativePage() {
             webPageSchema({
               name: 'Best Intercom Alternative in 2026 — NexaGPT',
               description: 'NexaGPT is the best Intercom alternative: trains on your content, costs $45/mo less, sets up in 5 minutes, and includes white-label support.',
-              url: 'https://nexagpt.ai/intercom-alternative',
+              url: `${SITE_URL}/intercom-alternative`,
             })
           ),
         }}
@@ -99,8 +100,8 @@ export default function IntercomAlternativePage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Intercom Alternative', url: 'https://nexagpt.ai/intercom-alternative' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Intercom Alternative', url: `${SITE_URL}/intercom-alternative` },
             ])
           ),
         }}

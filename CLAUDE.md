@@ -2,7 +2,7 @@
 
 Marketing website for NexaGPT — AI chatbot builder competing with SiteGPT.
 
-**Domain:** https://nexagpt.ai  
+**Domain:** https://nexagpt.in  
 **Framework:** Next.js 14 (App Router)  
 **Dev port:** `3003` → `npm run dev`
 

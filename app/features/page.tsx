@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT Features — Train on Any Source, Capture Leads, Sync CRM',
   description: 'Explore all NexaGPT features: train on website, PDF, Notion, YouTube. Built-in lead gen, CRM integrations, analytics, and multi-language support.',
-  alternates: { canonical: 'https://nexagpt.ai/features' },
+  alternates: { canonical: `${SITE_URL}/features` },
 };
 
 const features = [
@@ -65,7 +66,7 @@ const features = [
 export default function FeaturesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }])) }} />
 
       {/* Hero with product overview */}
       <section className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Real Estate 2026 — Qualify Leads & Answer Listings 24/7',
   description: 'Best AI chatbot for real estate in 2026. Qualify buyer and renter leads, answer listing questions, book viewings — trained on your property listings. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-for-real-estate' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-for-real-estate` },
 };
 
 const faqs = [
@@ -20,9 +21,9 @@ const faqs = [
 export default function ChatbotForRealEstatePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot for Real Estate 2026', description: 'Best AI chatbot for real estate — qualify leads, answer listings, book viewings.', url: 'https://nexagpt.ai/blog/chatbot-for-real-estate', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Real Estate 2026', description: 'Best AI chatbot for real estate in 2026.', url: 'https://nexagpt.ai/blog/chatbot-for-real-estate' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Chatbot for Real Estate', url: 'https://nexagpt.ai/blog/chatbot-for-real-estate' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot for Real Estate 2026', description: 'Best AI chatbot for real estate — qualify leads, answer listings, book viewings.', url: `${SITE_URL}/blog/chatbot-for-real-estate`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot for Real Estate 2026', description: 'Best AI chatbot for real estate in 2026.', url: `${SITE_URL}/blog/chatbot-for-real-estate` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Chatbot for Real Estate', url: `${SITE_URL}/blog/chatbot-for-real-estate` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

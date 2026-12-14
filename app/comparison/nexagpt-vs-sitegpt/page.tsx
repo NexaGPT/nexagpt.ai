@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import ComparisonTable from '@/components/common/ComparisonTable';
@@ -7,7 +8,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'NexaGPT vs SiteGPT — Full Comparison 2026',
   description: 'NexaGPT vs SiteGPT: compare features, pricing, integrations, and sources. See why 3,000+ teams choose NexaGPT as the best SiteGPT alternative.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-sitegpt' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-sitegpt` },
 };
 
 const rows = [
@@ -36,7 +37,7 @@ const faqs = [
 export default function VsSiteGPTPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Comparison', url: 'https://nexagpt.ai/comparison/nexagpt-vs-sitegpt' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Comparison', url: `${SITE_URL}/comparison/nexagpt-vs-sitegpt` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

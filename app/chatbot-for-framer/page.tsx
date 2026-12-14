@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot for Framer — Add AI Chat to Framer Sites | NexaGPT',
   description: 'Add an AI chatbot to any Framer website in minutes. Paste one script tag in Framer\'s custom code panel. Trains on your content automatically. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-framer' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-framer` },
 };
 
 const steps = [
@@ -25,7 +26,7 @@ const faqs = [
 export default function ChatbotForFramerPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for Framer', url: 'https://nexagpt.ai/chatbot-for-framer' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for Framer', url: `${SITE_URL}/chatbot-for-framer` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to Framer', description: 'Add an AI chatbot to any Framer site using NexaGPT.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

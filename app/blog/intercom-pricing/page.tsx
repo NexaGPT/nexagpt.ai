@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Intercom Pricing 2026 � How Much Does Intercom Cost? (+ Cheaper Alternatives)',
   description: 'Intercom pricing breakdown for 2026: Essential ($74/mo), Advanced ($210/mo+), Expert ($custom). Plus cheaper alternatives starting at $29/mo.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/intercom-pricing' },
+  alternates: { canonical: `${SITE_URL}/blog/intercom-pricing` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function IntercomPricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Intercom Pricing 2026 — How Much Does Intercom Cost? (+ Cheaper Alternatives)', description: 'Intercom pricing breakdown for 2026: Essential ($74/mo), Advanced ($210/mo+), Expert ($custom). Plus cheaper alternatives starting at $29/mo.', url: 'https://nexagpt.ai/blog/intercom-pricing', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Intercom Pricing 2026 � How Much Does Intercom Cost?', description: 'Intercom pricing breakdown for 2026 plus cheaper alternatives starting at $29/mo.', url: 'https://nexagpt.ai/blog/intercom-pricing' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Intercom Pricing 2026', url: 'https://nexagpt.ai/blog/intercom-pricing' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Intercom Pricing 2026 — How Much Does Intercom Cost? (+ Cheaper Alternatives)', description: 'Intercom pricing breakdown for 2026: Essential ($74/mo), Advanced ($210/mo+), Expert ($custom). Plus cheaper alternatives starting at $29/mo.', url: `${SITE_URL}/blog/intercom-pricing`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Intercom Pricing 2026 � How Much Does Intercom Cost?', description: 'Intercom pricing breakdown for 2026 plus cheaper alternatives starting at $29/mo.', url: `${SITE_URL}/blog/intercom-pricing` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Intercom Pricing 2026', url: `${SITE_URL}/blog/intercom-pricing` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

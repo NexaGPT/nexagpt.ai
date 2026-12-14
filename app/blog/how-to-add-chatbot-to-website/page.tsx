@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'How to Add a Chatbot to Your Website in 5 Minutes (2026 Guide)',
   description: 'Step-by-step guide to adding an AI chatbot to any website in 5 minutes. Train it on your content, embed with one line of code. Free trial included.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-website' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-add-chatbot-to-website` },
 };
 
 const steps = [
@@ -41,9 +42,9 @@ const faqs = [
 export default function HowToAddChatbotPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to Your Website in 5 Minutes (2026 Guide)', description: 'Step-by-step guide to adding an AI chatbot to any website in 5 minutes.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-website', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to Your Website in 5 Minutes (2026 Guide)', description: 'Step-by-step guide to adding an AI chatbot to any website in 5 minutes. Train on your content, embed with one line of code.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-website' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'How to Add a Chatbot to Your Website', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-website' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to Your Website in 5 Minutes (2026 Guide)', description: 'Step-by-step guide to adding an AI chatbot to any website in 5 minutes.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-website`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to Your Website in 5 Minutes (2026 Guide)', description: 'Step-by-step guide to adding an AI chatbot to any website in 5 minutes. Train on your content, embed with one line of code.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-website` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'How to Add a Chatbot to Your Website', url: `${SITE_URL}/blog/how-to-add-chatbot-to-website` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to Your Website', description: 'Add an AI chatbot to any website in 5 minutes using NexaGPT � no coding required.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

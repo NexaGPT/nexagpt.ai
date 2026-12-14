@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Train AI on Zendesk — Auto-Answer Support Tickets | NexaGPT',
   description: 'Train AI on Zendesk: connect NexaGPT to your Help Center and auto-answer support tickets 24/7. Deflect 80% of tickets — no code, free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-zendesk' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-zendesk` },
 };
 
 const faqs = [
@@ -26,8 +27,8 @@ const steps = [
 export default function TrainOnZendeskPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Zendesk — NexaGPT', description: 'Connect Zendesk Help Center to NexaGPT and auto-answer support tickets 24/7.', url: 'https://nexagpt.ai/features/train-on-zendesk' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Zendesk', url: 'https://nexagpt.ai/features/train-on-zendesk' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Zendesk — NexaGPT', description: 'Connect Zendesk Help Center to NexaGPT and auto-answer support tickets 24/7.', url: `${SITE_URL}/features/train-on-zendesk` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on Zendesk', url: `${SITE_URL}/features/train-on-zendesk` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to train an AI chatbot on Zendesk with NexaGPT', description: 'Connect your Zendesk Help Center to NexaGPT in 3 steps and auto-answer support questions.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

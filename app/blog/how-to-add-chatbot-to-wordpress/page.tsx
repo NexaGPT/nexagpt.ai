@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -6,11 +7,11 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'How to Add a Chatbot to WordPress 2026 — Step-by-Step Guide',
   description: 'Add an AI chatbot to WordPress in 5 minutes. No plugin required — just one script tag. Trains on your WordPress content automatically. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-wordpress' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-add-chatbot-to-wordpress` },
 };
 
 const steps = [
-  { name: 'Sign up for NexaGPT', text: 'Create a free account at nexagpt.ai. No credit card required. 14-day free trial with full access to all features.' },
+  { name: 'Sign up for NexaGPT', text: 'Create a free account at nexagpt.in. No credit card required. 14-day free trial with full access to all features.' },
   { name: 'Train the chatbot on your WordPress site', text: 'Paste your WordPress site URL in the Sources panel. NexaGPT crawls every page — your blog posts, product pages, FAQ pages, and documentation — and builds a knowledge base automatically.' },
   { name: 'Customize the chatbot', text: 'Set your chatbot name, brand colors (matching your WordPress theme), and welcome message. The customization panel takes 2 minutes to configure.' },
   { name: 'Copy the embed script', text: 'Navigate to the Deploy tab and copy your unique script tag. It looks like: <script src="https://cdn.nexagpt.ai/widget.js" data-id="your-id"></script>' },
@@ -29,9 +30,9 @@ const faqs = [
 export default function HowToAddChatbotToWordPressPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to WordPress 2026', description: 'Step-by-step guide to adding an AI chatbot to WordPress.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-wordpress', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to WordPress', description: 'Add a chatbot to WordPress in 5 minutes.', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-wordpress' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Add Chatbot to WordPress', url: 'https://nexagpt.ai/blog/how-to-add-chatbot-to-wordpress' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Add a Chatbot to WordPress 2026', description: 'Step-by-step guide to adding an AI chatbot to WordPress.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-wordpress`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Add a Chatbot to WordPress', description: 'Add a chatbot to WordPress in 5 minutes.', url: `${SITE_URL}/blog/how-to-add-chatbot-to-wordpress` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Add Chatbot to WordPress', url: `${SITE_URL}/blog/how-to-add-chatbot-to-wordpress` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to WordPress', description: 'Add an AI chatbot to any WordPress site in 5 minutes without a plugin.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

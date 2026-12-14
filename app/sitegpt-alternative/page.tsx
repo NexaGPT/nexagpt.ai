@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -6,7 +7,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Best SiteGPT Alternatives in 2026 — NexaGPT vs SiteGPT',
   description: 'Best SiteGPT alternatives in 2026: NexaGPT trains on Notion, YouTube & Zendesk, includes CRM sync and lead capture, starts at $29/mo. Free trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/sitegpt-alternative' },
+  alternates: { canonical: `${SITE_URL}/sitegpt-alternative` },
 };
 
 const compare = [
@@ -33,8 +34,8 @@ const faqs = [
 export default function SiteGPTAlternativePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best SiteGPT Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best SiteGPT alternative: more sources, lead gen, CRM sync, and a lower starting price.', url: 'https://nexagpt.ai/sitegpt-alternative' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'SiteGPT Alternative', url: 'https://nexagpt.ai/sitegpt-alternative' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best SiteGPT Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best SiteGPT alternative: more sources, lead gen, CRM sync, and a lower starting price.', url: `${SITE_URL}/sitegpt-alternative` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'SiteGPT Alternative', url: `${SITE_URL}/sitegpt-alternative` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

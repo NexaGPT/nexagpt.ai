@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://nexagpt.ai',
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || 'https://nexagpt.in').replace(/\/$/, ''),
   generateRobotsTxt: true,
   sitemapSize: 5000,
   exclude: ['/api/*'],

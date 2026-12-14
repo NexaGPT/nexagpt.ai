@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'Chatbot for Lead Generation: Complete Guide (2026)',
   description: 'Learn how to use an AI chatbot to capture and qualify leads 24/7. Setup guide, best practices, and tool comparison. Free trial with NexaGPT.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-for-lead-generation' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-for-lead-generation` },
 };
 
 const steps = [
@@ -42,9 +43,9 @@ const faqs = [
 export default function ChatbotForLeadGenerationPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot for Lead Generation: Complete Guide (2026)', description: 'Learn how to use an AI chatbot to capture and qualify leads 24/7.', url: 'https://nexagpt.ai/blog/chatbot-for-lead-generation', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot for Lead Generation: Complete Guide (2026)', description: 'Learn how to use an AI chatbot to capture and qualify leads 24/7. Setup guide, best practices, and tool comparison.', url: 'https://nexagpt.ai/blog/chatbot-for-lead-generation' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Chatbot for Lead Generation', url: 'https://nexagpt.ai/blog/chatbot-for-lead-generation' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot for Lead Generation: Complete Guide (2026)', description: 'Learn how to use an AI chatbot to capture and qualify leads 24/7.', url: `${SITE_URL}/blog/chatbot-for-lead-generation`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot for Lead Generation: Complete Guide (2026)', description: 'Learn how to use an AI chatbot to capture and qualify leads 24/7. Setup guide, best practices, and tool comparison.', url: `${SITE_URL}/blog/chatbot-for-lead-generation` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Chatbot for Lead Generation', url: `${SITE_URL}/blog/chatbot-for-lead-generation` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Set Up a Lead Generation Chatbot', description: 'A 5-step guide to capturing and qualifying leads automatically using an AI chatbot.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

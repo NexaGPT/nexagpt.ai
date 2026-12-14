@@ -11,7 +11,7 @@ const nextConfig = {
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.nexagpt.ai' }],
-        destination: 'https://nexagpt.ai/:path*',
+        destination: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://nexagpt.in'}/:path*`,
         permanent: true,
       },
     ];

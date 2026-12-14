@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for SaaS — In-App Support, Onboarding & Lead Capture | NexaGPT',
   description: 'NexaGPT powers in-app support, user onboarding, and lead capture for SaaS products. Train on Notion docs, Confluence, and your website.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions/saas' },
+  alternates: { canonical: `${SITE_URL}/solutions/saas` },
 };
 const faqs = [
   { q: 'How does NexaGPT help SaaS products?', a: 'NexaGPT answers in-app support questions, guides new users through onboarding, and captures upgrade-intent leads — all from a single chatbot trained on your docs.' },
@@ -16,7 +17,7 @@ const faqs = [
 export default function SaaSPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'SaaS', url: 'https://nexagpt.ai/solutions/saas' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Solutions', url: `${SITE_URL}/solutions` }, { name: 'SaaS', url: `${SITE_URL}/solutions/saas` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

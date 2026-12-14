@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot CRM Integration — HubSpot, Salesforce, Pipedrive | NexaGPT',
   description: 'NexaGPT syncs chatbot leads directly to HubSpot, Salesforce, Pipedrive, and 20+ CRMs. No Zapier. No manual export. Real-time sync.',
-  alternates: { canonical: 'https://nexagpt.ai/features/crm-integrations' },
+  alternates: { canonical: `${SITE_URL}/features/crm-integrations` },
 };
 const crms = ['HubSpot', 'Salesforce', 'Pipedrive', 'Zoho CRM', 'ActiveCampaign', 'Monday.com', 'Notion', 'Slack', 'Intercom', 'Freshdesk'];
 const faqs = [
@@ -25,8 +26,8 @@ const howTo = howToSchema({
 export default function CRMIntegrationsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot CRM Integration', description: 'NexaGPT syncs chatbot leads directly to HubSpot, Salesforce, Pipedrive, and 20+ CRMs. No Zapier. No manual export. Real-time sync.', url: 'https://nexagpt.ai/features/crm-integrations' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'CRM Integrations', url: 'https://nexagpt.ai/features/crm-integrations' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot CRM Integration', description: 'NexaGPT syncs chatbot leads directly to HubSpot, Salesforce, Pipedrive, and 20+ CRMs. No Zapier. No manual export. Real-time sync.', url: `${SITE_URL}/features/crm-integrations` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'CRM Integrations', url: `${SITE_URL}/features/crm-integrations` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

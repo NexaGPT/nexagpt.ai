@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot for Webflow — Add AI Chat to Webflow in 5 Minutes | NexaGPT',
   description: 'Add an AI chatbot to any Webflow site in 5 minutes. Trains on your Webflow content automatically. One script tag, no Webflow Designer required. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-webflow' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-webflow` },
 };
 
 const steps = [
@@ -25,7 +26,7 @@ const faqs = [
 export default function ChatbotForWebflowPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for Webflow', url: 'https://nexagpt.ai/chatbot-for-webflow' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for Webflow', url: `${SITE_URL}/chatbot-for-webflow` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to Webflow', description: 'Add an AI chatbot to any Webflow site in 5 minutes using NexaGPT.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

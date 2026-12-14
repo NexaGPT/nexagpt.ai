@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Log In — NexaGPT',
   description: 'Log in to your NexaGPT account to manage your AI chatbots, view analytics, and capture leads.',
-  alternates: { canonical: 'https://nexagpt.ai/login' },
+  alternates: { canonical: `${SITE_URL}/login` },
   robots: { index: false, follow: false },
 };
 

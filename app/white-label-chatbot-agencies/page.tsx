@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 export const metadata: Metadata = {
   title: 'White Label AI Chatbot for Agencies — Resell Under Your Brand | NexaGPT',
   description: 'NexaGPT\'s white-label plan lets agencies deploy AI chatbots under their own brand. Custom domain, your logo, your pricing. Resell to unlimited clients.',
-  alternates: { canonical: 'https://nexagpt.ai/white-label-chatbot-agencies' },
+  alternates: { canonical: `${SITE_URL}/white-label-chatbot-agencies` },
 };
 
 const faqs = [
@@ -19,8 +20,8 @@ const faqs = [
 export default function WhiteLabelChatbotAgenciesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'White Label AI Chatbot for Agencies — Resell Under Your Brand', description: 'NexaGPT\'s white-label plan lets agencies deploy AI chatbots under their own brand. Custom domain, your logo, your pricing.', url: 'https://nexagpt.ai/white-label-chatbot-agencies' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'White Label Chatbot for Agencies', url: 'https://nexagpt.ai/white-label-chatbot-agencies' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'White Label AI Chatbot for Agencies — Resell Under Your Brand', description: 'NexaGPT\'s white-label plan lets agencies deploy AI chatbots under their own brand. Custom domain, your logo, your pricing.', url: `${SITE_URL}/white-label-chatbot-agencies` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'White Label Chatbot for Agencies', url: `${SITE_URL}/white-label-chatbot-agencies` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       {/* Hero */}
@@ -65,7 +66,7 @@ export default function WhiteLabelChatbotAgenciesPage() {
           {/* What white-label means */}
           <h2 className="text-2xl font-bold text-gray-900 mb-3">What white-label means for your agency</h2>
           <p className="text-gray-500 mb-4">
-            White-labeling NexaGPT means your clients never see the NexaGPT name. The chatbot widget on their website shows your agency's logo and brand colors. The dashboard you give them access to is at your domain — not nexagpt.ai. All system emails come from your domain. You look like you built it.
+            White-labeling NexaGPT means your clients never see the NexaGPT name. The chatbot widget on their website shows your agency's logo and brand colors. The dashboard you give them access to is at your domain — not nexagpt.in. All system emails come from your domain. You look like you built it.
           </p>
           <p className="text-gray-500 mb-10">
             Behind the scenes, NexaGPT handles the AI infrastructure, training pipelines, and uptime. You handle the client relationship, the content setup, and the billing. The economics work because NexaGPT charges you a flat agency rate — not per client, not per conversation.

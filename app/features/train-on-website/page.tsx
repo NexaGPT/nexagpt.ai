@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Train AI Chatbot on Your Website — Instant Knowledge Base | NexaGPT',
   description: 'Paste your URL and NexaGPT crawls your entire website to build an AI chatbot that answers any visitor question. No code, no manual uploads.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-website' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-website` },
 };
 const faqs = [
   { q: 'How do I train NexaGPT on my website?', a: 'Paste your website URL into NexaGPT. It crawls all pages automatically and builds a knowledge base in minutes. No code required.' },
@@ -16,7 +17,7 @@ const howTo = howToSchema({
   name: 'How to Train an AI Chatbot on Your Website with NexaGPT',
   description: 'Step-by-step guide to creating an AI chatbot trained on your website in under 5 minutes.',
   steps: [
-    { name: 'Create a free NexaGPT account', text: 'Sign up at nexagpt.ai. No credit card required. Free 14-day trial with full Pro access.' },
+    { name: 'Create a free NexaGPT account', text: 'Sign up at nexagpt.in. No credit card required. Free 14-day trial with full Pro access.' },
     { name: 'Add your website URL', text: 'Paste your website URL into the Sources section. NexaGPT automatically crawls and indexes every page.' },
     { name: 'Customize your chatbot', text: 'Set your chatbot name, colors, and persona to match your brand identity.' },
     { name: 'Copy and paste the embed code', text: 'Copy the single-line embed snippet from your dashboard and paste it before the closing </body> tag on your site.' },
@@ -27,8 +28,8 @@ const howTo = howToSchema({
 export default function TrainOnWebsitePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Your Website', description: 'Learn how to train an AI chatbot on your website with NexaGPT — full-site crawl, auto re-sync, live in 5 minutes.', url: 'https://nexagpt.ai/features/train-on-website' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on Website', url: 'https://nexagpt.ai/features/train-on-website' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on Your Website', description: 'Learn how to train an AI chatbot on your website with NexaGPT — full-site crawl, auto re-sync, live in 5 minutes.', url: `${SITE_URL}/features/train-on-website` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on Website', url: `${SITE_URL}/features/train-on-website` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

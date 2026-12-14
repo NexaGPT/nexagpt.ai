@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT FAQ — Everything You Need to Know',
   description: 'Answers to the most common questions about NexaGPT: pricing, training sources, integrations, privacy, and how it compares to SiteGPT.',
-  alternates: { canonical: 'https://nexagpt.ai/faqs' },
+  alternates: { canonical: `${SITE_URL}/faqs` },
 };
 
 const faqs = [
@@ -26,7 +27,7 @@ const faqs = [
 export default function FAQPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'FAQ', url: 'https://nexagpt.ai/faqs' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'FAQ', url: `${SITE_URL}/faqs` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'How to Reduce Support Tickets by 80% with AI Chatbots (2026 Guide)',
   description: 'Learn how to deflect up to 80% of support tickets automatically using an AI chatbot trained on your help docs. Free trial with NexaGPT.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-reduce-support-tickets-ai' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-reduce-support-tickets-ai` },
 };
 
 const steps = [
@@ -42,9 +43,9 @@ const faqs = [
 export default function HowToReduceSupportTicketsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Reduce Support Tickets by 80% with AI Chatbots (2026 Guide)', description: 'Learn how to deflect up to 80% of support tickets automatically using an AI chatbot.', url: 'https://nexagpt.ai/blog/how-to-reduce-support-tickets-ai', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Reduce Support Tickets by 80% with AI Chatbots (2026 Guide)', description: 'Learn how to deflect up to 80% of support tickets automatically using an AI chatbot trained on your help docs.', url: 'https://nexagpt.ai/blog/how-to-reduce-support-tickets-ai' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'How to Reduce Support Tickets with AI', url: 'https://nexagpt.ai/blog/how-to-reduce-support-tickets-ai' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Reduce Support Tickets by 80% with AI Chatbots (2026 Guide)', description: 'Learn how to deflect up to 80% of support tickets automatically using an AI chatbot.', url: `${SITE_URL}/blog/how-to-reduce-support-tickets-ai`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Reduce Support Tickets by 80% with AI Chatbots (2026 Guide)', description: 'Learn how to deflect up to 80% of support tickets automatically using an AI chatbot trained on your help docs.', url: `${SITE_URL}/blog/how-to-reduce-support-tickets-ai` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'How to Reduce Support Tickets with AI', url: `${SITE_URL}/blog/how-to-reduce-support-tickets-ai` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Reduce Support Tickets with AI', description: 'A 5-step process to deflect 70�80% of support tickets automatically using an AI chatbot trained on your help content.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

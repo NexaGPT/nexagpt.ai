@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -7,7 +8,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs Drift — AI Chatbot Comparison 2026',
   description: 'NexaGPT vs Drift: see why NexaGPT is the best Drift alternative for AI chatbots. More sources, faster setup, lower price.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-drift' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-drift` },
 };
 const rows = [
   { feature: 'Train on website content', nexagpt: true, competitor: false },
@@ -28,8 +29,8 @@ const faqs = [
 export default function VsDriftPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Drift — AI Chatbot Comparison 2026', description: 'NexaGPT vs Drift: trains on your content, costs $2,471/mo less, sets up in 5 minutes. See the full feature comparison.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-drift' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'NexaGPT vs Drift', url: 'https://nexagpt.ai/comparison/nexagpt-vs-drift' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Drift — AI Chatbot Comparison 2026', description: 'NexaGPT vs Drift: trains on your content, costs $2,471/mo less, sets up in 5 minutes. See the full feature comparison.', url: `${SITE_URL}/comparison/nexagpt-vs-drift` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'NexaGPT vs Drift', url: `${SITE_URL}/comparison/nexagpt-vs-drift` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

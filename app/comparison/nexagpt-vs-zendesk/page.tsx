@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'NexaGPT vs Zendesk 2026 — AI Chatbot vs Full Support Suite',
   description: 'NexaGPT vs Zendesk: compare pricing, AI features, setup time, and use cases. See which is right for your support team in 2026.',
-  alternates: { canonical: 'https://nexagpt.ai/comparison/nexagpt-vs-zendesk' },
+  alternates: { canonical: `${SITE_URL}/comparison/nexagpt-vs-zendesk` },
 };
 
 const faqs = [
@@ -35,8 +36,8 @@ const rows = [
 export default function NexaGPTvsZendeskPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Zendesk 2026 — Full Comparison', description: 'NexaGPT vs Zendesk feature and price comparison.', url: 'https://nexagpt.ai/comparison/nexagpt-vs-zendesk' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Comparisons', url: 'https://nexagpt.ai/comparison' }, { name: 'NexaGPT vs Zendesk', url: 'https://nexagpt.ai/comparison/nexagpt-vs-zendesk' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'NexaGPT vs Zendesk 2026 — Full Comparison', description: 'NexaGPT vs Zendesk feature and price comparison.', url: `${SITE_URL}/comparison/nexagpt-vs-zendesk` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Comparisons', url: `${SITE_URL}/comparison` }, { name: 'NexaGPT vs Zendesk', url: `${SITE_URL}/comparison/nexagpt-vs-zendesk` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

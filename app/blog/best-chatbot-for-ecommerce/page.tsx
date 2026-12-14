@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Best Chatbot for Ecommerce in 2026 � Top 6 Picks',
   description: 'Compare the best ecommerce chatbots: NexaGPT, Tidio, Freshchat, Crisp, LiveChat, and Drift. Find the best AI chatbot for your online store.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/best-chatbot-for-ecommerce' },
+  alternates: { canonical: `${SITE_URL}/blog/best-chatbot-for-ecommerce` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function BestChatbotForEcommercePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Chatbot for Ecommerce in 2026', description: 'Compare the best ecommerce chatbots: NexaGPT, Tidio, Freshchat, Crisp, LiveChat, and Drift.', url: 'https://nexagpt.ai/blog/best-chatbot-for-ecommerce', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbot for Ecommerce in 2026 � Top 6 Picks', description: 'Compare the best ecommerce chatbots in 2026: NexaGPT, Tidio, Freshchat, Crisp, LiveChat, and Drift.', url: 'https://nexagpt.ai/blog/best-chatbot-for-ecommerce' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Best Chatbot for Ecommerce', url: 'https://nexagpt.ai/blog/best-chatbot-for-ecommerce' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best Chatbot for Ecommerce in 2026', description: 'Compare the best ecommerce chatbots: NexaGPT, Tidio, Freshchat, Crisp, LiveChat, and Drift.', url: `${SITE_URL}/blog/best-chatbot-for-ecommerce`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Chatbot for Ecommerce in 2026 � Top 6 Picks', description: 'Compare the best ecommerce chatbots in 2026: NexaGPT, Tidio, Freshchat, Crisp, LiveChat, and Drift.', url: `${SITE_URL}/blog/best-chatbot-for-ecommerce` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Best Chatbot for Ecommerce', url: `${SITE_URL}/blog/best-chatbot-for-ecommerce` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

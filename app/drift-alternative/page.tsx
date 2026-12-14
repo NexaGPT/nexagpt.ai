@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best Drift Alternatives in 2026 — NexaGPT vs Drift',
   description: 'Looking for a Drift alternative? NexaGPT trains on your content, starts at $29/mo (vs Drift $2,500/mo), and goes live in 5 minutes. Free trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/drift-alternative' },
+  alternates: { canonical: `${SITE_URL}/drift-alternative` },
 };
 
 const compare = [
@@ -64,8 +65,8 @@ const faqs = [
 export default function DriftAlternativePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Drift Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Drift alternative: trains on your content, costs 98% less, no-code setup in 5 minutes.', url: 'https://nexagpt.ai/drift-alternative' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Drift Alternative', url: 'https://nexagpt.ai/drift-alternative' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Best Drift Alternative in 2026 — NexaGPT', description: 'NexaGPT is the best Drift alternative: trains on your content, costs 98% less, no-code setup in 5 minutes.', url: `${SITE_URL}/drift-alternative` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Drift Alternative', url: `${SITE_URL}/drift-alternative` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <section className="section bg-white">

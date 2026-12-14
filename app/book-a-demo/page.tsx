@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Book a Demo — NexaGPT',
   description: 'Book a 30-minute NexaGPT demo. See how to train an AI chatbot on your website, capture leads, and sync your CRM — live.',
-  alternates: { canonical: 'https://nexagpt.ai/book-a-demo' },
+  alternates: { canonical: `${SITE_URL}/book-a-demo` },
   robots: { index: false, follow: false },
 };
 export default function BookADemoPage() {

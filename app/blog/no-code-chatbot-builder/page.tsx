@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Best No-Code Chatbot Builder 2026 — Build AI Chatbots Without Code',
   description: 'Best no-code chatbot builders in 2026: NexaGPT, Tidio, ManyChat, Botpress. Build AI chatbots without coding in minutes. Comparison + free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/no-code-chatbot-builder' },
+  alternates: { canonical: `${SITE_URL}/blog/no-code-chatbot-builder` },
 };
 
 const steps = [
@@ -36,9 +37,9 @@ const builders = [
 export default function NoCodeChatbotBuilderPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best No-Code Chatbot Builder 2026', description: 'Best no-code chatbot builders to build AI chatbots without coding.', url: 'https://nexagpt.ai/blog/no-code-chatbot-builder', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'No-Code Chatbot Builder 2026', description: 'Best no-code chatbot builders in 2026.', url: 'https://nexagpt.ai/blog/no-code-chatbot-builder' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'No-Code Chatbot Builder', url: 'https://nexagpt.ai/blog/no-code-chatbot-builder' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Best No-Code Chatbot Builder 2026', description: 'Best no-code chatbot builders to build AI chatbots without coding.', url: `${SITE_URL}/blog/no-code-chatbot-builder`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'No-Code Chatbot Builder 2026', description: 'Best no-code chatbot builders in 2026.', url: `${SITE_URL}/blog/no-code-chatbot-builder` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'No-Code Chatbot Builder', url: `${SITE_URL}/blog/no-code-chatbot-builder` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Build a Chatbot Without Code in 5 Steps', description: 'Build an AI chatbot without coding using a no-code chatbot builder.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

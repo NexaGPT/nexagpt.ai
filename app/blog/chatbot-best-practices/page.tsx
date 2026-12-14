@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot Best Practices 2026 — 12 Tips for Higher Deflection Rates',
   description: 'Chatbot best practices in 2026: 12 proven tips to increase deflection rates, improve user satisfaction, and get more leads from your AI chatbot.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/chatbot-best-practices' },
+  alternates: { canonical: `${SITE_URL}/blog/chatbot-best-practices` },
 };
 
 const practices = [
@@ -33,9 +34,9 @@ const faqs = [
 export default function ChatbotBestPracticesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot Best Practices 2026 — 12 Tips for Higher Deflection Rates', description: '12 proven chatbot best practices for higher deflection rates in 2026.', url: 'https://nexagpt.ai/blog/chatbot-best-practices', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot Best Practices 2026', description: 'Chatbot best practices for higher deflection rates.', url: 'https://nexagpt.ai/blog/chatbot-best-practices' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Chatbot Best Practices', url: 'https://nexagpt.ai/blog/chatbot-best-practices' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Chatbot Best Practices 2026 — 12 Tips for Higher Deflection Rates', description: '12 proven chatbot best practices for higher deflection rates in 2026.', url: `${SITE_URL}/blog/chatbot-best-practices`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Chatbot Best Practices 2026', description: 'Chatbot best practices for higher deflection rates.', url: `${SITE_URL}/blog/chatbot-best-practices` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Chatbot Best Practices', url: `${SITE_URL}/blog/chatbot-best-practices` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

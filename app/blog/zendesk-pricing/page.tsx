@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'Zendesk Pricing 2026 — How Much Does Zendesk Really Cost?',
   description: 'Zendesk pricing breakdown 2026: Suite Team ($55/agent/mo), Suite Growth ($89), Suite Professional ($115), Suite Enterprise (custom). Plus cheaper alternatives.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/zendesk-pricing' },
+  alternates: { canonical: `${SITE_URL}/blog/zendesk-pricing` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function ZendeskPricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Zendesk Pricing 2026 — How Much Does Zendesk Really Cost?', description: 'Zendesk pricing breakdown 2026 plus cheaper alternatives starting at $29/mo.', url: 'https://nexagpt.ai/blog/zendesk-pricing', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Zendesk Pricing 2026', description: 'Zendesk pricing breakdown 2026 plus cheaper alternatives.', url: 'https://nexagpt.ai/blog/zendesk-pricing' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'Zendesk Pricing 2026', url: 'https://nexagpt.ai/blog/zendesk-pricing' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'Zendesk Pricing 2026 — How Much Does Zendesk Really Cost?', description: 'Zendesk pricing breakdown 2026 plus cheaper alternatives starting at $29/mo.', url: `${SITE_URL}/blog/zendesk-pricing`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Zendesk Pricing 2026', description: 'Zendesk pricing breakdown 2026 plus cheaper alternatives.', url: `${SITE_URL}/blog/zendesk-pricing` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'Zendesk Pricing 2026', url: `${SITE_URL}/blog/zendesk-pricing` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

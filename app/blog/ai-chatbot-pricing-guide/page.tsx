@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib
 export const metadata: Metadata = {
   title: 'AI Chatbot Pricing Guide 2026 � How Much Does a Chatbot Cost?',
   description: 'Compare AI chatbot pricing in 2026: NexaGPT ($29/mo), Intercom ($74/mo), Drift ($2,500/mo), Tidio ($19/mo), Freshchat ($15/mo). Find the best value.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/ai-chatbot-pricing-guide' },
+  alternates: { canonical: `${SITE_URL}/blog/ai-chatbot-pricing-guide` },
 };
 
 const faqs = [
@@ -19,9 +20,9 @@ const faqs = [
 export default function AIChatbotPricingGuidePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot Pricing Guide 2026', description: 'Compare AI chatbot pricing in 2026: NexaGPT, Intercom, Drift, Tidio, Freshchat. Find the best value.', url: 'https://nexagpt.ai/blog/ai-chatbot-pricing-guide', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot Pricing Guide 2026 � How Much Does a Chatbot Cost?', description: 'Compare AI chatbot pricing in 2026: NexaGPT, Intercom, Drift, Tidio, Freshchat, Crisp, and Chatbase.', url: 'https://nexagpt.ai/blog/ai-chatbot-pricing-guide' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'AI Chatbot Pricing Guide', url: 'https://nexagpt.ai/blog/ai-chatbot-pricing-guide' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'AI Chatbot Pricing Guide 2026', description: 'Compare AI chatbot pricing in 2026: NexaGPT, Intercom, Drift, Tidio, Freshchat. Find the best value.', url: `${SITE_URL}/blog/ai-chatbot-pricing-guide`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot Pricing Guide 2026 � How Much Does a Chatbot Cost?', description: 'Compare AI chatbot pricing in 2026: NexaGPT, Intercom, Drift, Tidio, Freshchat, Crisp, and Chatbase.', url: `${SITE_URL}/blog/ai-chatbot-pricing-guide` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'AI Chatbot Pricing Guide', url: `${SITE_URL}/blog/ai-chatbot-pricing-guide` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

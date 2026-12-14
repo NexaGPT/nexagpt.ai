@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Customer Stories — NexaGPT',
   description: 'See how 3,000+ teams use NexaGPT to deflect support tickets, capture leads, and automate customer engagement. Real results from real customers.',
-  alternates: { canonical: 'https://nexagpt.ai/customers' },
+  alternates: { canonical: `${SITE_URL}/customers` },
 };
 
 const stories = [
@@ -87,8 +88,8 @@ export default function CustomersPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Customers', url: 'https://nexagpt.ai/customers' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Customers', url: `${SITE_URL}/customers` },
             ])
           ),
         }}

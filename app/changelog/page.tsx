@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema } from '@/lib/schemas';
 
 export const metadata: Metadata = {
   title: 'NexaGPT Changelog — Product Updates & New Features',
   description: 'See the latest NexaGPT product updates, new features, bug fixes, and improvements. Updated regularly by the NexaGPT team.',
-  alternates: { canonical: 'https://nexagpt.ai/changelog' },
+  alternates: { canonical: `${SITE_URL}/changelog` },
 };
 
 const updates = [
@@ -104,8 +105,8 @@ export default function ChangelogPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             breadcrumbSchema([
-              { name: 'Home', url: 'https://nexagpt.ai' },
-              { name: 'Changelog', url: 'https://nexagpt.ai/changelog' },
+              { name: 'Home', url: SITE_URL },
+              { name: 'Changelog', url: `${SITE_URL}/changelog` },
             ])
           ),
         }}

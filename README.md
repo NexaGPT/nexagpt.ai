@@ -1,1 +1,1 @@
-# nexagpt.ai
+# nexagpt.in

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot Lead Generation — Capture Emails Inside Chat | NexaGPT',
   description: 'NexaGPT captures visitor name, email, and phone inside the chat widget. Qualify leads before they reach sales. Sync to HubSpot, Salesforce, and more.',
-  alternates: { canonical: 'https://nexagpt.ai/features/lead-generation' },
+  alternates: { canonical: `${SITE_URL}/features/lead-generation` },
 };
 const faqs = [
   { q: 'How does NexaGPT capture leads?', a: 'NexaGPT shows a configurable form inside the chat widget, asking for name, email, and phone before or during a conversation.' },
@@ -27,8 +28,8 @@ const howTo = howToSchema({
 export default function LeadGenerationPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot Lead Generation', description: 'Capture visitor leads inside the chat widget. Qualify automatically and sync to HubSpot, Salesforce, or Pipedrive.', url: 'https://nexagpt.ai/features/lead-generation' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Lead Generation', url: 'https://nexagpt.ai/features/lead-generation' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'AI Chatbot Lead Generation', description: 'Capture visitor leads inside the chat widget. Qualify automatically and sync to HubSpot, Salesforce, or Pipedrive.', url: `${SITE_URL}/features/lead-generation` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Lead Generation', url: `${SITE_URL}/features/lead-generation` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, howToSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Chatbot for Squarespace — Add AI Chat in 5 Minutes | NexaGPT',
   description: 'Add an AI chatbot to any Squarespace website in 5 minutes. No plugin required — one code inject. Trains on your Squarespace content. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/chatbot-for-squarespace' },
+  alternates: { canonical: `${SITE_URL}/chatbot-for-squarespace` },
 };
 
 const steps = [
@@ -25,7 +26,7 @@ const faqs = [
 export default function ChatbotForSquarespacePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Chatbot for Squarespace', url: 'https://nexagpt.ai/chatbot-for-squarespace' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Chatbot for Squarespace', url: `${SITE_URL}/chatbot-for-squarespace` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Add a Chatbot to Squarespace', description: 'Add an AI chatbot to Squarespace in 5 minutes using NexaGPT.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

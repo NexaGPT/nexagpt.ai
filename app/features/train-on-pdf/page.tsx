@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Train AI Chatbot on PDF — Upload Docs, Get Instant Answers | NexaGPT',
   description: 'Upload PDFs to NexaGPT and create an AI chatbot that answers questions from manuals, contracts, and product docs. No code required.',
-  alternates: { canonical: 'https://nexagpt.ai/features/train-on-pdf' },
+  alternates: { canonical: `${SITE_URL}/features/train-on-pdf` },
 };
 const faqs = [
   { q: 'How do I train NexaGPT on a PDF?', a: 'Upload one or more PDF files in your NexaGPT dashboard. The chatbot is ready to answer from them within minutes.' },
@@ -26,8 +27,8 @@ const howTo = howToSchema({
 export default function TrainOnPDFPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on PDF Documents', description: 'Upload PDFs to NexaGPT and create an AI chatbot that answers questions from manuals, contracts, and product docs. No code required.', url: 'https://nexagpt.ai/features/train-on-pdf' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Train on PDF', url: 'https://nexagpt.ai/features/train-on-pdf' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Train AI Chatbot on PDF Documents', description: 'Upload PDFs to NexaGPT and create an AI chatbot that answers questions from manuals, contracts, and product docs. No code required.', url: `${SITE_URL}/features/train-on-pdf` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Train on PDF', url: `${SITE_URL}/features/train-on-pdf` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howTo) }} />
       <section className="section bg-white">

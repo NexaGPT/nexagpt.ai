@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Multi-Language AI Chatbot — Support Visitors in 15+ Languages | NexaGPT',
   description: 'NexaGPT supports 15+ languages including English, Spanish, French, German, Hindi, Arabic, and Japanese. Auto-detect visitor language and respond naturally.',
-  alternates: { canonical: 'https://nexagpt.ai/features/multi-language' },
+  alternates: { canonical: `${SITE_URL}/features/multi-language` },
 };
 
 const languages = [
@@ -25,8 +26,8 @@ const faqs = [
 export default function MultiLanguagePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Multi-Language AI Chatbot — NexaGPT', description: 'Build AI chatbots that respond in 15+ languages. Auto-detect visitor language. No extra training needed.', url: 'https://nexagpt.ai/features/multi-language' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Features', url: 'https://nexagpt.ai/features' }, { name: 'Multi-Language', url: 'https://nexagpt.ai/features/multi-language' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Multi-Language AI Chatbot — NexaGPT', description: 'Build AI chatbots that respond in 15+ languages. Auto-detect visitor language. No extra training needed.', url: `${SITE_URL}/features/multi-language` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Features', url: `${SITE_URL}/features` }, { name: 'Multi-Language', url: `${SITE_URL}/features/multi-language` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       {/* Hero */}

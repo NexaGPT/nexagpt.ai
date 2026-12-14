@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for E-commerce — Answer Product Questions, Capture Leads | NexaGPT',
   description: 'NexaGPT answers product questions, recommends items, and captures leads on your e-commerce store. Train on your product catalog. Free trial.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions/ecommerce' },
+  alternates: { canonical: `${SITE_URL}/solutions/ecommerce` },
 };
 const faqs = [
   { q: 'How does NexaGPT work for e-commerce?', a: 'Train NexaGPT on your product catalog, FAQs, and shipping policy. It answers product questions, recommends items, and captures purchase-intent leads automatically.' },
@@ -16,7 +17,7 @@ const faqs = [
 export default function EcommercePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'E-commerce', url: 'https://nexagpt.ai/solutions/ecommerce' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Solutions', url: `${SITE_URL}/solutions` }, { name: 'E-commerce', url: `${SITE_URL}/solutions/ecommerce` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

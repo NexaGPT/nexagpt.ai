@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { breadcrumbSchema, faqSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'AI Chatbot for Customer Support — Deflect Tickets Automatically | NexaGPT',
   description: 'NexaGPT deflects up to 80% of support tickets automatically. Train on your help docs, FAQs, and Zendesk articles. Free trial — no credit card.',
-  alternates: { canonical: 'https://nexagpt.ai/solutions/customer-support' },
+  alternates: { canonical: `${SITE_URL}/solutions/customer-support` },
 };
 const faqs = [
   { q: 'How does NexaGPT reduce support tickets?', a: 'NexaGPT answers common questions automatically using your help docs, FAQs, and Zendesk articles — before a visitor creates a ticket.' },
@@ -16,7 +17,7 @@ const faqs = [
 export default function CustomerSupportPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Solutions', url: 'https://nexagpt.ai/solutions' }, { name: 'Customer Support', url: 'https://nexagpt.ai/solutions/customer-support' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Solutions', url: `${SITE_URL}/solutions` }, { name: 'Customer Support', url: `${SITE_URL}/solutions/customer-support` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

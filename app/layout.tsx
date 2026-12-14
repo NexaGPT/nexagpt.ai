@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import './globals.css';
 import Header from '@/components/layout/Header';
@@ -7,7 +8,7 @@ import AnnouncementBanner from '@/components/common/AnnouncementBanner';
 import { organizationSchema, softwareSchema, websiteSchema } from '@/lib/schemas';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://nexagpt.ai'),
+  metadataBase: new URL(SITE_URL),
   title: { default: 'NexaGPT — AI Chatbot Builder for Your Website', template: '%s | NexaGPT' },
   description: 'Build a custom AI chatbot trained on your website, PDFs, Notion, and YouTube in 5 minutes. Lead generation, CRM integrations, analytics. Free trial — no credit card.',
   keywords: [
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://nexagpt.ai',
+    url: SITE_URL,
     siteName: 'NexaGPT',
     title: 'NexaGPT — AI Chatbot Builder for Your Website',
     description: 'Build a custom AI chatbot trained on your website, PDFs, Notion, and YouTube in 5 minutes. Free trial.',

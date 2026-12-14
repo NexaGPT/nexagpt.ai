@@ -1,10 +1,11 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Start Free Trial — NexaGPT',
   description: 'Start your 14-day free trial of NexaGPT. No credit card required. Full Pro access from day one.',
-  alternates: { canonical: 'https://nexagpt.ai/sign-up' },
+  alternates: { canonical: `${SITE_URL}/sign-up` },
   robots: { index: false, follow: false },
 };
 

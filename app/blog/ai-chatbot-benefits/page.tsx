@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
@@ -6,7 +7,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: '10 Key Benefits of AI Chatbots for Business in 2026',
   description: '10 proven benefits of AI chatbots for business in 2026: 24/7 availability, ticket deflection, lead capture, cost savings, and more. Data and examples.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/ai-chatbot-benefits' },
+  alternates: { canonical: `${SITE_URL}/blog/ai-chatbot-benefits` },
 };
 
 const benefits = [
@@ -31,9 +32,9 @@ const faqs = [
 export default function AIChatbotBenefitsPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: '10 Key Benefits of AI Chatbots for Business in 2026', description: '10 proven business benefits of AI chatbots with data and examples.', url: 'https://nexagpt.ai/blog/ai-chatbot-benefits', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Benefits of AI Chatbots 2026', description: '10 key benefits of AI chatbots for business in 2026.', url: 'https://nexagpt.ai/blog/ai-chatbot-benefits' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'AI Chatbot Benefits', url: 'https://nexagpt.ai/blog/ai-chatbot-benefits' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: '10 Key Benefits of AI Chatbots for Business in 2026', description: '10 proven business benefits of AI chatbots with data and examples.', url: `${SITE_URL}/blog/ai-chatbot-benefits`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Benefits of AI Chatbots 2026', description: '10 key benefits of AI chatbots for business in 2026.', url: `${SITE_URL}/blog/ai-chatbot-benefits` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'AI Chatbot Benefits', url: `${SITE_URL}/blog/ai-chatbot-benefits` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
       <article className="section bg-white">

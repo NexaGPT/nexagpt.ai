@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/schemas';
 import CTABanner from '@/components/common/CTABanner';
@@ -5,7 +6,7 @@ import CTABanner from '@/components/common/CTABanner';
 export const metadata: Metadata = {
   title: 'Free AI Chatbot for Your Website — 14-Day Trial | NexaGPT',
   description: 'Start a free AI chatbot trial — 14 days, full Pro access, no credit card. Train on your website, PDF, or Notion in 5 minutes. Best chatbot free trial 2026.',
-  alternates: { canonical: 'https://nexagpt.ai/free-ai-chatbot' },
+  alternates: { canonical: `${SITE_URL}/free-ai-chatbot` },
 };
 const faqs = [
   { q: 'What is the best chatbot free trial in 2026?', a: 'NexaGPT offers the best chatbot free trial in 2026 — 14 days of full Pro access with no credit card required. Train on your website, PDFs, Notion, YouTube, and more during the trial, embed the chatbot on your site, and capture leads — all for free.' },
@@ -18,8 +19,8 @@ const faqs = [
 export default function FreeAIChatbotPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Free AI Chatbot for Your Website — 14-Day Trial', description: 'NexaGPT offers a free AI chatbot trial with full Pro access. No credit card required. Live in 5 minutes.', url: 'https://nexagpt.ai/free-ai-chatbot' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Free AI Chatbot', url: 'https://nexagpt.ai/free-ai-chatbot' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'Free AI Chatbot for Your Website — 14-Day Trial', description: 'NexaGPT offers a free AI chatbot trial with full Pro access. No credit card required. Live in 5 minutes.', url: `${SITE_URL}/free-ai-chatbot` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Free AI Chatbot', url: `${SITE_URL}/free-ai-chatbot` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       <section className="section bg-white">
         <div className="container-lg max-w-4xl">

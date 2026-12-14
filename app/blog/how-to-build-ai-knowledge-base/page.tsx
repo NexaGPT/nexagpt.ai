@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'How to Build an AI Knowledge Base for Your Chatbot (2026 Guide)',
   description: 'Learn how to build an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk � and use it to power a chatbot. Free trial with NexaGPT.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-build-ai-knowledge-base' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-build-ai-knowledge-base` },
 };
 
 const steps = [
@@ -42,9 +43,9 @@ const faqs = [
 export default function HowToBuildAIKnowledgeBasePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Build an AI Knowledge Base for Your Chatbot (2026 Guide)', description: 'Learn how to build an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk.', url: 'https://nexagpt.ai/blog/how-to-build-ai-knowledge-base', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Build an AI Knowledge Base for Your Chatbot (2026 Guide)', description: 'Learn how to build an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk.', url: 'https://nexagpt.ai/blog/how-to-build-ai-knowledge-base' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'How to Build an AI Knowledge Base', url: 'https://nexagpt.ai/blog/how-to-build-ai-knowledge-base' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Build an AI Knowledge Base for Your Chatbot (2026 Guide)', description: 'Learn how to build an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk.', url: `${SITE_URL}/blog/how-to-build-ai-knowledge-base`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Build an AI Knowledge Base for Your Chatbot (2026 Guide)', description: 'Learn how to build an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk.', url: `${SITE_URL}/blog/how-to-build-ai-knowledge-base` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'How to Build an AI Knowledge Base', url: `${SITE_URL}/blog/how-to-build-ai-knowledge-base` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Build an AI Knowledge Base', description: 'A 5-step guide to building an AI knowledge base from your website, PDFs, Notion, Confluence, and Zendesk using NexaGPT.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from '@/lib/schemas';
@@ -5,7 +6,7 @@ import { articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema 
 export const metadata: Metadata = {
   title: 'How to Train a Chatbot on Your Own Data in 2026',
   description: 'Learn how to train an AI chatbot on your website, PDFs, Notion, and YouTube. No code required. Free trial with NexaGPT.',
-  alternates: { canonical: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-your-data' },
+  alternates: { canonical: `${SITE_URL}/blog/how-to-train-chatbot-on-your-data` },
 };
 
 const steps = [
@@ -42,9 +43,9 @@ const faqs = [
 export default function HowToTrainChatbotPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train a Chatbot on Your Own Data in 2026', description: 'Learn how to train an AI chatbot on your website, PDFs, Notion, and YouTube.', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-your-data', datePublished: '2026-12-01' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train a Chatbot on Your Own Data in 2026', description: 'Learn how to train an AI chatbot on your website, PDFs, Notion, and YouTube. No code required.', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-your-data' })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: 'https://nexagpt.ai' }, { name: 'Blog', url: 'https://nexagpt.ai/blog' }, { name: 'How to Train a Chatbot on Your Own Data', url: 'https://nexagpt.ai/blog/how-to-train-chatbot-on-your-data' }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ title: 'How to Train a Chatbot on Your Own Data in 2026', description: 'Learn how to train an AI chatbot on your website, PDFs, Notion, and YouTube.', url: `${SITE_URL}/blog/how-to-train-chatbot-on-your-data`, datePublished: '2026-12-01' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ name: 'How to Train a Chatbot on Your Own Data in 2026', description: 'Learn how to train an AI chatbot on your website, PDFs, Notion, and YouTube. No code required.', url: `${SITE_URL}/blog/how-to-train-chatbot-on-your-data` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', url: SITE_URL }, { name: 'Blog', url: `${SITE_URL}/blog` }, { name: 'How to Train a Chatbot on Your Own Data', url: `${SITE_URL}/blog/how-to-train-chatbot-on-your-data` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema({ name: 'How to Train a Chatbot on Your Own Data', description: 'Train an AI chatbot on your website, PDFs, Notion, and YouTube using NexaGPT � no code required.', steps })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 
